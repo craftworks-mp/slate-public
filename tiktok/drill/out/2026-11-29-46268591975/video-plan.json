@@ -1,0 +1,338 @@
+{
+ "dur": 80.31,
+ "fps": 30,
+ "caps": [
+  {
+   "t0": 0.0,
+   "t1": 1.86,
+   "text": "Welcome back to the Two-Minute Drill."
+  },
+  {
+   "t0": 2.21,
+   "t1": 2.893,
+   "text": "Last time,"
+  },
+  {
+   "t0": 2.893,
+   "t1": 4.446,
+   "text": "we asked: whose line was"
+  },
+  {
+   "t0": 4.446,
+   "t1": 5.688,
+   "text": "forty seven points,"
+  },
+  {
+   "t0": 5.688,
+   "t1": 7.614,
+   "text": "six rebounds and three assists?"
+  },
+  {
+   "t0": 8.13,
+   "t1": 9.322,
+   "text": "The answer was C,"
+  },
+  {
+   "t0": 9.322,
+   "t1": 11.176,
+   "text": "in the Lakers' overtime win"
+  },
+  {
+   "t0": 11.176,
+   "t1": 13.89,
+   "text": "over the Hornets on November seventeenth."
+  },
+  {
+   "t0": 14.79,
+   "t1": 15.79,
+   "text": "Alright, let's warm up."
+  },
+  {
+   "t0": 16.14,
+   "t1": 17.796,
+   "text": "True or false: the Celtics"
+  },
+  {
+   "t0": 17.796,
+   "t1": 19.022,
+   "text": "are six and five on"
+  },
+  {
+   "t0": 19.022,
+   "t1": 20.31,
+   "text": "the road this season."
+  },
+  {
+   "t0": 20.81,
+   "t1": 22.14,
+   "text": "You've got five seconds."
+  },
+  {
+   "t0": 27.14,
+   "t1": 28.13,
+   "text": "Time's up."
+  },
+  {
+   "t0": 28.48,
+   "t1": 29.3,
+   "text": "True."
+  },
+  {
+   "t0": 29.65,
+   "t1": 31.055,
+   "text": "The Celtics are six and"
+  },
+  {
+   "t0": 31.055,
+   "t1": 32.05,
+   "text": "five on the road."
+  },
+  {
+   "t0": 32.65,
+   "t1": 33.912,
+   "text": "Next up."
+  },
+  {
+   "t0": 34.28,
+   "t1": 35.951,
+   "text": "Who averages more points per"
+  },
+  {
+   "t0": 35.951,
+   "t1": 36.93,
+   "text": "game this season?"
+  },
+  {
+   "t0": 37.43,
+   "t1": 39.19,
+   "text": "A, or B?"
+  },
+  {
+   "t0": 39.69,
+   "t1": 41.02,
+   "text": "You've got five seconds."
+  },
+  {
+   "t0": 46.02,
+   "t1": 47.01,
+   "text": "Time's up."
+  },
+  {
+   "t0": 47.36,
+   "t1": 47.945,
+   "text": "It's B,"
+  },
+  {
+   "t0": 47.945,
+   "t1": 49.48,
+   "text": "at twenty one a game."
+  },
+  {
+   "t0": 50.08,
+   "t1": 52.04,
+   "text": "Now for the one that counts."
+  },
+  {
+   "t0": 52.39,
+   "t1": 53.579,
+   "text": "This one's for you guys"
+  },
+  {
+   "t0": 53.579,
+   "t1": 54.62,
+   "text": "to answer down below."
+  },
+  {
+   "t0": 54.97,
+   "t1": 56.22,
+   "text": "Whose line is it?"
+  },
+  {
+   "t0": 56.72,
+   "t1": 57.932,
+   "text": "Thirty two points,"
+  },
+  {
+   "t0": 57.932,
+   "t1": 60.229,
+   "text": "fourteen rebounds and four assists,"
+  },
+  {
+   "t0": 60.229,
+   "t1": 61.186,
+   "text": "last Wednesday."
+  },
+  {
+   "t0": 61.54,
+   "t1": 62.35,
+   "text": "A, B,"
+  },
+  {
+   "t0": 62.35,
+   "t1": 63.43,
+   "text": "C, or D?"
+  },
+  {
+   "t0": 63.93,
+   "t1": 65.69,
+   "text": "Ten seconds on the clock."
+  },
+  {
+   "t0": 75.69,
+   "t1": 76.68,
+   "text": "Time's up."
+  },
+  {
+   "t0": 77.03,
+   "t1": 78.01,
+   "text": "Drop your guess in the"
+  },
+  {
+   "t0": 78.01,
+   "t1": 79.202,
+   "text": "comments, and check out our"
+  },
+  {
+   "t0": 79.202,
+   "t1": 80.31,
+   "text": "next video for the answer."
+  }
+ ],
+ "opener": {
+  "mode": "back",
+  "t0": 0.0,
+  "t1": 14.79,
+  "ask_at": 2.21,
+  "answer_at": 8.13,
+  "question": "Whose line was forty seven points, six rebounds and three assists?",
+  "letter": "C",
+  "answer": "Quentin Grimes",
+  "game": "Lakers' overtime win over the Hornets \u00b7 Tue, Nov 17"
+ },
+ "tf": {
+  "t0": 14.79,
+  "prompt_at": 16.14,
+  "cards_at": 20.31,
+  "clock": [
+   22.14,
+   27.14
+  ],
+  "ready": 20.81,
+  "up": 27.14,
+  "t1": 32.65,
+  "abbr": "BOS",
+  "team": "Celtics",
+  "color": "#008348",
+  "ink": "#F3F5F9",
+  "shown": "6-5",
+  "real": "6-5",
+  "where": "ON THE ROAD",
+  "answer": 0
+ },
+ "warm": {
+  "t0": 32.65,
+  "prompt_at": 34.28,
+  "names_at": [
+   37.43,
+   38.75
+  ],
+  "letters": [
+   "A",
+   "B"
+  ],
+  "clock": [
+   41.02,
+   46.02
+  ],
+  "ready": 39.69,
+  "up": 46.02,
+  "t1": 50.08,
+  "prompt": "Who averages more points per game this season?",
+  "unit": "PTS / GAME",
+  "answer": 1,
+  "opts": [
+   {
+    "name": "AJ Dybantsa",
+    "team": "WAS",
+    "color": "#e31837",
+    "ink": "#F3F5F9",
+    "val": "17"
+   },
+   {
+    "name": "RJ Barrett",
+    "team": "TOR",
+    "color": "#d91244",
+    "ink": "#F3F5F9",
+    "val": "21"
+   }
+  ]
+ },
+ "final": {
+  "t0": 50.08,
+  "ask_at": 54.97,
+  "stat_at": 56.72,
+  "names_at": [
+   61.54,
+   61.945,
+   62.35,
+   63.16
+  ],
+  "clock": [
+   65.69,
+   75.69
+  ],
+  "ready": 63.93,
+  "up": 75.69,
+  "t1": 80.31,
+  "stats": [
+   {
+    "v": "32",
+    "l": "PTS"
+   },
+   {
+    "v": "14",
+    "l": "REB"
+   },
+   {
+    "v": "4",
+    "l": "AST"
+   },
+   {
+    "v": "36",
+    "l": "MIN"
+   }
+  ],
+  "date": "Wed, Nov 25",
+  "names": [
+   "Sion James",
+   "Nic Claxton",
+   "Davion Mitchell",
+   "Giannis Antetokounmpo"
+  ],
+  "letters": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "hint": null
+ },
+ "clocks": [
+  [
+   20.81,
+   27.14
+  ],
+  [
+   39.69,
+   46.02
+  ],
+  [
+   63.93,
+   75.69
+  ],
+  [
+   75.69,
+   81.31
+  ]
+ ]
+}

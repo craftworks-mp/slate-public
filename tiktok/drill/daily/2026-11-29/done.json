@@ -1,0 +1,23 @@
+{
+ "ok": true,
+ "why": [],
+ "run": "46268591975",
+ "dir": "tiktok/drill/out/2026-11-29-46268591975",
+ "length_s": 80.3,
+ "words": 1.0,
+ "next_last": {
+  "date": "2026-11-29",
+  "id": "2026-11-28-7",
+  "text": "Whose line was thirty two points, fourteen rebounds and four assists?",
+  "answer": "Giannis Antetokounmpo",
+  "letter": "D",
+  "game": {
+   "sport": "NBA",
+   "day": "2026-11-25",
+   "team": "MIA",
+   "opp": "PHI",
+   "won": false,
+   "ot": false
+  }
+ }
+}
