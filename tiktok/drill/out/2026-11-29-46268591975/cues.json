@@ -1,0 +1,190 @@
+{
+ "post_date": "2026-11-29",
+ "length_s": 80.3,
+ "long_enough": true,
+ "sr": 24000,
+ "render_s": 330,
+ "versions": {
+  "qwen-tts": "0.1.1",
+  "torch": "2.15.0+cpu",
+  "transformers": "4.57.3",
+  "accelerate": "1.12.0"
+ },
+ "sampling": {
+  "temperature": 0.7
+ },
+ "ref_speed": "1",
+ "parts": 3,
+ "final_names": [
+  "Sion James",
+  "Nic Claxton",
+  "Davion Mitchell",
+  "Giannis Antetokounmpo"
+ ],
+ "final_pos": [
+  "G",
+  "C",
+  "G",
+  "F"
+ ],
+ "trial_names": [],
+ "next_last": {
+  "date": "2026-11-29",
+  "id": "2026-11-28-7",
+  "text": "Whose line was thirty two points, fourteen rebounds and four assists?",
+  "answer": "Giannis Antetokounmpo",
+  "letter": "D",
+  "game": {
+   "sport": "NBA",
+   "day": "2026-11-25",
+   "team": "MIA",
+   "opp": "PHI",
+   "won": false,
+   "ot": false
+  }
+ },
+ "cues": [
+  {
+   "k": "say",
+   "part": "opener",
+   "text": "Welcome back to the Two-Minute Drill. Last time, we asked: whose line was forty seven points, six rebounds and three assists? The answer was C, in the Lakers' overtime win over the Hornets on November seventeenth.",
+   "start": 0.0,
+   "end": 13.89
+  },
+  {
+   "k": "gap",
+   "s": 0.9,
+   "start": 13.89,
+   "end": 14.79
+  },
+  {
+   "k": "say",
+   "part": "warmup",
+   "text": "Alright, let's warm up. True or false: the Celtics are six and five on the road this season.",
+   "start": 14.79,
+   "end": 20.31
+  },
+  {
+   "k": "gap",
+   "s": 0.5,
+   "start": 20.31,
+   "end": 20.81
+  },
+  {
+   "k": "say",
+   "part": "warmup",
+   "text": "You've got five seconds.",
+   "start": 20.81,
+   "end": 22.14
+  },
+  {
+   "k": "clock",
+   "part": "warmup",
+   "s": 5,
+   "count": [
+    "Three.",
+    "Two.",
+    "One."
+   ],
+   "start": 22.14,
+   "end": 27.14
+  },
+  {
+   "k": "say",
+   "part": "warmup",
+   "text": "Time's up. True. The Celtics are six and five on the road.",
+   "start": 27.14,
+   "end": 32.05
+  },
+  {
+   "k": "gap",
+   "s": 0.6,
+   "start": 32.05,
+   "end": 32.65
+  },
+  {
+   "k": "say",
+   "part": "h2h",
+   "text": "Next up. Who averages more points per game this season? A, or B?",
+   "start": 32.65,
+   "end": 39.19
+  },
+  {
+   "k": "gap",
+   "s": 0.5,
+   "start": 39.19,
+   "end": 39.69
+  },
+  {
+   "k": "say",
+   "part": "h2h",
+   "text": "You've got five seconds.",
+   "start": 39.69,
+   "end": 41.02
+  },
+  {
+   "k": "clock",
+   "part": "h2h",
+   "s": 5,
+   "count": [
+    "Three.",
+    "Two.",
+    "One."
+   ],
+   "start": 41.02,
+   "end": 46.02
+  },
+  {
+   "k": "say",
+   "part": "h2h",
+   "text": "Time's up. It's B, at twenty one a game.",
+   "start": 46.02,
+   "end": 49.48
+  },
+  {
+   "k": "gap",
+   "s": 0.6,
+   "start": 49.48,
+   "end": 50.08
+  },
+  {
+   "k": "say",
+   "part": "final",
+   "text": "Now for the one that counts. This one's for you guys to answer down below. Whose line is it? Thirty two points, fourteen rebounds and four assists, last Wednesday. A, B, C, or D?",
+   "start": 50.08,
+   "end": 63.43
+  },
+  {
+   "k": "gap",
+   "s": 0.5,
+   "start": 63.43,
+   "end": 63.93
+  },
+  {
+   "k": "say",
+   "part": "final",
+   "text": "Ten seconds on the clock.",
+   "start": 63.93,
+   "end": 65.69
+  },
+  {
+   "k": "clock",
+   "part": "final",
+   "s": 10,
+   "count": [
+    "Three.",
+    "Two.",
+    "One."
+   ],
+   "start": 65.69,
+   "end": 75.69
+  },
+  {
+   "k": "say",
+   "part": "final",
+   "text": "Time's up. Drop your guess in the comments, and check out our next video for the answer.",
+   "start": 75.69,
+   "end": 80.31
+  }
+ ]
+}

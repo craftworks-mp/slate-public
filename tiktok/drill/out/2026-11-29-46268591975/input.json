@@ -1,0 +1,134 @@
+{
+ "post_date": "2026-11-29",
+ "pool_date": "2026-11-28",
+ "warmup": {
+  "sport": "NBA",
+  "type": "trend",
+  "tier": 2,
+  "prompt": "True or false: BOS is 6-5 on the road this season.",
+  "options": [
+   "True",
+   "False"
+  ],
+  "answer": 0,
+  "team": {
+   "a": "BOS",
+   "c": "#008348",
+   "x": "#ffffff"
+  },
+  "side": "away",
+  "ws": 6,
+  "ls": 5,
+  "id": "2026-11-28-96",
+  "seconds": 15,
+  "real": [
+   6,
+   5
+  ]
+ },
+ "h2h": {
+  "sport": "NBA",
+  "type": "hilo",
+  "tier": 2,
+  "prompt": "Who averages more points per game this season?",
+  "options": [
+   "AJ Dybantsa",
+   "RJ Barrett"
+  ],
+  "answer": 1,
+  "stat": "points",
+  "unit": "PTS",
+  "teams": [
+   {
+    "a": "WAS",
+    "c": "#e31837",
+    "x": "#002b5c"
+   },
+   {
+    "a": "TOR",
+    "c": "#d91244",
+    "x": "#000000"
+   }
+  ],
+  "vals": [
+   16.7,
+   20.9
+  ],
+  "id": "2026-11-28-68",
+  "seconds": 15
+ },
+ "final": {
+  "sport": "NBA",
+  "type": "line",
+  "tier": 1,
+  "prompt": "Whose line is it? 32 PTS · 14 REB · 4 AST · 36 MIN on Nov 25.",
+  "options": [
+   "Nic Claxton",
+   "Giannis Antetokounmpo",
+   "Sion James",
+   "Davion Mitchell",
+   "Malik Monk",
+   "Landry Shamet"
+  ],
+  "answer": 1,
+  "stats": [
+   {
+    "l": "PTS",
+    "v": 32,
+    "a": 28.4
+   },
+   {
+    "l": "REB",
+    "v": 14,
+    "a": 12.7
+   },
+   {
+    "l": "AST",
+    "v": 4,
+    "a": 5.4
+   },
+   {
+    "l": "MIN",
+    "v": 36,
+    "a": 32.4
+   }
+  ],
+  "when": "Nov 25",
+  "tries": 4,
+  "pos": "F",
+  "hints": {
+   "game": {
+    "a": {
+     "a": "MIA",
+     "c": "#98002e",
+     "x": "#000000"
+    },
+    "h": {
+     "a": "PHI",
+     "c": "#1d428a",
+     "x": "#e01234"
+    },
+    "sa": 104,
+    "sh": 111,
+    "ot": false
+   },
+   "div": "Southeast",
+   "team": {
+    "a": "MIA",
+    "c": "#98002e",
+    "x": "#000000"
+   },
+   "opp": "PHI"
+  },
+  "id": "2026-11-28-7",
+  "seconds": 40,
+  "pos_of": {
+   "Giannis Antetokounmpo": "F",
+   "Landry Shamet": "G",
+   "Sion James": "G",
+   "Malik Monk": "G",
+   "Nic Claxton": "C",
+   "Davion Mitchell": "G"
+  }
+ }
+}
