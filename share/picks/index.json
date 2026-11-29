@@ -1,5 +1,5 @@
 {
- "latest": "2026-11-28",
+ "latest": "2026-11-29",
  "days": {
   "2026-11-18": {
    "file": "2026-11-18-4.jpg",
@@ -66,6 +66,12 @@
    "alt": "Trend Bettors daily model picks for Sat, Nov 28. Main Event: Jabari Walker under 15.5 points + rebounds (-102); Dog Pound: Tyrese Maxey under 6.5 assists (+103); Heat Check: Trae Young under 2.5 rebounds (-103); Mismatch: Kentavious Caldwell-Pope under 11.5 points + rebounds (-127).",
    "graded": 0,
    "n": 4
+  },
+  "2026-11-29": {
+   "file": "2026-11-29.jpg",
+   "alt": "Trend Bettors daily model picks for Sun, Nov 29. Main Event: Bones Hyland under 21.5 points + rebounds + assists (-118); Main Event: Drake London under 5.5 REC (-117); Dog Pound: Herbert Jones under 7.5 points (+102); Dog Pound: Mason Taylor over 2.5 REC (+121); Heat Check: Terrence Shannon Jr. under 23.5 points + rebounds + assists (-106); Heat Check: Quinshon Judkins under 60.5 RYD (-111); Mismatch: Kris Murray under 12.5 points + rebounds + assists (-123).",
+   "graded": 0,
+   "n": 7
   }
  },
  "w": 1200,
