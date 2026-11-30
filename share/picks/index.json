@@ -1,5 +1,5 @@
 {
- "latest": "2026-11-29",
+ "latest": "2026-11-30",
  "days": {
   "2026-11-18": {
    "file": "2026-11-18-4.jpg",
@@ -68,10 +68,16 @@
    "n": 4
   },
   "2026-11-29": {
-   "file": "2026-11-29.jpg",
-   "alt": "Trend Bettors daily model picks for Sun, Nov 29. Main Event: Bones Hyland under 21.5 points + rebounds + assists (-118); Main Event: Drake London under 5.5 REC (-117); Dog Pound: Herbert Jones under 7.5 points (+102); Dog Pound: Mason Taylor over 2.5 REC (+121); Heat Check: Terrence Shannon Jr. under 23.5 points + rebounds + assists (-106); Heat Check: Quinshon Judkins under 60.5 RYD (-111); Mismatch: Kris Murray under 12.5 points + rebounds + assists (-123).",
-   "graded": 0,
+   "file": "2026-11-29-7.jpg",
+   "alt": "Trend Bettors daily model picks for Sun, Nov 29. Main Event: Bones Hyland under 21.5 points + rebounds + assists (-118), lost; Main Event: Drake London under 5.5 REC (-117), lost; Dog Pound: Herbert Jones under 7.5 points (+102), won; Dog Pound: Mason Taylor over 2.5 REC (+121), won; Heat Check: Terrence Shannon Jr. under 23.5 points + rebounds + assists (-106), won; Heat Check: Quinshon Judkins under 60.5 RYD (-111), won; Mismatch: Kris Murray under 12.5 points + rebounds + assists (-123), lost.",
+   "graded": 7,
    "n": 7
+  },
+  "2026-11-30": {
+   "file": "2026-11-30.jpg",
+   "alt": "Trend Bettors daily model picks for Mon, Nov 30. Main Event: Ajay Mitchell under 18.5 points (-104); Main Event: John Metchie III over 7.5 RECY (-120); Dog Pound: Isaiah Joe under 2.5 rebounds (+101); Heat Check: De'Aaron Fox under 9.5 rebounds + assists (-122); Heat Check: Chris Godwin Jr. over 2.5 REC (-134); Mismatch: Quentin Grimes under 19.5 points + rebounds + assists (-115).",
+   "graded": 0,
+   "n": 6
   }
  },
  "w": 1200,
