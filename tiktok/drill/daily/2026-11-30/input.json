@@ -1,0 +1,126 @@
+{
+ "post_date": "2026-11-30",
+ "pool_date": "2026-11-29",
+ "warmup": {
+  "sport": "NBA",
+  "type": "trend",
+  "tier": 1,
+  "prompt": "True or false: BKN is 3-8 on the road this season.",
+  "options": [
+   "True",
+   "False"
+  ],
+  "answer": 1,
+  "team": {
+   "a": "BKN",
+   "c": "#000000",
+   "x": "#ffffff"
+  },
+  "side": "away",
+  "ws": 3,
+  "ls": 8,
+  "id": "2026-11-29-94",
+  "seconds": 15,
+  "real": [
+   4,
+   8
+  ]
+ },
+ "h2h": {
+  "sport": "NBA",
+  "type": "hilo",
+  "tier": 3,
+  "prompt": "Who averages more 3-pointers made per game this season?",
+  "options": [
+   "Cedric Coward",
+   "Aaron Wiggins"
+  ],
+  "answer": 1,
+  "stat": "3-pointers made",
+  "unit": "3PM",
+  "teams": [
+   {
+    "a": "MEM",
+    "c": "#5d76a9",
+    "x": "#12173f"
+   },
+   {
+    "a": "ATL",
+    "c": "#c8102e",
+    "x": "#fdb927"
+   }
+  ],
+  "vals": [
+   2.3,
+   2.8
+  ],
+  "id": "2026-11-29-86",
+  "seconds": 15
+ },
+ "final": {
+  "sport": "NFL",
+  "type": "line",
+  "tier": 1,
+  "prompt": "Whose line is it? 30 CMP · 44 ATT · 345 PASS YDS · 2 PASS TD on Nov 26.",
+  "options": [
+   "Patrick Mahomes",
+   "Caleb Williams",
+   "Josh Allen",
+   "Dak Prescott",
+   "Jared Goff",
+   "Joe Milton III"
+  ],
+  "answer": 1,
+  "stats": [
+   {
+    "l": "CMP",
+    "v": 30,
+    "a": 22.4
+   },
+   {
+    "l": "ATT",
+    "v": 44,
+    "a": 32.8
+   },
+   {
+    "l": "PASS YDS",
+    "v": 345,
+    "a": 259.0
+   },
+   {
+    "l": "PASS TD",
+    "v": 2,
+    "a": 1.5
+   }
+  ],
+  "when": "Nov 26",
+  "tries": 4,
+  "pos": "QB",
+  "hints": {
+   "game": {
+    "a": {
+     "a": "CHI",
+     "c": "#0b1c3a",
+     "x": "#e64100"
+    },
+    "h": {
+     "a": "DET",
+     "c": "#0076b6",
+     "x": "#bbbbbb"
+    },
+    "sa": 39,
+    "sh": 35,
+    "ot": false
+   },
+   "div": "NFC North",
+   "team": {
+    "a": "CHI",
+    "c": "#0b1c3a",
+    "x": "#e64100"
+   },
+   "opp": "DET"
+  },
+  "id": "2026-11-29-187",
+  "seconds": 40
+ }
+}
