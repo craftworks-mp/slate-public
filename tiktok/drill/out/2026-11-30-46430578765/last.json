@@ -1,0 +1,15 @@
+{
+ "date": "2026-11-29",
+ "id": "2026-11-28-7",
+ "text": "Whose line was thirty two points, fourteen rebounds and four assists?",
+ "answer": "Giannis Antetokounmpo",
+ "letter": "D",
+ "game": {
+  "sport": "NBA",
+  "day": "2026-11-25",
+  "team": "MIA",
+  "opp": "PHI",
+  "won": false,
+  "ot": false
+ }
+}

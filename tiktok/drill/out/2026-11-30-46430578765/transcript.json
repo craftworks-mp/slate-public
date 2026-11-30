@@ -1,0 +1,27 @@
+{
+ "text": "Welcome back to the two-minute drill. Last time we asked whose line was 32 points, 14 rebounds, and 4 assists? The answer was D in the Heat's loss to the Sixers last Wednesday. All right, let's warm up. True or false, the Nets are 3-8 on the road this season. You've got five seconds. Three. Two. One. Times up. False. The Nets are 4-8 on the road. Next up. Who averages more threes per game this season? A or B. You've got five seconds. Three. Two. One. Times up. It's B at 3-A game. Now, for the one that counts, this one's for you guys to answer down below. Whose line is it? 30 of 44 passing, three 45 passing yards and two passing touchdowns last Thursday. A, B, C, or D. Ten seconds on the clock. Three. Two. One. Times up. Drop your guess in the comments and check out our next video for the answer.",
+ "match": 0.976,
+ "wpm": 133,
+ "missing": [
+  "four and eight",
+  "a"
+ ],
+ "trial_names": {},
+ "whole_file_match": 0.988,
+ "lines": [
+  {
+   "text": "Time's up. False. The Nets are four and eight on the road.",
+   "match": 0.75,
+   "missing": [
+    "four and eight"
+   ]
+  },
+  {
+   "text": "Time's up. It's B, at three a game.",
+   "match": 0.875,
+   "missing": [
+    "a"
+   ]
+  }
+ ]
+}
