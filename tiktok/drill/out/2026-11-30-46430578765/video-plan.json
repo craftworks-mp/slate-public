@@ -1,0 +1,343 @@
+{
+ "dur": 79.57,
+ "fps": 30,
+ "caps": [
+  {
+   "t0": 0.0,
+   "t1": 1.86,
+   "text": "Welcome back to the Two-Minute Drill."
+  },
+  {
+   "t0": 2.21,
+   "t1": 2.826,
+   "text": "Last time,"
+  },
+  {
+   "t0": 2.826,
+   "t1": 4.226,
+   "text": "we asked: whose line was"
+  },
+  {
+   "t0": 4.226,
+   "t1": 5.29,
+   "text": "thirty two points,"
+  },
+  {
+   "t0": 5.29,
+   "t1": 7.25,
+   "text": "fourteen rebounds and four assists?"
+  },
+  {
+   "t0": 7.75,
+   "t1": 8.846,
+   "text": "The answer was D,"
+  },
+  {
+   "t0": 8.846,
+   "t1": 10.186,
+   "text": "in the Heat's loss to"
+  },
+  {
+   "t0": 10.186,
+   "t1": 11.77,
+   "text": "the Sixers last Wednesday."
+  },
+  {
+   "t0": 12.67,
+   "t1": 13.67,
+   "text": "Alright, let's warm up."
+  },
+  {
+   "t0": 14.02,
+   "t1": 15.308,
+   "text": "True or false: the Nets"
+  },
+  {
+   "t0": 15.308,
+   "t1": 16.543,
+   "text": "are three and eight on"
+  },
+  {
+   "t0": 16.543,
+   "t1": 17.67,
+   "text": "the road this season."
+  },
+  {
+   "t0": 18.17,
+   "t1": 19.5,
+   "text": "You've got five seconds."
+  },
+  {
+   "t0": 24.5,
+   "t1": 25.49,
+   "text": "Time's up."
+  },
+  {
+   "t0": 25.84,
+   "t1": 26.496,
+   "text": "False."
+  },
+  {
+   "t0": 26.88,
+   "t1": 28.194,
+   "text": "The Nets are four and"
+  },
+  {
+   "t0": 28.194,
+   "t1": 29.27,
+   "text": "eight on the road."
+  },
+  {
+   "t0": 29.87,
+   "t1": 31.132,
+   "text": "Next up."
+  },
+  {
+   "t0": 31.5,
+   "t1": 32.988,
+   "text": "Who averages more threes per"
+  },
+  {
+   "t0": 32.988,
+   "t1": 33.86,
+   "text": "game this season?"
+  },
+  {
+   "t0": 34.36,
+   "t1": 36.12,
+   "text": "A, or B?"
+  },
+  {
+   "t0": 36.62,
+   "t1": 37.95,
+   "text": "You've got five seconds."
+  },
+  {
+   "t0": 42.95,
+   "t1": 44.065,
+   "text": "Time's up."
+  },
+  {
+   "t0": 44.415,
+   "t1": 45.307,
+   "text": "It's B,"
+  },
+  {
+   "t0": 45.307,
+   "t1": 47.09,
+   "text": "at three a game."
+  },
+  {
+   "t0": 47.69,
+   "t1": 49.65,
+   "text": "Now for the one that counts."
+  },
+  {
+   "t0": 50.0,
+   "t1": 51.189,
+   "text": "This one's for you guys"
+  },
+  {
+   "t0": 51.189,
+   "t1": 52.23,
+   "text": "to answer down below."
+  },
+  {
+   "t0": 52.58,
+   "t1": 53.83,
+   "text": "Whose line is it?"
+  },
+  {
+   "t0": 54.33,
+   "t1": 56.108,
+   "text": "Thirty of forty four passing,"
+  },
+  {
+   "t0": 56.108,
+   "t1": 57.944,
+   "text": "three forty five passing yards"
+  },
+  {
+   "t0": 57.944,
+   "t1": 59.603,
+   "text": "and two passing touchdowns,"
+  },
+  {
+   "t0": 59.603,
+   "t1": 60.433,
+   "text": "last Thursday."
+  },
+  {
+   "t0": 60.8,
+   "t1": 61.61,
+   "text": "A, B,"
+  },
+  {
+   "t0": 61.61,
+   "t1": 62.69,
+   "text": "C, or D?"
+  },
+  {
+   "t0": 63.19,
+   "t1": 64.95,
+   "text": "Ten seconds on the clock."
+  },
+  {
+   "t0": 74.95,
+   "t1": 75.94,
+   "text": "Time's up."
+  },
+  {
+   "t0": 76.29,
+   "t1": 77.27,
+   "text": "Drop your guess in the"
+  },
+  {
+   "t0": 77.27,
+   "t1": 78.462,
+   "text": "comments, and check out our"
+  },
+  {
+   "t0": 78.462,
+   "t1": 79.57,
+   "text": "next video for the answer."
+  }
+ ],
+ "opener": {
+  "mode": "back",
+  "t0": 0.0,
+  "t1": 12.67,
+  "ask_at": 2.21,
+  "answer_at": 7.75,
+  "question": "Whose line was thirty two points, fourteen rebounds and four assists?",
+  "letter": "D",
+  "answer": "Giannis Antetokounmpo",
+  "game": "Heat's loss to the Sixers \u00b7 Wed, Nov 25"
+ },
+ "tf": {
+  "t0": 12.67,
+  "prompt_at": 14.02,
+  "cards_at": 17.67,
+  "clock": [
+   19.5,
+   24.5
+  ],
+  "ready": 18.17,
+  "up": 24.5,
+  "t1": 29.87,
+  "abbr": "BKN",
+  "team": "Nets",
+  "color": "#000000",
+  "ink": "#F3F5F9",
+  "shown": "3-8",
+  "real": "4-8",
+  "where": "ON THE ROAD",
+  "answer": 1
+ },
+ "warm": {
+  "t0": 29.87,
+  "prompt_at": 31.5,
+  "names_at": [
+   34.36,
+   35.68
+  ],
+  "letters": [
+   "A",
+   "B"
+  ],
+  "clock": [
+   37.95,
+   42.95
+  ],
+  "ready": 36.62,
+  "up": 42.95,
+  "t1": 47.69,
+  "prompt": "Who averages more 3-pointers made per game this season?",
+  "unit": "3PM / GAME",
+  "answer": 1,
+  "opts": [
+   {
+    "name": "Cedric Coward",
+    "team": "MEM",
+    "color": "#5d76a9",
+    "ink": "#F3F5F9",
+    "val": "2"
+   },
+   {
+    "name": "Aaron Wiggins",
+    "team": "ATL",
+    "color": "#c8102e",
+    "ink": "#F3F5F9",
+    "val": "3"
+   }
+  ]
+ },
+ "final": {
+  "t0": 47.69,
+  "ask_at": 52.58,
+  "stat_at": 54.33,
+  "names_at": [
+   60.8,
+   61.205,
+   61.61,
+   62.42
+  ],
+  "clock": [
+   64.95,
+   74.95
+  ],
+  "ready": 63.19,
+  "up": 74.95,
+  "t1": 79.57,
+  "stats": [
+   {
+    "v": "30",
+    "l": "CMP"
+   },
+   {
+    "v": "44",
+    "l": "ATT"
+   },
+   {
+    "v": "345",
+    "l": "PASS YDS"
+   },
+   {
+    "v": "2",
+    "l": "PASS TD"
+   }
+  ],
+  "date": "Thu, Nov 26",
+  "names": [
+   "Patrick Mahomes",
+   "Dak Prescott",
+   "Caleb Williams",
+   "Josh Allen"
+  ],
+  "letters": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "hint": null
+ },
+ "clocks": [
+  [
+   18.17,
+   24.5
+  ],
+  [
+   36.62,
+   42.95
+  ],
+  [
+   63.19,
+   74.95
+  ],
+  [
+   74.95,
+   80.57
+  ]
+ ]
+}

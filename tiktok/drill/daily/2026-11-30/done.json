@@ -1,0 +1,23 @@
+{
+ "ok": true,
+ "why": [],
+ "run": "46430578765",
+ "dir": "tiktok/drill/out/2026-11-30-46430578765",
+ "length_s": 79.6,
+ "words": 0.976,
+ "next_last": {
+  "date": "2026-11-30",
+  "id": "2026-11-29-187",
+  "text": "Whose line was thirty of forty four passing, three forty five passing yards and two passing touchdowns?",
+  "answer": "Caleb Williams",
+  "letter": "C",
+  "game": {
+   "sport": "NFL",
+   "day": "2026-11-26",
+   "team": "CHI",
+   "opp": "DET",
+   "won": true,
+   "ot": false
+  }
+ }
+}
