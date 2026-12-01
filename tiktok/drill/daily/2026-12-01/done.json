@@ -1,0 +1,23 @@
+{
+ "ok": true,
+ "why": [],
+ "run": "46658644561",
+ "dir": "tiktok/drill/out/2026-12-01-46658644561",
+ "length_s": 81.3,
+ "words": 0.965,
+ "next_last": {
+  "date": "2026-12-01",
+  "id": "2026-11-30-21",
+  "text": "Whose line was twenty seven points, three rebounds and eight assists?",
+  "answer": "Jalen Brunson",
+  "letter": "C",
+  "game": {
+   "sport": "NBA",
+   "day": "2026-11-27",
+   "team": "NYK",
+   "opp": "MIA",
+   "won": false,
+   "ot": false
+  }
+ }
+}

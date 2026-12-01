@@ -1,0 +1,346 @@
+{
+ "dur": 81.34,
+ "fps": 30,
+ "caps": [
+  {
+   "t0": 0.0,
+   "t1": 1.86,
+   "text": "Welcome back to the Two-Minute Drill."
+  },
+  {
+   "t0": 2.21,
+   "t1": 2.862,
+   "text": "Last time,"
+  },
+  {
+   "t0": 2.862,
+   "t1": 4.344,
+   "text": "we asked: whose line was"
+  },
+  {
+   "t0": 4.344,
+   "t1": 6.122,
+   "text": "thirty of forty four passing,"
+  },
+  {
+   "t0": 6.122,
+   "t1": 7.96,
+   "text": "three forty five passing yards"
+  },
+  {
+   "t0": 7.96,
+   "t1": 9.56,
+   "text": "and two passing touchdowns?"
+  },
+  {
+   "t0": 10.06,
+   "t1": 11.342,
+   "text": "The answer was C,"
+  },
+  {
+   "t0": 11.342,
+   "t1": 12.98,
+   "text": "in the Bears' win over"
+  },
+  {
+   "t0": 12.98,
+   "t1": 14.69,
+   "text": "the Lions last Thursday."
+  },
+  {
+   "t0": 15.59,
+   "t1": 16.59,
+   "text": "Alright, let's warm up."
+  },
+  {
+   "t0": 16.94,
+   "t1": 18.355,
+   "text": "True or false: the Bills"
+  },
+  {
+   "t0": 18.355,
+   "t1": 19.431,
+   "text": "are five and oh on"
+  },
+  {
+   "t0": 19.431,
+   "t1": 20.62,
+   "text": "the road this season."
+  },
+  {
+   "t0": 21.12,
+   "t1": 22.45,
+   "text": "You've got five seconds."
+  },
+  {
+   "t0": 27.45,
+   "t1": 28.44,
+   "text": "Time's up."
+  },
+  {
+   "t0": 28.79,
+   "t1": 29.61,
+   "text": "True."
+  },
+  {
+   "t0": 29.96,
+   "t1": 31.31,
+   "text": "The Bills are five and"
+  },
+  {
+   "t0": 31.31,
+   "t1": 32.19,
+   "text": "oh on the road."
+  },
+  {
+   "t0": 32.79,
+   "t1": 34.052,
+   "text": "Next up."
+  },
+  {
+   "t0": 34.42,
+   "t1": 36.08,
+   "text": "Who averages more rushing yards"
+  },
+  {
+   "t0": 36.08,
+   "t1": 37.17,
+   "text": "per game this season?"
+  },
+  {
+   "t0": 37.67,
+   "t1": 39.43,
+   "text": "A, or B?"
+  },
+  {
+   "t0": 39.93,
+   "t1": 41.26,
+   "text": "You've got five seconds."
+  },
+  {
+   "t0": 46.26,
+   "t1": 47.25,
+   "text": "Time's up."
+  },
+  {
+   "t0": 47.6,
+   "t1": 48.288,
+   "text": "It's A,"
+  },
+  {
+   "t0": 48.288,
+   "t1": 50.18,
+   "text": "at forty seven a game."
+  },
+  {
+   "t0": 50.78,
+   "t1": 52.74,
+   "text": "Now for the one that counts."
+  },
+  {
+   "t0": 53.09,
+   "t1": 54.279,
+   "text": "This one's for you guys"
+  },
+  {
+   "t0": 54.279,
+   "t1": 55.32,
+   "text": "to answer down below."
+  },
+  {
+   "t0": 55.67,
+   "t1": 56.92,
+   "text": "Whose line is it?"
+  },
+  {
+   "t0": 57.42,
+   "t1": 58.924,
+   "text": "Twenty seven points,"
+  },
+  {
+   "t0": 58.924,
+   "t1": 61.36,
+   "text": "three rebounds and eight assists,"
+  },
+  {
+   "t0": 61.36,
+   "t1": 62.22,
+   "text": "last Friday."
+  },
+  {
+   "t0": 62.57,
+   "t1": 63.38,
+   "text": "A, B,"
+  },
+  {
+   "t0": 63.38,
+   "t1": 64.46,
+   "text": "C, or D?"
+  },
+  {
+   "t0": 64.96,
+   "t1": 66.72,
+   "text": "Ten seconds on the clock."
+  },
+  {
+   "t0": 76.72,
+   "t1": 77.71,
+   "text": "Time's up."
+  },
+  {
+   "t0": 78.06,
+   "t1": 79.04,
+   "text": "Drop your guess in the"
+  },
+  {
+   "t0": 79.04,
+   "t1": 80.232,
+   "text": "comments, and check out our"
+  },
+  {
+   "t0": 80.232,
+   "t1": 81.34,
+   "text": "next video for the answer."
+  }
+ ],
+ "opener": {
+  "mode": "back",
+  "t0": 0.0,
+  "t1": 15.59,
+  "ask_at": 2.21,
+  "answer_at": 10.06,
+  "question": "Whose line was thirty of forty four passing, three forty five passing yards and two passing touchdowns?",
+  "letter": "C",
+  "answer": "Caleb Williams",
+  "game": "Bears' win over the Lions \u00b7 Thu, Nov 26"
+ },
+ "tf": {
+  "t0": 15.59,
+  "prompt_at": 16.94,
+  "cards_at": 20.62,
+  "clock": [
+   22.45,
+   27.45
+  ],
+  "ready": 21.12,
+  "up": 27.45,
+  "t1": 32.79,
+  "abbr": "BUF",
+  "team": "Bills",
+  "color": "#00338d",
+  "ink": "#F3F5F9",
+  "shown": "5-0",
+  "real": "5-0",
+  "where": "ON THE ROAD",
+  "answer": 0
+ },
+ "warm": {
+  "t0": 32.79,
+  "prompt_at": 34.42,
+  "names_at": [
+   37.67,
+   38.99
+  ],
+  "letters": [
+   "A",
+   "B"
+  ],
+  "clock": [
+   41.26,
+   46.26
+  ],
+  "ready": 39.93,
+  "up": 46.26,
+  "t1": 50.78,
+  "prompt": "Who averages more rushing yards per game this season?",
+  "unit": "RUSH YDS / GAME",
+  "answer": 0,
+  "opts": [
+   {
+    "name": "Quinshon Judkins",
+    "team": "CLE",
+    "color": "#472a08",
+    "ink": "#F3F5F9",
+    "val": "47"
+   },
+   {
+    "name": "Khalil Herbert",
+    "team": "ATL",
+    "color": "#a71930",
+    "ink": "#F3F5F9",
+    "val": "7"
+   }
+  ]
+ },
+ "final": {
+  "t0": 50.78,
+  "ask_at": 55.67,
+  "stat_at": 57.42,
+  "names_at": [
+   62.57,
+   62.975,
+   63.38,
+   64.19
+  ],
+  "clock": [
+   66.72,
+   76.72
+  ],
+  "ready": 64.96,
+  "up": 76.72,
+  "t1": 81.34,
+  "stats": [
+   {
+    "v": "27",
+    "l": "PTS"
+   },
+   {
+    "v": "3",
+    "l": "REB"
+   },
+   {
+    "v": "8",
+    "l": "AST"
+   },
+   {
+    "v": "40",
+    "l": "MIN"
+   }
+  ],
+  "date": "Fri, Nov 27",
+  "names": [
+   "Stephon Castle",
+   "Jonathan Kuminga",
+   "Jalen Brunson",
+   "Will Richard"
+  ],
+  "letters": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "hint": {
+   "t0": 71.78,
+   "text": "he's a guard"
+  }
+ },
+ "clocks": [
+  [
+   21.12,
+   27.45
+  ],
+  [
+   39.93,
+   46.26
+  ],
+  [
+   64.96,
+   76.72
+  ],
+  [
+   76.72,
+   82.34
+  ]
+ ]
+}
