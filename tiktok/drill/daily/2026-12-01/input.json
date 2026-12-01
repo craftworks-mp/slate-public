@@ -1,0 +1,134 @@
+{
+ "post_date": "2026-12-01",
+ "pool_date": "2026-11-30",
+ "warmup": {
+  "sport": "NFL",
+  "type": "trend",
+  "tier": 1,
+  "prompt": "True or false: BUF is 5-0 on the road this season.",
+  "options": [
+   "True",
+   "False"
+  ],
+  "answer": 0,
+  "team": {
+   "a": "BUF",
+   "c": "#00338d",
+   "x": "#d50a0a"
+  },
+  "side": "away",
+  "ws": 5,
+  "ls": 0,
+  "id": "2026-11-30-271",
+  "seconds": 15,
+  "real": [
+   5,
+   0
+  ]
+ },
+ "h2h": {
+  "sport": "NFL",
+  "type": "hilo",
+  "tier": 1,
+  "prompt": "Who averages more rushing yards per game this season?",
+  "options": [
+   "Quinshon Judkins",
+   "Khalil Herbert"
+  ],
+  "answer": 0,
+  "stat": "rushing yards",
+  "unit": "RUSH YDS",
+  "teams": [
+   {
+    "a": "CLE",
+    "c": "#472a08",
+    "x": "#ff3c00"
+   },
+   {
+    "a": "ATL",
+    "c": "#a71930",
+    "x": "#000000"
+   }
+  ],
+  "vals": [
+   47.0,
+   7.0
+  ],
+  "id": "2026-11-30-256",
+  "seconds": 15
+ },
+ "final": {
+  "sport": "NBA",
+  "type": "line",
+  "tier": 2,
+  "prompt": "Whose line is it? 27 PTS · 3 REB · 8 AST · 40 MIN on Nov 27.",
+  "options": [
+   "Jonathan Kuminga",
+   "Stephon Castle",
+   "Will Richard",
+   "Jalen Brunson",
+   "Isaiah Joe",
+   "Brayden Burries"
+  ],
+  "answer": 3,
+  "stats": [
+   {
+    "l": "PTS",
+    "v": 27,
+    "a": 26.2
+   },
+   {
+    "l": "REB",
+    "v": 3,
+    "a": 3.1
+   },
+   {
+    "l": "AST",
+    "v": 8,
+    "a": 6.0
+   },
+   {
+    "l": "MIN",
+    "v": 40,
+    "a": 34.6
+   }
+  ],
+  "when": "Nov 27",
+  "tries": 4,
+  "pos": "G",
+  "hints": {
+   "game": {
+    "a": {
+     "a": "MIA",
+     "c": "#98002e",
+     "x": "#000000"
+    },
+    "h": {
+     "a": "NYK",
+     "c": "#1d428a",
+     "x": "#f58426"
+    },
+    "sa": 108,
+    "sh": 105,
+    "ot": false
+   },
+   "div": "Atlantic",
+   "team": {
+    "a": "NYK",
+    "c": "#1d428a",
+    "x": "#f58426"
+   },
+   "opp": "MIA"
+  },
+  "id": "2026-11-30-21",
+  "seconds": 40,
+  "pos_of": {
+   "Will Richard": "G",
+   "Jonathan Kuminga": "F",
+   "Isaiah Joe": "G",
+   "Stephon Castle": "G",
+   "Jalen Brunson": "G",
+   "Brayden Burries": "G"
+  }
+ }
+}
