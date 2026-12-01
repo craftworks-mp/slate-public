@@ -1,0 +1,35 @@
+{
+ "text": "Welcome back to the two-minute drill. Last time we asked whose line was 30 of 44 passing, three 45 passing yards, and two passing touchdowns. The answer was C and the Bears win over the Lions last Thursday. All right, let's warm up. True or false, the Bills are 5-0 on the road this season. You've got five seconds, three, two, one, time's up. True. The Bills are 5-0 on the road. Next up, who averages more rushing yards per game this season? A or B. You've got five seconds, three, two, one, time's up. It's A at 47 a game. Now for the one that counts. This one's for you guys to answer down below. Whose line is it? 27 points, three rebounds, and eight assists last Friday. A, B, C, or D. 10 seconds on the clock. Hent is a guard. Three, two, one, time's up. Drop your guess in the comments and check out our next video for the answer.",
+ "match": 0.965,
+ "wpm": 133,
+ "missing": [
+  "and oh",
+  "and oh",
+  "hint he's"
+ ],
+ "trial_names": {},
+ "whole_file_match": 0.959,
+ "lines": [
+  {
+   "text": "Alright, let's warm up. True or false: the Bills are five and oh on the road this season.",
+   "match": 0.889,
+   "missing": [
+    "and oh"
+   ]
+  },
+  {
+   "text": "Time's up. True. The Bills are five and oh on the road.",
+   "match": 0.833,
+   "missing": [
+    "and oh"
+   ]
+  },
+  {
+   "text": "Three. Two. One.",
+   "match": 0.714,
+   "missing": [
+    "hint he's"
+   ]
+  }
+ ]
+}
