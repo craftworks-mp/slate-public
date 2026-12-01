@@ -1,0 +1,15 @@
+{
+ "date": "2026-11-30",
+ "id": "2026-11-29-187",
+ "text": "Whose line was thirty of forty four passing, three forty five passing yards and two passing touchdowns?",
+ "answer": "Caleb Williams",
+ "letter": "C",
+ "game": {
+  "sport": "NFL",
+  "day": "2026-11-26",
+  "team": "CHI",
+  "opp": "DET",
+  "won": true,
+  "ot": false
+ }
+}
