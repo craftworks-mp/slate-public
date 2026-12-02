@@ -1,5 +1,5 @@
 {
- "latest": "2026-12-01",
+ "latest": "2026-12-02",
  "days": {
   "2026-11-18": {
    "file": "2026-11-18-4.jpg",
@@ -80,10 +80,16 @@
    "n": 6
   },
   "2026-12-01": {
-   "file": "2026-12-01.jpg",
-   "alt": "Trend Bettors daily model picks for Tue, Dec 1. Main Event: Rudy Gobert under 9.5 points (-106); Heat Check: Terrence Shannon Jr. under 7.5 rebounds + assists (-115); Mismatch: Jaden McDaniels under 27.5 points + rebounds + assists (-111).",
-   "graded": 0,
+   "file": "2026-12-01-3.jpg",
+   "alt": "Trend Bettors daily model picks for Tue, Dec 1. Main Event: Rudy Gobert under 9.5 points (-106), lost; Heat Check: Terrence Shannon Jr. under 7.5 rebounds + assists (-115), won; Mismatch: Jaden McDaniels under 27.5 points + rebounds + assists (-111), won.",
+   "graded": 3,
    "n": 3
+  },
+  "2026-12-02": {
+   "file": "2026-12-02.jpg",
+   "alt": "Trend Bettors daily model picks for Wed, Dec 2. Main Event: Terrence Shannon Jr. under 23.5 points + rebounds + assists (-113); Dog Pound: Goga Bitadze under 6.5 rebounds (+103); Heat Check: Allen Graves under 1.5 assists (-120); Mismatch: Luka Doncic under 6.5 rebounds (+100).",
+   "graded": 0,
+   "n": 4
   }
  },
  "w": 1200,
