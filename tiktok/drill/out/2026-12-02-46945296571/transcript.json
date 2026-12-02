@@ -1,0 +1,35 @@
+{
+ "text": "Two minute drill true or false. The Bucks are two and seven at home this season. You've got five seconds Three two one times up false. The Bucks are 108 at home next up Who averages more points per game this season a or B? You've got five seconds three two one Time's up. It's B at 26 a game Now for the one that counts This one's for you guys to answer down below Whose line is it? 47 points six rebounds and three assists last Tuesday ABC or D 10 seconds on the clock Hint he's a guard three two one Time's up Drop your guess in the comments Last time we asked whose line was 37 points five rebounds and one assist The answer was C in the Sixers win over the Nets last Monday Check out our next video for the answer",
+ "match": 0.974,
+ "wpm": 152,
+ "missing": [
+  "and",
+  "and",
+  "hint he's"
+ ],
+ "trial_names": {},
+ "whole_file_match": 0.974,
+ "lines": [
+  {
+   "text": "True or false: the Bucks are two and seven at home this season.",
+   "match": 0.923,
+   "missing": [
+    "and"
+   ]
+  },
+  {
+   "text": "Time's up. False. The Bucks are one and eight at home.",
+   "match": 0.909,
+   "missing": [
+    "and"
+   ]
+  },
+  {
+   "text": "Three. Two. One.",
+   "match": 0.714,
+   "missing": [
+    "hint he's"
+   ]
+  }
+ ]
+}
