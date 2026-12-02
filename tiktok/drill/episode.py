@@ -37,7 +37,7 @@ HINT_AT = 5  # the final clock's 5-s mark: "Hint: he's a guard." (owner 11/22 17
 POS_WORD = {"G": "guard", "F": "forward", "C": "center"}
 PARTS = ["warmup", "h2h", "final"]  # the three clocks, in order
 PLAYERS = os.path.join(os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))), "players", "nba")
-OPEN_GAP = 0.25  # after the two-word title, before the first question: the video opens on the question (owner 12/02)
+OPEN_GAP = 0.25  # after the short title line, before the first question (owner 12/02)
 TEAMS = json.load(open(os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "teams.json")))["teams"]
 # TikTok shorts are pure sports prediction (owner 11/21 20:27): none of these, on screen or in the voice.
 BET = re.compile(r"\b(odds|bets?|betting|wagers?|units?|sportsbooks?|parlays?|spreads?|cover(s|ed)?|moneylines?|"
@@ -186,8 +186,9 @@ def build(inp, last=None):
                       **({"hint": {"at": HINT_AT, "text": f"Hint: he's a {hint}."}} if hint else {})})
 
     # owner 12/02 (card 20261202-tb-drill-retention): viewers left in ~3 s while the open was a welcome and last
-    # Drill's recap, so the first question is heard at once and the recap plays at the very end, for those who stay
-    say("opener", "Two-Minute Drill.")
+    # Drill's recap, so the open is a short title over the hook card (a peek at today's final), then the first question;
+    # the recap waits until just before the final (card 20261202-tb-drill-captions-build)
+    say("opener", "Two-Minute Drill. Three questions, beat the clock.")
     gap(OPEN_GAP)
     # host flow (owner 11/22 20:1x): spoken bridges instead of question numbers
     team, where = tf_team(t), WHERE[t["side"]]
@@ -203,6 +204,9 @@ def build(inp, last=None):
     clock("h2h", s=QUICK)
     say("h2h", f"Time's up. It's {'AB'[w['answer']]}, at {words(round(w['vals'][w['answer']]))} a game.")
     gap(0.6)
+    if last:
+        say("recap", f"Last time, we asked: {last['text'][0].lower()}{last['text'][1:]} {recap(last, post)}")
+        gap(0.6)
     n = four(f)
     hint = hint_word(f, n)
     say("final", "Now for the one that counts. This one's for you guys to answer down below. Whose line is it? "
@@ -210,14 +214,7 @@ def build(inp, last=None):
     gap(BEAT)
     say("final", "Ten seconds on the clock.")
     clock("final", hint)
-    if last:
-        say("final", "Time's up. Drop your guess in the comments.")
-        gap(0.5)
-        say("final", f"Last time, we asked: {last['text'][0].lower()}{last['text'][1:]} {recap(last, post)}")
-        gap(0.4)
-        say("final", "Check out our next video for the answer.")
-    else:
-        say("final", "Time's up. Drop your guess in the comments, and check out our next video for the answer.")
+    say("final", "Time's up. Drop your guess in the comments, and check out our next video for the answer.")
     pos = f.get("pos_of") or {}
     return {"post_date": inp["post_date"], "steps": steps, "final_names": n,
             "final_pos": [pos.get(x) for x in n], "answer_pos": pos.get(f["options"][f["answer"]]),

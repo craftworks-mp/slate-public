@@ -56,12 +56,12 @@ def test_screen_matches_the_input():
         "Bucks", "MIL", "2-7", "1-8", "AT HOME", 1)
     assert M.plan(*HINT)["tf"]["answer"] == 0 and M.plan(*HINT)["tf"]["real"] == "7-1"
     assert [s["v"] + s["l"] for s in D["final"]["stats"]] == [f"{s['v']}{s['l']}" for s in inp["final"]["stats"]]
-    r = D["final"]["recap"]  # last Drill's answer plays at the end (owner 12/02)
+    r = D["recap"]  # last Drill's answer comes just before the final (card 20261202-tb-drill-captions-build)
     assert D["final"]["date"] == "Tue, Nov 17" and r["letter"] == "C"
     assert r["game"] == "Sixers' win over the Nets · Mon, Nov 16"
-    assert D["opener"]["tag"] == M.TAG and D["opener"]["t1"] - D["opener"]["t0"] < 2, "the first question comes at once"
-    assert D["final"]["t1"] <= r["t0"] < r["answer_at"] < r["outro_at"] <= D["dur"], "recap sits before the closing line"
-    assert M.plan(M.fake_run(SAMPLE, None), SAMPLE, None)["final"]["recap"] is None, "none on the very first Drill"
+    assert D["opener"]["tag"] == M.TAG and D["opener"]["t1"] - D["opener"]["t0"] < 4, "the first question comes quickly"
+    assert D["warm"]["up"] < r["t0"] < r["answer_at"] < r["t1"] == D["final"]["t0"], "recap sits right before the final"
+    assert M.plan(M.fake_run(SAMPLE, None), SAMPLE, None)["recap"] is None, "none on the very first Drill"
     # the voice says the answer's average rounded: "at twenty six a game"
     up = next(c for c in run["cues"] if c["k"] == "say" and c["text"].startswith("Time's up. It's"))
     assert "twenty six" in up["text"] and w["opts"][w["answer"]]["val"] == "26"
@@ -96,7 +96,7 @@ def test_refuses_a_mismatched_input():
     hq = next(c for c in letters["cues"] if c.get("part") == "h2h" and c["k"] == "say")
     hq["text"] = hq["text"].replace("A, or B?", "Cade Cunningham, or Paul George?")
     assert raises(M.plan, letters, inp, last)  # the voice has to say the letters
-    assert raises(M.plan, run, inp, None)  # the voice reads the end recap, so the last-answer input is needed
+    assert raises(M.plan, run, inp, None)  # the voice reads the recap, so the last-answer input is needed
     other = copy.deepcopy(inp)
     other["post_date"] = "2026-11-23"
     assert raises(M.plan, run, other, last)
@@ -123,6 +123,39 @@ def test_captions_cover_every_line():
     shown = " ".join(c["text"] for c in D["caps"]).split()
     assert said == shown
     assert all(c["t0"] < c["t1"] for c in D["caps"]) and all(len(c["text"].split()) <= 6 for c in D["caps"])
+
+
+def test_word_captions():
+    """Look A uppercase (card 20261202-tb-drill-captions-build): two-line groups inside a sentence, every word once."""
+    run, inp, last = RECAP
+    D = M.plan(run, inp, last)
+    said = " ".join(c["text"] for c in run["cues"] if c["k"] == "say").split()
+    assert [x["w"] for g in D["groups"] for x in g["w"]] == said
+    for g in D["groups"]:
+        text = " ".join(x["w"] for x in g["w"])
+        assert len(text) <= M.CAP_MAX or len(g["w"]) < 4, text
+        assert g["t0"] < g["t1"] and all(x["t0"] <= x["t1"] for x in g["w"])
+        assert [x["t0"] for x in g["w"]] == sorted(x["t0"] for x in g["w"])
+    gs = D["groups"]
+    assert all(a["t1"] <= b["t0"] + 1e-6 for a, b in zip(gs, gs[1:])), "one group on screen at a time"
+    icons = {" ".join(x["w"] for x in g["w"]): g["icon"] for g in gs}
+    assert icons["You've got five seconds."] == "clock" and icons["Ten seconds on the clock."] == "clock"
+    assert icons["False."] == "check" and icons["It's B, at twenty six a game."] == "check"
+    k = {x["w"]: x["k"] for g in gs for x in g["w"]}
+    assert k["Bucks"] == "team" and k["seven"] == "num" and k["False."] == "tf" and k["A,"] == "let" and k["counts."] == ""
+    # hidden only while a clock runs (and on the end card)
+    hide = D["hide"]
+    assert hide[0] == D["tf"]["clock"] and hide[1] == D["warm"]["clock"] and hide[2] == D["final"]["clock"]
+
+
+def test_recut_of_a_welcome_back_render():
+    """12/02's daily render opened with 'Welcome back' + the recap: a re-cut shows the hook card, then the recap."""
+    fx = load(os.path.join(HERE, "fixtures", "legacy-opener-recap.json"))
+    D = M.plan(fx["run"], fx["input"], fx["last"])
+    r, o = D["recap"], D["opener"]
+    assert 1 < r["t0"] < 3 and r["t1"] == D["tf"]["t0"] and o["tag"] == "", "hook card for the first ~2 s, then the recap"
+    assert r["t0"] < r["answer_at"] < r["t1"] and r["letter"] == fx["last"]["letter"]
+    assert D["dur"] >= M.MIN_S
 
 
 def test_long_enough():

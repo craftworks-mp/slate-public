@@ -26,6 +26,9 @@ on:
       video_from:
         description: 'Video only: a tiktok/drill/out folder name to re-cut with no new voice (blank = render a new episode + its video)'
         default: ''
+      recut_day:
+        description: 'With video_from: also save the re-cut as a plain tiktok/drill/daily/<day>/drill-recut.mp4 for a hand upload (YYYY-MM-DD; blank = encrypted only)'
+        default: ''
 permissions:
   contents: write
 concurrency:
@@ -246,6 +249,15 @@ jobs:
         run: |
           O="tiktok/drill/daily/$DAY"
           python tiktok/drill/daily.py gate "$D" "$O" "$RUNNER_TEMP/v/episode.mp4" ${{ github.run_id }}
+      - name: Plain re-cut for a hand upload (owner OK 12/02, card 20261202-tb-drill-captions-build)
+        if: inputs.video_from != '' && inputs.recut_day != ''
+        env:
+          RD: ${{ inputs.recut_day }}
+        run: |
+          [[ "$RD" =~ ^20[0-9]{2}-[01][0-9]-[0-3][0-9]$ ]] || { echo "recut_day must look like 2026-12-02"; exit 1; }
+          mkdir -p "tiktok/drill/daily/$RD"
+          cp "$RUNNER_TEMP/v/episode.mp4" "tiktok/drill/daily/$RD/drill-recut.mp4"
+          ls -la "tiktok/drill/daily/$RD/drill-recut.mp4"
       - name: Encrypt the video (his voice is in it; this repo is public)
         env:
           KEY: ${{ secrets.VOICE_REF_KEY }}
@@ -253,13 +265,17 @@ jobs:
           gpg --batch --yes --quiet --pinentry-mode loopback --passphrase "$KEY" --symmetric --cipher-algo AES256 -o "$D/episode.mp4.gpg" "$RUNNER_TEMP/v/episode.mp4"
           rm -rf "$RUNNER_TEMP/v" "$D/stills"
       - name: Commit
+        env:
+          RD: ${{ inputs.recut_day }}
         run: |
-          # the only plain video allowed: a daily Drill that passed the gate (it goes public on TikTok anyway)
-          ! git status --porcelain --untracked-files=all | grep -E '\.(wav|mp4)$' | grep -v -E '^\?\? tiktok/drill/daily/[0-9-]+/drill\.mp4$' || { echo "plain audio or video in the tree"; exit 1; }
+          # the only plain videos allowed: a daily Drill that passed the gate, or a re-cut for a hand upload (both go
+          # public on TikTok anyway)
+          ! git status --porcelain --untracked-files=all | grep -E '\.(wav|mp4)$' | grep -v -E '^(\?\?|A |M | M) tiktok/drill/daily/[0-9-]+/drill(-recut)?\.mp4$' || { echo "plain audio or video in the tree"; exit 1; }
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add "$D/episode.mp4.gpg" "$D/video-plan.json"
           if [ "$DAILY" = true ]; then git add "tiktok/drill/daily/$DAY/done.json"; [ -e "tiktok/drill/daily/$DAY/drill.mp4" ] && git add "tiktok/drill/daily/$DAY/drill.mp4"; fi
+          if [ -n "$RD" ] && [ -e "tiktok/drill/daily/$RD/drill-recut.mp4" ]; then git add "tiktok/drill/daily/$RD/drill-recut.mp4"; fi
           git commit -qm "TikTok Drill video [skip ci]" || exit 0
           for i in 1 2 3 4; do git pull --rebase --autostash -q && git push -q && exit 0; sleep $((i * 10)); done
           exit 1
