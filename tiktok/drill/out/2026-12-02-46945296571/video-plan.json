@@ -1,0 +1,341 @@
+{
+ "dur": 78.22,
+ "fps": 30,
+ "caps": [
+  {
+   "t0": 0.0,
+   "t1": 2.24,
+   "text": "Two-Minute Drill."
+  },
+  {
+   "t0": 2.49,
+   "t1": 3.772,
+   "text": "True or false: the Bucks"
+  },
+  {
+   "t0": 3.772,
+   "t1": 4.848,
+   "text": "are two and seven at"
+  },
+  {
+   "t0": 4.848,
+   "t1": 5.72,
+   "text": "home this season."
+  },
+  {
+   "t0": 6.22,
+   "t1": 7.55,
+   "text": "You've got five seconds."
+  },
+  {
+   "t0": 12.55,
+   "t1": 13.54,
+   "text": "Time's up."
+  },
+  {
+   "t0": 13.89,
+   "t1": 14.546,
+   "text": "False."
+  },
+  {
+   "t0": 14.93,
+   "t1": 16.146,
+   "text": "The Bucks are one and"
+  },
+  {
+   "t0": 16.146,
+   "t1": 16.92,
+   "text": "eight at home."
+  },
+  {
+   "t0": 17.52,
+   "t1": 18.782,
+   "text": "Next up."
+  },
+  {
+   "t0": 19.15,
+   "t1": 20.821,
+   "text": "Who averages more points per"
+  },
+  {
+   "t0": 20.821,
+   "t1": 21.8,
+   "text": "game this season?"
+  },
+  {
+   "t0": 22.3,
+   "t1": 24.06,
+   "text": "A, or B?"
+  },
+  {
+   "t0": 24.56,
+   "t1": 25.89,
+   "text": "You've got five seconds."
+  },
+  {
+   "t0": 30.89,
+   "t1": 31.88,
+   "text": "Time's up."
+  },
+  {
+   "t0": 32.23,
+   "t1": 32.887,
+   "text": "It's B,"
+  },
+  {
+   "t0": 32.887,
+   "t1": 34.61,
+   "text": "at twenty six a game."
+  },
+  {
+   "t0": 35.21,
+   "t1": 37.17,
+   "text": "Now for the one that counts."
+  },
+  {
+   "t0": 37.52,
+   "t1": 38.709,
+   "text": "This one's for you guys"
+  },
+  {
+   "t0": 38.709,
+   "t1": 39.75,
+   "text": "to answer down below."
+  },
+  {
+   "t0": 40.1,
+   "t1": 41.35,
+   "text": "Whose line is it?"
+  },
+  {
+   "t0": 41.85,
+   "t1": 43.116,
+   "text": "Forty seven points,"
+  },
+  {
+   "t0": 43.116,
+   "t1": 45.142,
+   "text": "six rebounds and three assists,"
+  },
+  {
+   "t0": 45.142,
+   "t1": 45.965,
+   "text": "last Tuesday."
+  },
+  {
+   "t0": 46.32,
+   "t1": 47.13,
+   "text": "A, B,"
+  },
+  {
+   "t0": 47.13,
+   "t1": 48.21,
+   "text": "C, or D?"
+  },
+  {
+   "t0": 48.71,
+   "t1": 50.47,
+   "text": "Ten seconds on the clock."
+  },
+  {
+   "t0": 60.47,
+   "t1": 61.46,
+   "text": "Time's up."
+  },
+  {
+   "t0": 61.81,
+   "t1": 63.85,
+   "text": "Drop your guess in the comments."
+  },
+  {
+   "t0": 64.35,
+   "t1": 65.096,
+   "text": "Last time,"
+  },
+  {
+   "t0": 65.096,
+   "t1": 66.79,
+   "text": "we asked: whose line was"
+  },
+  {
+   "t0": 66.79,
+   "t1": 68.213,
+   "text": "thirty seven points,"
+  },
+  {
+   "t0": 68.213,
+   "t1": 70.179,
+   "text": "five rebounds and one assist?"
+  },
+  {
+   "t0": 70.69,
+   "t1": 72.053,
+   "text": "The answer was C,"
+  },
+  {
+   "t0": 72.053,
+   "t1": 73.87,
+   "text": "in the Sixers' win over"
+  },
+  {
+   "t0": 73.87,
+   "t1": 75.46,
+   "text": "the Nets last Monday."
+  },
+  {
+   "t0": 75.86,
+   "t1": 77.335,
+   "text": "Check out our next video"
+  },
+  {
+   "t0": 77.335,
+   "t1": 78.22,
+   "text": "for the answer."
+  }
+ ],
+ "opener": {
+  "mode": "back",
+  "t0": 0.0,
+  "t1": 2.49,
+  "tag": "Last Drill's answer at the end"
+ },
+ "tf": {
+  "t0": 2.49,
+  "prompt_at": 2.49,
+  "cards_at": 5.72,
+  "clock": [
+   7.55,
+   12.55
+  ],
+  "ready": 6.22,
+  "up": 12.55,
+  "t1": 17.52,
+  "abbr": "MIL",
+  "team": "Bucks",
+  "color": "#00471b",
+  "ink": "#F3F5F9",
+  "shown": "2-7",
+  "real": "1-8",
+  "where": "AT HOME",
+  "answer": 1
+ },
+ "warm": {
+  "t0": 17.52,
+  "prompt_at": 19.15,
+  "names_at": [
+   22.3,
+   23.62
+  ],
+  "letters": [
+   "A",
+   "B"
+  ],
+  "clock": [
+   25.89,
+   30.89
+  ],
+  "ready": 24.56,
+  "up": 30.89,
+  "t1": 35.21,
+  "prompt": "Who averages more points per game this season?",
+  "unit": "PTS / GAME",
+  "answer": 1,
+  "opts": [
+   {
+    "name": "Paul George",
+    "team": "BOS",
+    "color": "#008348",
+    "ink": "#F3F5F9",
+    "val": "20"
+   },
+   {
+    "name": "Cade Cunningham",
+    "team": "DET",
+    "color": "#1d428a",
+    "ink": "#F3F5F9",
+    "val": "26"
+   }
+  ]
+ },
+ "final": {
+  "t0": 35.21,
+  "ask_at": 40.1,
+  "stat_at": 41.85,
+  "names_at": [
+   46.32,
+   46.725,
+   47.13,
+   47.94
+  ],
+  "clock": [
+   50.47,
+   60.47
+  ],
+  "ready": 48.71,
+  "up": 60.47,
+  "t1": 63.85,
+  "recap": {
+   "t0": 64.35,
+   "ask_at": 64.35,
+   "answer_at": 70.69,
+   "outro_at": 75.86,
+   "question": "Whose line was thirty seven points, five rebounds and one assist?",
+   "letter": "C",
+   "answer": "Joel Embiid",
+   "game": "Sixers' win over the Nets \u00b7 Mon, Nov 16"
+  },
+  "stats": [
+   {
+    "v": "47",
+    "l": "PTS"
+   },
+   {
+    "v": "6",
+    "l": "REB"
+   },
+   {
+    "v": "3",
+    "l": "AST"
+   },
+   {
+    "v": "42",
+    "l": "MIN"
+   }
+  ],
+  "date": "Tue, Nov 17",
+  "names": [
+   "Kevin Huerter",
+   "Collin Murray-Boyles",
+   "Quentin Grimes",
+   "LaMelo Ball"
+  ],
+  "letters": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "hint": {
+   "t0": 55.53,
+   "text": "he's a guard"
+  }
+ },
+ "clocks": [
+  [
+   6.22,
+   12.55
+  ],
+  [
+   24.56,
+   30.89
+  ],
+  [
+   48.71,
+   60.47
+  ],
+  [
+   60.47,
+   79.22
+  ]
+ ]
+}
