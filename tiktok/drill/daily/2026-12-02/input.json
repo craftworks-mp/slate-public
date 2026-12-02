@@ -1,0 +1,126 @@
+{
+ "post_date": "2026-12-02",
+ "pool_date": "2026-12-01",
+ "warmup": {
+  "sport": "NFL",
+  "type": "trend",
+  "tier": 2,
+  "prompt": "True or false: NE is 2-2 at home this season.",
+  "options": [
+   "True",
+   "False"
+  ],
+  "answer": 1,
+  "team": {
+   "a": "NE",
+   "c": "#002a5c",
+   "x": "#c60c30"
+  },
+  "side": "home",
+  "ws": 2,
+  "ls": 2,
+  "id": "2026-12-01-270",
+  "seconds": 15,
+  "real": [
+   3,
+   1
+  ]
+ },
+ "h2h": {
+  "sport": "NFL",
+  "type": "hilo",
+  "tier": 2,
+  "prompt": "Who averages more receiving yards per game this season?",
+  "options": [
+   "Devaughn Vele",
+   "Rashee Rice"
+  ],
+  "answer": 1,
+  "stat": "receiving yards",
+  "unit": "REC YDS",
+  "teams": [
+   {
+    "a": "NO",
+    "c": "#d3bc8d",
+    "x": "#000000"
+   },
+   {
+    "a": "KC",
+    "c": "#e31837",
+    "x": "#ffb612"
+   }
+  ],
+  "vals": [
+   43.8,
+   55.8
+  ],
+  "id": "2026-12-01-259",
+  "seconds": 15
+ },
+ "final": {
+  "sport": "NFL",
+  "type": "line",
+  "tier": 1,
+  "prompt": "Whose line is it? 13 CMP · 22 ATT · 268 PASS YDS · 1 PASS TD on Nov 29.",
+  "options": [
+   "J.J. McCarthy",
+   "Tyler Shough",
+   "Shedeur Sanders",
+   "Tommy DeVito",
+   "Geno Smith",
+   "Trevor Lawrence"
+  ],
+  "answer": 0,
+  "stats": [
+   {
+    "l": "CMP",
+    "v": 13,
+    "a": 13.9
+   },
+   {
+    "l": "ATT",
+    "v": 22,
+    "a": 23.4
+   },
+   {
+    "l": "PASS YDS",
+    "v": 268,
+    "a": 193.7
+   },
+   {
+    "l": "PASS TD",
+    "v": 1,
+    "a": 0.6
+   }
+  ],
+  "when": "Nov 29",
+  "tries": 4,
+  "pos": "QB",
+  "hints": {
+   "game": {
+    "a": {
+     "a": "NYG",
+     "c": "#003c7f",
+     "x": "#c9243f"
+    },
+    "h": {
+     "a": "IND",
+     "c": "#003b75",
+     "x": "#ffffff"
+    },
+    "sa": 34,
+    "sh": 30,
+    "ot": false
+   },
+   "div": "NFC East",
+   "team": {
+    "a": "NYG",
+    "c": "#003c7f",
+    "x": "#c9243f"
+   },
+   "opp": "IND"
+  },
+  "id": "2026-12-01-195",
+  "seconds": 40
+ }
+}
