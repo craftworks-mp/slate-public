@@ -1,0 +1,222 @@
+{
+ "post_date": "2026-11-22",
+ "length_s": 78.2,
+ "long_enough": true,
+ "sr": 24000,
+ "render_s": 279,
+ "versions": {
+  "qwen-tts": "0.1.1",
+  "torch": "2.15.0+cpu",
+  "transformers": "4.57.3",
+  "accelerate": "1.12.0"
+ },
+ "sampling": {
+  "temperature": 0.7
+ },
+ "ref_speed": "1",
+ "parts": 3,
+ "final_names": [
+  "Kevin Huerter",
+  "Collin Murray-Boyles",
+  "Quentin Grimes",
+  "LaMelo Ball"
+ ],
+ "final_pos": [
+  "G",
+  "F",
+  "G",
+  "G"
+ ],
+ "trial_names": [],
+ "next_last": {
+  "date": "2026-11-22",
+  "id": "2026-11-21-0",
+  "text": "Whose line was forty seven points, six rebounds and three assists?",
+  "answer": "Quentin Grimes",
+  "letter": "C",
+  "game": {
+   "sport": "NBA",
+   "day": "2026-11-17",
+   "team": "LAL",
+   "opp": "CHA",
+   "won": true,
+   "ot": true
+  }
+ },
+ "cues": [
+  {
+   "k": "say",
+   "part": "opener",
+   "text": "Two-Minute Drill.",
+   "start": 0.0,
+   "end": 2.24
+  },
+  {
+   "k": "gap",
+   "s": 0.25,
+   "start": 2.24,
+   "end": 2.49
+  },
+  {
+   "k": "say",
+   "part": "warmup",
+   "text": "True or false: the Bucks are two and seven at home this season.",
+   "start": 2.49,
+   "end": 5.72
+  },
+  {
+   "k": "gap",
+   "s": 0.5,
+   "start": 5.72,
+   "end": 6.22
+  },
+  {
+   "k": "say",
+   "part": "warmup",
+   "text": "You've got five seconds.",
+   "start": 6.22,
+   "end": 7.55
+  },
+  {
+   "k": "clock",
+   "part": "warmup",
+   "s": 5,
+   "count": [
+    "Three.",
+    "Two.",
+    "One."
+   ],
+   "start": 7.55,
+   "end": 12.55
+  },
+  {
+   "k": "say",
+   "part": "warmup",
+   "text": "Time's up. False. The Bucks are one and eight at home.",
+   "start": 12.55,
+   "end": 16.92
+  },
+  {
+   "k": "gap",
+   "s": 0.6,
+   "start": 16.92,
+   "end": 17.52
+  },
+  {
+   "k": "say",
+   "part": "h2h",
+   "text": "Next up. Who averages more points per game this season? A, or B?",
+   "start": 17.52,
+   "end": 24.06
+  },
+  {
+   "k": "gap",
+   "s": 0.5,
+   "start": 24.06,
+   "end": 24.56
+  },
+  {
+   "k": "say",
+   "part": "h2h",
+   "text": "You've got five seconds.",
+   "start": 24.56,
+   "end": 25.89
+  },
+  {
+   "k": "clock",
+   "part": "h2h",
+   "s": 5,
+   "count": [
+    "Three.",
+    "Two.",
+    "One."
+   ],
+   "start": 25.89,
+   "end": 30.89
+  },
+  {
+   "k": "say",
+   "part": "h2h",
+   "text": "Time's up. It's B, at twenty six a game.",
+   "start": 30.89,
+   "end": 34.61
+  },
+  {
+   "k": "gap",
+   "s": 0.6,
+   "start": 34.61,
+   "end": 35.21
+  },
+  {
+   "k": "say",
+   "part": "final",
+   "text": "Now for the one that counts. This one's for you guys to answer down below. Whose line is it? Forty seven points, six rebounds and three assists, last Tuesday. A, B, C, or D?",
+   "start": 35.21,
+   "end": 48.21
+  },
+  {
+   "k": "gap",
+   "s": 0.5,
+   "start": 48.21,
+   "end": 48.71
+  },
+  {
+   "k": "say",
+   "part": "final",
+   "text": "Ten seconds on the clock.",
+   "start": 48.71,
+   "end": 50.47
+  },
+  {
+   "k": "clock",
+   "part": "final",
+   "s": 10,
+   "count": [
+    "Three.",
+    "Two.",
+    "One."
+   ],
+   "hint": {
+    "at": 5,
+    "text": "Hint: he's a guard.",
+    "start": 55.53,
+    "end": 56.58
+   },
+   "start": 50.47,
+   "end": 60.47
+  },
+  {
+   "k": "say",
+   "part": "final",
+   "text": "Time's up. Drop your guess in the comments.",
+   "start": 60.47,
+   "end": 63.85
+  },
+  {
+   "k": "gap",
+   "s": 0.5,
+   "start": 63.85,
+   "end": 64.35
+  },
+  {
+   "k": "say",
+   "part": "final",
+   "text": "Last time, we asked: whose line was thirty seven points, five rebounds and one assist? The answer was C, in the Sixers' win over the Nets last Monday.",
+   "start": 64.35,
+   "end": 75.46
+  },
+  {
+   "k": "gap",
+   "s": 0.4,
+   "start": 75.46,
+   "end": 75.86
+  },
+  {
+   "k": "say",
+   "part": "final",
+   "text": "Check out our next video for the answer.",
+   "start": 75.86,
+   "end": 78.22
+  }
+ ]
+}
