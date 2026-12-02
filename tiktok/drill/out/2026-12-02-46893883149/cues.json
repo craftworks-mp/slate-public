@@ -1,0 +1,190 @@
+{
+ "post_date": "2026-12-02",
+ "length_s": 80.3,
+ "long_enough": true,
+ "sr": 24000,
+ "render_s": 340,
+ "versions": {
+  "qwen-tts": "0.1.1",
+  "torch": "2.15.0+cpu",
+  "transformers": "4.57.3",
+  "accelerate": "1.12.0"
+ },
+ "sampling": {
+  "temperature": 0.7
+ },
+ "ref_speed": "1",
+ "parts": 3,
+ "final_names": [
+  "Shedeur Sanders",
+  "Tyler Shough",
+  "Tommy DeVito",
+  "J.J. McCarthy"
+ ],
+ "final_pos": [
+  null,
+  null,
+  null,
+  null
+ ],
+ "trial_names": [],
+ "next_last": {
+  "date": "2026-12-02",
+  "id": "2026-12-01-195",
+  "text": "Whose line was thirteen of twenty two passing, two sixty eight passing yards and one passing touchdown?",
+  "answer": "J.J. McCarthy",
+  "letter": "D",
+  "game": {
+   "sport": "NFL",
+   "day": "2026-11-29",
+   "team": "NYG",
+   "opp": "IND",
+   "won": true,
+   "ot": false
+  }
+ },
+ "cues": [
+  {
+   "k": "say",
+   "part": "opener",
+   "text": "Welcome back to the Two-Minute Drill. Last time, we asked: whose line was twenty seven points, three rebounds and eight assists? The answer was C, in the Knicks' loss to the Heat last Friday.",
+   "start": 0.0,
+   "end": 12.45
+  },
+  {
+   "k": "gap",
+   "s": 0.9,
+   "start": 12.45,
+   "end": 13.35
+  },
+  {
+   "k": "say",
+   "part": "warmup",
+   "text": "Alright, let's warm up. True or false: the Patriots are two and two at home this season.",
+   "start": 13.35,
+   "end": 17.6
+  },
+  {
+   "k": "gap",
+   "s": 0.5,
+   "start": 17.6,
+   "end": 18.1
+  },
+  {
+   "k": "say",
+   "part": "warmup",
+   "text": "You've got five seconds.",
+   "start": 18.1,
+   "end": 19.43
+  },
+  {
+   "k": "clock",
+   "part": "warmup",
+   "s": 5,
+   "count": [
+    "Three.",
+    "Two.",
+    "One."
+   ],
+   "start": 19.43,
+   "end": 24.43
+  },
+  {
+   "k": "say",
+   "part": "warmup",
+   "text": "Time's up. False. The Patriots are three and one at home.",
+   "start": 24.43,
+   "end": 29.05
+  },
+  {
+   "k": "gap",
+   "s": 0.6,
+   "start": 29.05,
+   "end": 29.65
+  },
+  {
+   "k": "say",
+   "part": "h2h",
+   "text": "Next up. Who averages more receiving yards per game this season? A, or B?",
+   "start": 29.65,
+   "end": 36.37
+  },
+  {
+   "k": "gap",
+   "s": 0.5,
+   "start": 36.37,
+   "end": 36.87
+  },
+  {
+   "k": "say",
+   "part": "h2h",
+   "text": "You've got five seconds.",
+   "start": 36.87,
+   "end": 38.2
+  },
+  {
+   "k": "clock",
+   "part": "h2h",
+   "s": 5,
+   "count": [
+    "Three.",
+    "Two.",
+    "One."
+   ],
+   "start": 38.2,
+   "end": 43.2
+  },
+  {
+   "k": "say",
+   "part": "h2h",
+   "text": "Time's up. It's B, at fifty six a game.",
+   "start": 43.2,
+   "end": 46.91
+  },
+  {
+   "k": "gap",
+   "s": 0.6,
+   "start": 46.91,
+   "end": 47.51
+  },
+  {
+   "k": "say",
+   "part": "final",
+   "text": "Now for the one that counts. This one's for you guys to answer down below. Whose line is it? Thirteen of twenty two passing, two sixty eight passing yards and one passing touchdown, last Sunday. A, B, C, or D?",
+   "start": 47.51,
+   "end": 63.44
+  },
+  {
+   "k": "gap",
+   "s": 0.5,
+   "start": 63.44,
+   "end": 63.94
+  },
+  {
+   "k": "say",
+   "part": "final",
+   "text": "Ten seconds on the clock.",
+   "start": 63.94,
+   "end": 65.7
+  },
+  {
+   "k": "clock",
+   "part": "final",
+   "s": 10,
+   "count": [
+    "Three.",
+    "Two.",
+    "One."
+   ],
+   "start": 65.7,
+   "end": 75.7
+  },
+  {
+   "k": "say",
+   "part": "final",
+   "text": "Time's up. Drop your guess in the comments, and check out our next video for the answer.",
+   "start": 75.7,
+   "end": 80.32
+  }
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "date": "2026-12-01",
+ "id": "2026-11-30-21",
+ "text": "Whose line was twenty seven points, three rebounds and eight assists?",
+ "answer": "Jalen Brunson",
+ "letter": "C",
+ "game": {
+  "sport": "NBA",
+  "day": "2026-11-27",
+  "team": "NYK",
+  "opp": "MIA",
+  "won": false,
+  "ot": false
+ }
+}
