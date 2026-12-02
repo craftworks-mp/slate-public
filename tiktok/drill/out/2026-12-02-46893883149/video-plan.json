@@ -1,0 +1,343 @@
+{
+ "dur": 80.32,
+ "fps": 30,
+ "caps": [
+  {
+   "t0": 0.0,
+   "t1": 1.86,
+   "text": "Welcome back to the Two-Minute Drill."
+  },
+  {
+   "t0": 2.21,
+   "t1": 2.824,
+   "text": "Last time,"
+  },
+  {
+   "t0": 2.824,
+   "t1": 4.218,
+   "text": "we asked: whose line was"
+  },
+  {
+   "t0": 4.218,
+   "t1": 5.389,
+   "text": "twenty seven points,"
+  },
+  {
+   "t0": 5.389,
+   "t1": 7.23,
+   "text": "three rebounds and eight assists?"
+  },
+  {
+   "t0": 7.73,
+   "t1": 9.1,
+   "text": "The answer was C,"
+  },
+  {
+   "t0": 9.1,
+   "t1": 10.851,
+   "text": "in the Knicks' loss to"
+  },
+  {
+   "t0": 10.851,
+   "t1": 12.45,
+   "text": "the Heat last Friday."
+  },
+  {
+   "t0": 13.35,
+   "t1": 14.35,
+   "text": "Alright, let's warm up."
+  },
+  {
+   "t0": 14.7,
+   "t1": 15.969,
+   "text": "True or false: the Patriots"
+  },
+  {
+   "t0": 15.969,
+   "t1": 16.83,
+   "text": "are two and two at"
+  },
+  {
+   "t0": 16.83,
+   "t1": 17.6,
+   "text": "home this season."
+  },
+  {
+   "t0": 18.1,
+   "t1": 19.43,
+   "text": "You've got five seconds."
+  },
+  {
+   "t0": 24.43,
+   "t1": 25.42,
+   "text": "Time's up."
+  },
+  {
+   "t0": 25.77,
+   "t1": 26.426,
+   "text": "False."
+  },
+  {
+   "t0": 26.81,
+   "t1": 28.361,
+   "text": "The Patriots are three and"
+  },
+  {
+   "t0": 28.361,
+   "t1": 29.05,
+   "text": "one at home."
+  },
+  {
+   "t0": 29.65,
+   "t1": 30.912,
+   "text": "Next up."
+  },
+  {
+   "t0": 31.28,
+   "t1": 33.029,
+   "text": "Who averages more receiving yards"
+  },
+  {
+   "t0": 33.029,
+   "t1": 34.11,
+   "text": "per game this season?"
+  },
+  {
+   "t0": 34.61,
+   "t1": 36.37,
+   "text": "A, or B?"
+  },
+  {
+   "t0": 36.87,
+   "t1": 38.2,
+   "text": "You've got five seconds."
+  },
+  {
+   "t0": 43.2,
+   "t1": 44.19,
+   "text": "Time's up."
+  },
+  {
+   "t0": 44.54,
+   "t1": 45.217,
+   "text": "It's B,"
+  },
+  {
+   "t0": 45.217,
+   "t1": 46.91,
+   "text": "at fifty six a game."
+  },
+  {
+   "t0": 47.51,
+   "t1": 49.47,
+   "text": "Now for the one that counts."
+  },
+  {
+   "t0": 49.82,
+   "t1": 51.009,
+   "text": "This one's for you guys"
+  },
+  {
+   "t0": 51.009,
+   "t1": 52.05,
+   "text": "to answer down below."
+  },
+  {
+   "t0": 52.4,
+   "t1": 53.65,
+   "text": "Whose line is it?"
+  },
+  {
+   "t0": 54.15,
+   "t1": 56.384,
+   "text": "Thirteen of twenty two passing,"
+  },
+  {
+   "t0": 56.384,
+   "t1": 58.478,
+   "text": "two sixty eight passing yards"
+  },
+  {
+   "t0": 58.478,
+   "t1": 60.362,
+   "text": "and one passing touchdown,"
+  },
+  {
+   "t0": 60.362,
+   "t1": 61.2,
+   "text": "last Sunday."
+  },
+  {
+   "t0": 61.55,
+   "t1": 62.36,
+   "text": "A, B,"
+  },
+  {
+   "t0": 62.36,
+   "t1": 63.44,
+   "text": "C, or D?"
+  },
+  {
+   "t0": 63.94,
+   "t1": 65.7,
+   "text": "Ten seconds on the clock."
+  },
+  {
+   "t0": 75.7,
+   "t1": 76.69,
+   "text": "Time's up."
+  },
+  {
+   "t0": 77.04,
+   "t1": 78.02,
+   "text": "Drop your guess in the"
+  },
+  {
+   "t0": 78.02,
+   "t1": 79.212,
+   "text": "comments, and check out our"
+  },
+  {
+   "t0": 79.212,
+   "t1": 80.32,
+   "text": "next video for the answer."
+  }
+ ],
+ "opener": {
+  "mode": "back",
+  "t0": 0.0,
+  "t1": 13.35,
+  "ask_at": 2.21,
+  "answer_at": 7.73,
+  "question": "Whose line was twenty seven points, three rebounds and eight assists?",
+  "letter": "C",
+  "answer": "Jalen Brunson",
+  "game": "Knicks' loss to the Heat \u00b7 Fri, Nov 27"
+ },
+ "tf": {
+  "t0": 13.35,
+  "prompt_at": 14.7,
+  "cards_at": 17.6,
+  "clock": [
+   19.43,
+   24.43
+  ],
+  "ready": 18.1,
+  "up": 24.43,
+  "t1": 29.65,
+  "abbr": "NE",
+  "team": "Patriots",
+  "color": "#002a5c",
+  "ink": "#F3F5F9",
+  "shown": "2-2",
+  "real": "3-1",
+  "where": "AT HOME",
+  "answer": 1
+ },
+ "warm": {
+  "t0": 29.65,
+  "prompt_at": 31.28,
+  "names_at": [
+   34.61,
+   35.93
+  ],
+  "letters": [
+   "A",
+   "B"
+  ],
+  "clock": [
+   38.2,
+   43.2
+  ],
+  "ready": 36.87,
+  "up": 43.2,
+  "t1": 47.51,
+  "prompt": "Who averages more receiving yards per game this season?",
+  "unit": "REC YDS / GAME",
+  "answer": 1,
+  "opts": [
+   {
+    "name": "Devaughn Vele",
+    "team": "NO",
+    "color": "#d3bc8d",
+    "ink": "#0E0E11",
+    "val": "44"
+   },
+   {
+    "name": "Rashee Rice",
+    "team": "KC",
+    "color": "#e31837",
+    "ink": "#F3F5F9",
+    "val": "56"
+   }
+  ]
+ },
+ "final": {
+  "t0": 47.51,
+  "ask_at": 52.4,
+  "stat_at": 54.15,
+  "names_at": [
+   61.55,
+   61.955,
+   62.36,
+   63.17
+  ],
+  "clock": [
+   65.7,
+   75.7
+  ],
+  "ready": 63.94,
+  "up": 75.7,
+  "t1": 80.32,
+  "stats": [
+   {
+    "v": "13",
+    "l": "CMP"
+   },
+   {
+    "v": "22",
+    "l": "ATT"
+   },
+   {
+    "v": "268",
+    "l": "PASS YDS"
+   },
+   {
+    "v": "1",
+    "l": "PASS TD"
+   }
+  ],
+  "date": "Sun, Nov 29",
+  "names": [
+   "Shedeur Sanders",
+   "Tyler Shough",
+   "Tommy DeVito",
+   "J.J. McCarthy"
+  ],
+  "letters": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "hint": null
+ },
+ "clocks": [
+  [
+   18.1,
+   24.43
+  ],
+  [
+   36.87,
+   43.2
+  ],
+  [
+   63.94,
+   75.7
+  ],
+  [
+   75.7,
+   81.32
+  ]
+ ]
+}

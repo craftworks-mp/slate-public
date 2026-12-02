@@ -1,0 +1,23 @@
+{
+ "ok": true,
+ "why": [],
+ "run": "46893883149",
+ "dir": "tiktok/drill/out/2026-12-02-46893883149",
+ "length_s": 80.3,
+ "words": 1.0,
+ "next_last": {
+  "date": "2026-12-02",
+  "id": "2026-12-01-195",
+  "text": "Whose line was thirteen of twenty two passing, two sixty eight passing yards and one passing touchdown?",
+  "answer": "J.J. McCarthy",
+  "letter": "D",
+  "game": {
+   "sport": "NFL",
+   "day": "2026-11-29",
+   "team": "NYG",
+   "opp": "IND",
+   "won": true,
+   "ot": false
+  }
+ }
+}
