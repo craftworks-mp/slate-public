@@ -8,8 +8,9 @@ Board's method, slate-data scripts/social/board.py), then H.264 with the episode
 part (CC0 tracks, owner 11/22). Everything on screen comes from the episode input and cues.json, so it matches the
 voice: names show on screen only with letter badges (A/B, then A-D on the final) that pop as the voice says each letter
 (owner 11/27: the voice never says a player's name), averages show as whole numbers, and nothing on screen is bet talk or a disclaimer (TikTok shorts rule:
-the caption carries the disclaimer). Phrase captions follow each line; sentence times come from the exact-zero pauses
-tiktok/voice.py puts between sentences, or from character share when no audio is given (stills).
+the caption carries the disclaimer). Captions go word by word in two-line groups (look A, uppercase Big Shoulders, 12/02);
+sentence times come from the exact-zero pauses tiktok/voice.py puts between sentences, or from character share when no
+audio is given (stills), and words inside a sentence by character share.
 """
 import json
 import os
@@ -32,8 +33,13 @@ W, H, FPS = 1080, 1920, 30
 MIN_S = 61  # Creator Rewards counts 1 min+ (owner 11/21)
 LUFS = -14  # final loudness of the mix
 END_LINE = "Check out our next video for the answer!"  # owner 11/22 20:06
-TAG = "Last Drill's answer at the end"  # on screen from the first second while a recap is coming (owner 12/02)
+TAG = "Last Drill's answer before the final"  # on screen from the first second while a recap is coming (owner 12/02)
 SENT = re.compile(r"(?<=[.?!])\s+")
+# word-by-word captions (card 20261202-tb-drill-captions-build, look A uppercase): two-line groups inside a sentence
+CAP_MAX = 54  # characters per caption group, about two lines at 70 px Big Shoulders
+NUM_WORDS = set(("zero oh one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen "
+                 "seventeen eighteen nineteen twenty thirty forty fifty sixty seventy eighty ninety hundred").split())
+ANSWER_LINE = re.compile(r"^((True|False)\.$|The answer|It's [ABCD]\b)")
 BG, INK, DIM, MUTED, DARK = "#09090A", "#F3F5F9", "#82828C", "#A1A1AA", "#0E0E11"
 BLUE, GREEN = "#5B7CFF", "#2FD67B"  # the mark's colors
 DY = 0.022  # digit nudge (share of font size) so the count sits on the timer's true center
@@ -102,6 +108,61 @@ def chunks(sentence, span, most=5):
     return res
 
 
+def team_words():
+    return {w.lower() for sp in E.TEAMS.values() for n in sp.values() for w in n.split()}
+
+
+def kind(word, teams):
+    """Which words pop: numbers, team names, True/False and the answer letters."""
+    c = re.sub(r"[^A-Za-z0-9']", "", word)
+    low = re.sub(r"'s?$", "", c.lower())
+    if low in NUM_WORDS or c.isdigit():
+        return "num"
+    if low in ("true", "false"):
+        return "tf"
+    if re.fullmatch(r"[ABCD][,?.]?", word):
+        return "let"
+    if low in teams or low.rstrip("s") in {t.rstrip("s") for t in teams}:
+        return "team"
+    return ""
+
+
+def split_group(ws):
+    """Halve a sentence's words near the middle (commas preferred) until each piece fits CAP_MAX characters."""
+    text = " ".join(x["w"] for x in ws)
+    if len(text) <= CAP_MAX or len(ws) < 4:
+        return [ws]
+    best, bi = 1e9, 1
+    for i in range(1, len(ws)):
+        a = len(" ".join(x["w"] for x in ws[:i]))
+        score = abs(a - len(text) / 2) - (14 if ws[i - 1]["w"][-1] in ",:;" else 0)
+        if score < best:
+            best, bi = score, i
+    return split_group(ws[:bi]) + split_group(ws[bi:])
+
+
+def word_groups(sents):
+    """sents = [(sentence, (t0, t1))]. Word times by character share inside each real sentence span; groups never
+    cross a sentence. Each word lights from its start to the next word's start (the last one to the sentence end)."""
+    teams, groups = team_words(), []
+    for s, (a, b) in sents:
+        ws, n, at = s.split(), max(1, len(s)), 0
+        words = []
+        for w in ws:
+            words.append({"w": w, "t0": round(a + (b - a) * at / n, 3), "k": kind(w, teams)})
+            at += len(w) + 1
+        for i, x in enumerate(words):
+            x["t1"] = words[i + 1]["t0"] if i + 1 < len(words) else round(b, 3)
+        for g in split_group(words):
+            text = " ".join(x["w"] for x in g)
+            icon = "clock" if " seconds" in f" {text.lower()}" else "check" if ANSWER_LINE.match(text) else ""
+            groups.append({"t0": g[0]["t0"], "end": g[-1]["t1"], "icon": icon, "w": g})
+    for i, g in enumerate(groups):
+        nxt = groups[i + 1]["t0"] if i + 1 < len(groups) else g["end"] + 1
+        g["t1"] = round(min(nxt, g.pop("end") + 0.4), 3)
+    return groups
+
+
 # ---------- what the screen shows ----------
 def on(color):
     c = color.lstrip("#")
@@ -159,24 +220,29 @@ def plan(run, inp, last, audio=None, sr=None):
                       find(cues, "h2h", "say", up))
     fq, fc, fr, fu = (find(cues, "final", "say"), find(cues, "final", "clock"), find(cues, "final", "say", ten),
                       find(cues, "final", "say", up))
-    # owner 12/02: last Drill's answer plays at the very end (a "Last time, we asked" line, then the closing line)
-    rc = [c for c in cues if c.get("part") == "final" and c["k"] == "say" and c["text"].startswith("Last time")]
-    assert bool(last) == bool(rc), "the voice's end recap and the last-answer input disagree"
+    # last Drill's answer: its own "recap" line just before the final (card 20261202-tb-drill-captions-build), or,
+    # in renders before 12/03, inside the opener after "Welcome back" (re-cuts of those runs)
+    rc = [c for c in cues if c["k"] == "say" and c.get("part") in ("recap", "opener") and "Last time, we asked" in c["text"]]
+    assert bool(last) == bool(rc), "the voice's recap and the last-answer input disagree"
+    assert not [c for c in cues if c.get("part") == "final" and c["k"] == "say" and c["text"].startswith("Last time")], \
+        "a recap after the final (12/02 test renders) isn't supported"
     # the voice says letters, never names (owner 11/27): each name pops in as its letter is said
     assert sentences(hq["text"])[-1] == "A, or B?", "the head-to-head question has to end on its letters"
     assert sentences(fq["text"])[-1] == "A, B, C, or D?", "the final question has to end on its letters"
     team = E.TEAMS[t["sport"]][t["team"]["a"]]
     assert f"the {team} are" in tq["text"], "the true/false team isn't the one the voice reads"
 
-    caps = []
+    caps, sents = [], []
     say = [c for c in cues if c["k"] == "say"]
     sp = {}
     for c in say:
         sp[id(c)] = spans(c, audio, sr)
         for s, span in zip(sentences(c["text"]), sp[id(c)]):
             caps += chunks(s, span)
+            sents.append((s, span))
 
-    opener = {"mode": "back" if last else "first", "t0": op["start"], "t1": tq["start"], "tag": TAG if last else ""}
+    in_open = bool(rc) and rc[0] is op
+    opener = {"t0": op["start"], "t1": tq["start"], "tag": TAG if rc and not in_open else ""}
     recap = None
     if last:
         g = last.get("game")
@@ -187,9 +253,11 @@ def plan(run, inp, last, audio=None, sr=None):
             day = date.fromisoformat(g["day"])
             line = f"{E.possessive(teams[g['team']])} {res} the {teams[g['opp']]} · {day.strftime('%a, %b')} {day.day}"
         r_ss, r_sp = sentences(rc[0]["text"]), sp[id(rc[0])]
+        ask = next(i for i, s in enumerate(r_ss) if s.startswith("Last time"))
         ans = next((i for i, s in enumerate(r_ss) if s.startswith(("The answer", "It was", "Here's who"))), len(r_ss) - 1)
-        outro = find(cues, "final", "say", lambda c: c["text"].startswith("Check out"))
-        recap = {"t0": rc[0]["start"], "ask_at": rc[0]["start"], "answer_at": r_sp[ans][0], "outro_at": outro["start"],
+        # the recap screen runs from "Last time" to the next part (the first question, or the final's question)
+        recap = {"t0": r_sp[ask][0], "ask_at": r_sp[ask][0], "answer_at": r_sp[ans][0],
+                 "t1": tq["start"] if in_open else fq["start"],
                  "question": last["text"], "letter": last.get("letter", ""), "answer": last["answer"], "game": line}
 
     tss, tsp = sentences(tq["text"]), sp[id(tq)]
@@ -216,25 +284,25 @@ def plan(run, inp, last, audio=None, sr=None):
     final = {"t0": fq["start"], "ask_at": fsp[ask_i][0], "stat_at": fsp[stat_i][0],
              "names_at": [at_char(fss[name_i], fsp[name_i], x) for x in "ABCD"],
              "clock": [fc["start"], fc["end"]], "ready": fr["start"], "up": fu["start"], "t1": fu["end"],
-             "recap": recap, "stats": [{"v": whole(s["v"]), "l": s["l"]} for s in f["stats"]],
+             "stats": [{"v": whole(s["v"]), "l": s["l"]} for s in f["stats"]],
              "date": f"{day.strftime('%a, %b')} {day.day}", "names": names, "letters": list("ABCD"),
              "hint": ({"t0": hint.get("start", fc["start"] + hint["at"]), "text": hint["text"].replace("Hint: ", "")
                        .rstrip(".")} if hint else None)}
     dur = round(cues[-1]["end"], 2)
-    return {"dur": dur, "fps": FPS, "caps": caps, "opener": opener, "tf": tf, "warm": h2h, "final": final,
-            # captions step aside while a timer is up (its "ten seconds" line to Time's up) and on the end card,
-            # which says the closing line on screen
-            "clocks": [[tr["start"], tc["end"]], [hr["start"], hc["end"]], [fr["start"], fc["end"]], [fu["start"], dur + 1]]}
+    return {"dur": dur, "fps": FPS, "caps": caps, "groups": word_groups(sents), "opener": opener, "recap": recap,
+            "tf": tf, "warm": h2h, "final": final,
+            # captions step aside only while a clock runs, and on the end card, which says the closing line on screen
+            "hide": [[tc["start"], tc["end"]], [hc["start"], hc["end"]], [fc["start"], fc["end"]], [fu["start"], dur + 1]]}
 
 
 def screen_text(D):
     """Every string the page can draw, for the tests (bet words, names, numbers)."""
     out = ["2-Minute Drill", "Three questions", "Beat the clock", "Warm-up", "Head to head", "Your call", "Seconds left",
            "True or false", "True", "False", "Whose line is it?", "Last time", "The answer", "Time's up",
-           "Comment A, B, C or D", END_LINE, "@TrendBettorsHQ", "Hint", TAG]
+           "Comment A, B, C or D", END_LINE, "@TrendBettorsHQ", "Hint", TAG, "Today's final", "3 questions."]
     o, t, w, f = D["opener"], D["tf"], D["warm"], D["final"]
     out += [c["text"] for c in D["caps"]]
-    r = f.get("recap") or {}
+    r = D.get("recap") or {}
     out += [r.get("question", ""), r.get("answer", ""), r.get("game", ""), w["prompt"], w["unit"]]
     out += [t["abbr"], t["team"], t["shown"], t["real"], t["where"]]
     out += [x["name"] for x in w["opts"]] + [x["val"] for x in w["opts"]] + [x["team"] for x in w["opts"]]
@@ -279,7 +347,10 @@ body{{width:{W}px;height:{H}px;background:{BG};color:{INK};overflow:hidden;font-
 .nm4 .b{{flex:none;width:86px;height:86px;display:flex;align-items:center;justify-content:center;font-family:Shoulders;font-weight:900;
   font-size:76px;color:{DARK};background:{INK};clip-path:polygon(0 0,100% 0,calc(100% - 12px) 100%,0 100%)}}
 .nm4 .n{{font-family:Shoulders;font-weight:900;font-size:50px;line-height:.92;text-transform:uppercase}}
-.cap{{top:1432px;min-height:130px;font-weight:900;font-style:italic;font-size:56px;line-height:1.08}}
+.cap2{{top:1470px;font-family:Shoulders;font-weight:900;font-size:70px;line-height:1.02;text-transform:uppercase;
+  text-shadow:0 4px 0 #000,0 0 18px rgba(0,0,0,.8)}}
+.cap2 .w{{display:inline-block;margin-right:.22em;transform-origin:50% 80%}} .cap2 .kw{{padding:0 .09em}}
+.cap2 .ic{{display:inline-block;vertical-align:-6px;margin-right:16px}}
 .cta{{font-family:Shoulders;font-weight:900;font-size:92px;line-height:.92;text-transform:uppercase}}
 """
 
@@ -314,9 +385,13 @@ function recapScreen(r, t) {
   return h;
 }
 function opener(t) {
-  const o = D.opener;
-  return `<div class='a L big' style='top:420px;font-size:200px;${pop(t, o.t0, .3)}'>2-Minute<br>Drill</div>`
-    + (o.mode === 'first' ? `<div class='a L' style='top:820px;font-weight:900;font-style:italic;font-size:64px;${pop(t, o.t0 + .2, .3)}'>Three questions.<br><span style='color:__GREEN__'>Beat the clock.</span></div>` : '');
+  // the hook card: a peek at today's final while the title is said (card 20261202-tb-drill-captions-build)
+  const f = D.final;
+  let h = `<div class='a L' style='top:250px;${pop(t, 0, .3)}'><span class='chip' style='background:__GREEN__;color:__DARK__'>Today's final</span></div>`
+     + `<div class='a L big' style='top:340px;font-size:150px;${pop(t, .1, .35)}'>Whose line<br>is it?</div>`
+     + `<div class='a L' style='top:640px;display:flex;gap:16px'>`;
+  f.stats.forEach((s, i) => { h += `<div class='tile' style='${pop(t, .3 + i * .12, .3)}'><div class='v'>${esc(s.v)}</div><div class='l'>${esc(s.l)}</div></div>`; });
+  return h + `</div><div class='a L' style='top:900px;font-weight:900;font-style:italic;font-size:64px;${pop(t, .8, .4)}'>3 questions. <span style='color:__GREEN__'>Beat the clock.</span></div>`;
 }
 function tf(t) {
   const q = D.tf; let h = `<div class='a L' style='top:236px'><span class='chip' style='background:__BLUE__;color:__INK__'>Warm-up</span></div>`;
@@ -363,7 +438,6 @@ function warm(t) {
 }
 function fin(t) {
   const f = D.final;
-  if (f.recap && t >= f.recap.t0 && t < f.recap.outro_at) return recapScreen(f.recap, t);
   let h = `<div class='a L' style='top:236px'><span class='chip' style='background:__GREEN__;color:__DARK__'>Your call</span></div>`;
   if (t >= f.ask_at) h += `<div class='a L big' style='top:322px;font-size:96px;${pop(t, f.ask_at)}'>Whose line is it?</div>`;
   if (t >= f.stat_at) {
@@ -380,21 +454,36 @@ function fin(t) {
     if (t >= f.ready) h += `<div style='${pop(t, f.ready, .3)}'>` + bar(t, f.clock, 1185) + `</div>`;
     if (f.hint && t >= f.hint.t0) h += `<div class='a L' style='top:1080px;display:flex;align-items:baseline;gap:18px;${pop(t, f.hint.t0, .3)}'><span class='mut' style='font-size:34px;letter-spacing:3px;font-weight:900'>HINT</span><span class='big' style='font-size:84px;color:__GREEN__'>${esc(f.hint.text)}</span></div>`;
   } else {
-    const e = f.recap ? f.recap.outro_at - .2 : f.up;  // the closing line shows when it is spoken
-    h += `<div class='a L cta' style='top:1060px;${pop(t, f.up, .35)}'>Comment<br><span style='color:__GREEN__'>A, B, C or D</span></div>`
+    const e = f.up;  // the closing line is part of the Time's up line
+    h +=`<div class='a L cta' style='top:1060px;${pop(t, f.up, .35)}'>Comment<br><span style='color:__GREEN__'>A, B, C or D</span></div>`
        + `<div class='a L' style='top:1290px;font-weight:900;font-style:italic;font-size:50px;${pop(t, e + .5)}'>__END__</div>`
        + `<div class='a L mut' style='top:1366px;font-size:36px;${pop(t, e + .7)}'>@TrendBettorsHQ</div>`;
   }
   return h;
 }
+const ICON = {
+  clock: `<svg viewBox='0 0 24 24' width='58' height='58'><circle cx='12' cy='13' r='8.5' fill='none' stroke='__GREEN__' stroke-width='2.6'/><path d='M12 8.5V13l3 2' stroke='__GREEN__' stroke-width='2.6' fill='none' stroke-linecap='round'/><path d='M9.5 2.5h5' stroke='__GREEN__' stroke-width='2.6' stroke-linecap='round'/></svg>`,
+  check: `<svg viewBox='0 0 24 24' width='58' height='58'><circle cx='12' cy='12' r='10.5' fill='__GREEN__'/><path d='M7 12.4l3.2 3.2L17 8.8' stroke='__DARK__' stroke-width='2.8' fill='none' stroke-linecap='round' stroke-linejoin='round'/></svg>`,
+};
+const popin = (t, t0) => { const k = E((t - t0) / .25); return `opacity:${k};transform:scale(${0.6 + 0.4 * k})`; };
 function caption(t) {
-  for (const c of D.clocks) if (t >= c[0] && t < c[1]) return '';
-  let c = null; for (const x of D.caps) if (t >= x.t0 - 0.05 && t < x.t1 + 0.25) c = x; if (!c) return '';
-  return `<div class='a L cap'>${esc(c.text)}</div>`;
+  // look A uppercase: white words, the spoken word in green, numbers/teams/True-False/letters pop as they're said
+  for (const c of D.hide) if (t >= c[0] && t < c[1]) return '';
+  let g = null; for (const x of D.groups) if (t >= x.t0 - 0.05 && t < x.t1) g = x; if (!g) return '';
+  let h = `<div class='a L cap2'>`;
+  if (g.icon) h += `<span class='ic' style='${popin(t, g.t0)}'>${ICON[g.icon]}</span>`;
+  g.w.forEach(x => {
+    const now = t >= x.t0 && t < x.t1, said = t >= x.t0, k = (t - x.t0) / 0.22;
+    const s = x.k && said ? 1 + 0.22 * Math.max(0, Math.sin(Math.min(1, k) * Math.PI)) + (k >= 1 ? 0.06 : 0.06 * k) : 1;
+    h += `<span class='w${x.k ? ' kw' : ''}' style='color:${now ? '__GREEN__' : '__INK__'};transform:scale(${s})'>${esc(x.w)}</span>`;
+  });
+  return h + `</div>`;
 }
 function draw(t) {
   let h = header(t);
-  if (t < D.tf.t0) h += opener(t); else if (t < D.warm.t0) h += tf(t); else if (t < D.final.t0) h += warm(t); else h += fin(t);
+  const r = D.recap;
+  if (r && t >= r.t0 && t < r.t1) h += recapScreen(r, t);
+  else if (t < D.tf.t0) h += opener(t); else if (t < D.warm.t0) h += tf(t); else if (t < D.final.t0) h += warm(t); else h += fin(t);
   // content sits 90 px lower than the Board's grid: TikTok's Following / For You tabs cover the top ~150 px
   if (D.opener.tag && t < D.tf.t0 + 5) h += `<div class='a L' style='top:1060px;font-weight:900;font-style:italic;font-size:44px;color:__BLUE__;${pop(t, 0.15, .3)}'>${esc(D.opener.tag)} &#9656;</div>`;
   document.body.innerHTML = `<div class='a' style='left:0;right:0;top:90px'>${h}</div>` + caption(t);

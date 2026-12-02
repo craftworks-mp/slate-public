@@ -48,18 +48,20 @@ def test_dates():
 def test_episode_shape():
     ep = E.check(E.build(INP, LAST))
     st = ep["steps"]
-    # owner 12/02: the video opens on the first question, so the recap is gone from the start and plays at the end
-    assert st[0] == {"k": "say", "part": "opener", "text": "Two-Minute Drill."}
+    # owner 12/02: a short title over the hook card, then the first question; last Drill's answer comes just before
+    # the final (card 20261202-tb-drill-captions-build)
+    assert st[0] == {"k": "say", "part": "opener", "text": "Two-Minute Drill. Three questions, beat the clock."}
     assert st[1] == {"k": "gap", "s": E.OPEN_GAP} and E.OPEN_GAP <= 0.3, "the first question follows the title at once"
     assert st[2]["text"].startswith("True or false: the Bucks"), "no welcome or recap before the first question"
-    recaps = [s["text"] for s in st if s["k"] == "say" and s["text"].startswith("Last time")]
-    assert len(recaps) == 1 and recaps[0].startswith("Last time, we asked: whose line")
+    recaps = [s for s in st if s["k"] == "say" and s["text"].startswith("Last time")]
+    assert len(recaps) == 1 and recaps[0]["part"] == "recap" and recaps[0]["text"].startswith("Last time, we asked: whose line")
     # the recap says the letter and the game, never the name (owner 11/27); the name shows on screen
-    assert recaps[0].endswith("The answer was C, in the Sixers' win over the Nets last Monday.")
-    assert [s["text"] for s in st[-5:] if s["k"] == "say"] == [
-        "Time's up. Drop your guess in the comments.", recaps[0], "Check out our next video for the answer."]
+    assert recaps[0]["text"].endswith("The answer was C, in the Sixers' win over the Nets last Monday.")
+    i = st.index(recaps[0])
+    assert st[i - 2]["text"].startswith("Time's up. It's") and st[i + 2]["text"].startswith("Now for the one that counts")
+    assert st[-1]["text"] == "Time's up. Drop your guess in the comments, and check out our next video for the answer."
     old = {k: LAST[k] for k in ("date", "id", "text", "answer")}  # a saved answer from before the letter and game
-    assert [s["text"] for s in E.check(E.build(INP, old))["steps"] if s["k"] == "say"][-2].endswith("Here's who it was.")
+    assert [s["text"] for s in E.check(E.build(INP, old))["steps"] if s.get("part") == "recap"][0].endswith("Here's who it was.")
     nl = ep["next_last"]
     assert nl["letter"] == "ABCD"[ep["final_names"].index("Quentin Grimes")]
     assert nl["game"] == {"sport": "NBA", "day": "2026-11-17", "team": "LAL", "opp": "CHA", "won": True, "ot": True}
@@ -73,12 +75,12 @@ def test_episode_shape():
     assert said[3] == "Time's up. False. The Bucks are one and eight at home."
     assert said[4] == "Next up. Who averages more points per game this season? A, or B?"
     assert said[6] == "Time's up. It's B, at twenty six a game."
-    assert said[7].endswith("Forty seven points, six rebounds and three assists, last Tuesday. A, B, C, or D?")
-    assert st[-1]["text"] == "Check out our next video for the answer."
+    assert said[7].startswith("Last time, we asked")
+    assert said[8].endswith("Forty seven points, six rebounds and three assists, last Tuesday. A, B, C, or D?")
     assert ep["next_last"]["answer"] == "Quentin Grimes" and len(ep["final_names"]) == 4
     assert "Quentin Grimes" in ep["final_names"] and E.four(INP["final"]) == ep["final_names"], "order is fixed per id"
     first = E.check(E.build(INP))  # very first episode: no recap, the closing line stays one sentence
-    assert first["steps"][0]["text"] == "Two-Minute Drill."
+    assert first["steps"][0]["text"] == "Two-Minute Drill. Three questions, beat the clock."
     assert not [s for s in first["steps"] if s["k"] == "say" and s["text"].startswith("Last time")]
     assert "comments" in first["steps"][-1]["text"] and "next video for the answer" in first["steps"][-1]["text"]
     true = E.check(E.build(json.load(open(os.path.join(HERE, "input", "ab-hint.json"))), LAST))
