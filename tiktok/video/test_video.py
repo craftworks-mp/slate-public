@@ -56,8 +56,12 @@ def test_screen_matches_the_input():
         "Bucks", "MIL", "2-7", "1-8", "AT HOME", 1)
     assert M.plan(*HINT)["tf"]["answer"] == 0 and M.plan(*HINT)["tf"]["real"] == "7-1"
     assert [s["v"] + s["l"] for s in D["final"]["stats"]] == [f"{s['v']}{s['l']}" for s in inp["final"]["stats"]]
-    assert D["final"]["date"] == "Tue, Nov 17" and D["opener"]["letter"] == "C"
-    assert D["opener"]["game"] == "Sixers' win over the Nets · Mon, Nov 16"
+    r = D["final"]["recap"]  # last Drill's answer plays at the end (owner 12/02)
+    assert D["final"]["date"] == "Tue, Nov 17" and r["letter"] == "C"
+    assert r["game"] == "Sixers' win over the Nets · Mon, Nov 16"
+    assert D["opener"]["tag"] == M.TAG and D["opener"]["t1"] - D["opener"]["t0"] < 2, "the first question comes at once"
+    assert D["final"]["t1"] <= r["t0"] < r["answer_at"] < r["outro_at"] <= D["dur"], "recap sits before the closing line"
+    assert M.plan(M.fake_run(SAMPLE, None), SAMPLE, None)["final"]["recap"] is None, "none on the very first Drill"
     # the voice says the answer's average rounded: "at twenty six a game"
     up = next(c for c in run["cues"] if c["k"] == "say" and c["text"].startswith("Time's up. It's"))
     assert "twenty six" in up["text"] and w["opts"][w["answer"]]["val"] == "26"
@@ -92,7 +96,7 @@ def test_refuses_a_mismatched_input():
     hq = next(c for c in letters["cues"] if c.get("part") == "h2h" and c["k"] == "say")
     hq["text"] = hq["text"].replace("A, or B?", "Cade Cunningham, or Paul George?")
     assert raises(M.plan, letters, inp, last)  # the voice has to say the letters
-    assert raises(M.plan, run, inp, None)  # the voice says "Welcome back", so the recap input is needed
+    assert raises(M.plan, run, inp, None)  # the voice reads the end recap, so the last-answer input is needed
     other = copy.deepcopy(inp)
     other["post_date"] = "2026-11-23"
     assert raises(M.plan, run, other, last)
@@ -143,22 +147,24 @@ def test_bed_ducks_under_the_voice():
     sr = 8000
     D = M.plan(*RECAP)
     n = int(D["dur"] * sr)
+    q0, q1 = D["tf"]["t0"], D["tf"]["clock"][0]  # the first question's bed (the opener is ~1 s since 12/02)
+    assert q1 - q0 > 4, "the first question runs long enough to test the bed"
     voice = np.zeros(n, np.float32)
-    voice[int(2 * sr):int(4 * sr)] = 0.3  # talking from 2 s to 4 s
+    voice[int((q0 + 1) * sr):int((q0 + 3) * sr)] = 0.3  # talking for 2 s
     tone = os.path.join("/tmp", "drill-test-tone.wav")
     import soundfile as sf
     sf.write(tone, (0.5 * np.sin(np.arange(sr * 3) * 2 * np.pi * 220 / sr)).astype(np.float32), sr)
-    cfg = {"_path": "/tmp/x.json", "parts": {"opener": {"file": tone, "gain_db": 0}}}
+    cfg = {"_path": "/tmp/x.json", "parts": {"question": {"file": tone, "gain_db": 0}}}
     real = M.decode
     M.decode = lambda p, s=48000: np.stack([sf.read(p, dtype="float32")[0]] * 2, 1)
     try:
         b = M.bed(D, cfg, voice, sr)
     finally:
         M.decode = real
-    quiet = np.abs(b[int(6 * sr):int(7 * sr), 0]).max()
-    talk = np.abs(b[int(3 * sr):int(3.5 * sr), 0]).max()
+    quiet = np.abs(b[int((q1 - 1.2) * sr):int((q1 - 0.2) * sr), 0]).max()
+    talk = np.abs(b[int((q0 + 1.5) * sr):int((q0 + 2) * sr), 0]).max()
     assert talk < quiet * 0.45, (talk, quiet)  # ~9 dB down while he talks
-    assert np.abs(b[int(D["tf"]["t0"] * sr) + sr:, 0]).max() == 0  # no other part picked: silence after the opener
+    assert np.abs(b[int(q1 * sr) + int(0.4 * sr):int(D["tf"]["up"] * sr), 0]).max() == 0  # no clock track picked: silence
 
 
 if __name__ == "__main__":

@@ -1,8 +1,8 @@
 """2-Minute Drill TikTok episode (owner 11/27 23:2x): ~84 s, three questions, in Nick's locked voice (tiktok/voice.py).
 
-Shape: an opener with the last Drill's comment answer (its letter and game; a welcome line on the very first one), a
-team true/false warm-up, a player who-averages-more (A/B), both answered on the spot, then a Whose Line final (A-D) for
-the comments, answered at the top of the next Drill. The voice never says a player's name (the clone butchered them,
+Shape: a two-word title and straight into a team true/false warm-up (the first question is heard within ~1.5 s, owner
+12/02), a player who-averages-more (A/B), both answered on the spot, then a Whose Line final (A-D) for the comments,
+answered at the end of the next Drill (its letter and game, just before the closing line; none on the very first one). The voice never says a player's name (the clone butchered them,
 owner 11/27): names show on screen only, the voice says letters, team names and numbers. Every question is read in
 full, then a 0.5 s beat, then its seconds line and the clock (5 s on the warm-up and head to head, 10 s on the
 final, owner 11/28) (a tick each second, Nick's three, two, one on the last
@@ -37,7 +37,7 @@ HINT_AT = 5  # the final clock's 5-s mark: "Hint: he's a guard." (owner 11/22 17
 POS_WORD = {"G": "guard", "F": "forward", "C": "center"}
 PARTS = ["warmup", "h2h", "final"]  # the three clocks, in order
 PLAYERS = os.path.join(os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))), "players", "nba")
-AFTER_RECAP = 0.9  # pause after the last Drill's answer, before the warm-up (owner 11/22 17:50: +0.5 s)
+OPEN_GAP = 0.25  # after the two-word title, before the first question: the video opens on the question (owner 12/02)
 TEAMS = json.load(open(os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "teams.json")))["teams"]
 # TikTok shorts are pure sports prediction (owner 11/21 20:27): none of these, on screen or in the voice.
 BET = re.compile(r"\b(odds|bets?|betting|wagers?|units?|sportsbooks?|parlays?|spreads?|cover(s|ed)?|moneylines?|"
@@ -185,16 +185,13 @@ def build(inp, last=None):
         steps.append({"k": "clock", "part": part, "s": s, "count": COUNT,
                       **({"hint": {"at": HINT_AT, "text": f"Hint: he's a {hint}."}} if hint else {})})
 
-    if last:
-        say("opener", f"Welcome back to the Two-Minute Drill. Last time, we asked: {last['text'][0].lower()}"
-                      f"{last['text'][1:]} {recap(last, post)}")
-    else:
-        say("opener", "Welcome to the Two-Minute Drill. Three questions. Beat the clock.")
-    gap(AFTER_RECAP if last else 0.4)
+    # owner 12/02 (card 20261202-tb-drill-retention): viewers left in ~3 s while the open was a welcome and last
+    # Drill's recap, so the first question is heard at once and the recap plays at the very end, for those who stay
+    say("opener", "Two-Minute Drill.")
+    gap(OPEN_GAP)
     # host flow (owner 11/22 20:1x): spoken bridges instead of question numbers
     team, where = tf_team(t), WHERE[t["side"]]
-    say("warmup", f"Alright, let's warm up. True or false: the {team} are {record_words(t['ws'], t['ls'])} {where} "
-                  "this season.")
+    say("warmup", f"True or false: the {team} are {record_words(t['ws'], t['ls'])} {where} this season.")
     gap(BEAT)
     say("warmup", "You've got five seconds.")
     clock("warmup", s=QUICK)
@@ -213,7 +210,14 @@ def build(inp, last=None):
     gap(BEAT)
     say("final", "Ten seconds on the clock.")
     clock("final", hint)
-    say("final", "Time's up. Drop your guess in the comments, and check out our next video for the answer.")
+    if last:
+        say("final", "Time's up. Drop your guess in the comments.")
+        gap(0.5)
+        say("final", f"Last time, we asked: {last['text'][0].lower()}{last['text'][1:]} {recap(last, post)}")
+        gap(0.4)
+        say("final", "Check out our next video for the answer.")
+    else:
+        say("final", "Time's up. Drop your guess in the comments, and check out our next video for the answer.")
     pos = f.get("pos_of") or {}
     return {"post_date": inp["post_date"], "steps": steps, "final_names": n,
             "final_pos": [pos.get(x) for x in n], "answer_pos": pos.get(f["options"][f["answer"]]),

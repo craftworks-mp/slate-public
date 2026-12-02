@@ -32,6 +32,7 @@ W, H, FPS = 1080, 1920, 30
 MIN_S = 61  # Creator Rewards counts 1 min+ (owner 11/21)
 LUFS = -14  # final loudness of the mix
 END_LINE = "Check out our next video for the answer!"  # owner 11/22 20:06
+TAG = "Last Drill's answer at the end"  # on screen from the first second while a recap is coming (owner 12/02)
 SENT = re.compile(r"(?<=[.?!])\s+")
 BG, INK, DIM, MUTED, DARK = "#09090A", "#F3F5F9", "#82828C", "#A1A1AA", "#0E0E11"
 BLUE, GREEN = "#5B7CFF", "#2FD67B"  # the mark's colors
@@ -150,7 +151,7 @@ def plan(run, inp, last, audio=None, sr=None):
     assert len(names) == 4 and all(n in f["options"] for n in names), "final names don't match the input"
 
     op = find(cues, "opener", "say")
-    ten = lambda c: " seconds" in c["text"].lower() and "Time's up" not in c["text"]  # noqa: E731
+    ten = lambda c: " seconds" in c["text"].lower() and "Time's up" not in c["text"] and not c["text"].startswith("Last time")  # noqa: E731
     up = lambda c: c["text"].startswith("Time's up")  # noqa: E731
     tq, tc, tr, tu = (find(cues, "warmup", "say"), find(cues, "warmup", "clock"), find(cues, "warmup", "say", ten),
                       find(cues, "warmup", "say", up))
@@ -158,7 +159,9 @@ def plan(run, inp, last, audio=None, sr=None):
                       find(cues, "h2h", "say", up))
     fq, fc, fr, fu = (find(cues, "final", "say"), find(cues, "final", "clock"), find(cues, "final", "say", ten),
                       find(cues, "final", "say", up))
-    assert bool(last) == op["text"].startswith("Welcome back"), "the opener's voice and the last-answer input disagree"
+    # owner 12/02: last Drill's answer plays at the very end (a "Last time, we asked" line, then the closing line)
+    rc = [c for c in cues if c.get("part") == "final" and c["k"] == "say" and c["text"].startswith("Last time")]
+    assert bool(last) == bool(rc), "the voice's end recap and the last-answer input disagree"
     # the voice says letters, never names (owner 11/27): each name pops in as its letter is said
     assert sentences(hq["text"])[-1] == "A, or B?", "the head-to-head question has to end on its letters"
     assert sentences(fq["text"])[-1] == "A, B, C, or D?", "the final question has to end on its letters"
@@ -173,8 +176,8 @@ def plan(run, inp, last, audio=None, sr=None):
         for s, span in zip(sentences(c["text"]), sp[id(c)]):
             caps += chunks(s, span)
 
-    o_ss, o_sp = sentences(op["text"]), sp[id(op)]
-    opener = {"mode": "back" if last else "first", "t0": op["start"], "t1": tq["start"]}
+    opener = {"mode": "back" if last else "first", "t0": op["start"], "t1": tq["start"], "tag": TAG if last else ""}
+    recap = None
     if last:
         g = last.get("game")
         teams = E.TEAMS.get(g["sport"], {}) if g else {}
@@ -183,10 +186,11 @@ def plan(run, inp, last, audio=None, sr=None):
             res = ("overtime " if g["ot"] else "") + ("win over" if g["won"] else "loss to")
             day = date.fromisoformat(g["day"])
             line = f"{E.possessive(teams[g['team']])} {res} the {teams[g['opp']]} · {day.strftime('%a, %b')} {day.day}"
-        ask = next((i for i, s in enumerate(o_ss) if s.startswith("Last time")), 1)
-        ans = next((i for i, s in enumerate(o_ss) if s.startswith(("The answer", "It was", "Here's who"))), len(o_ss) - 1)
-        opener.update({"ask_at": o_sp[ask][0], "answer_at": o_sp[ans][0], "question": last["text"],
-                       "letter": last.get("letter", ""), "answer": last["answer"], "game": line})
+        r_ss, r_sp = sentences(rc[0]["text"]), sp[id(rc[0])]
+        ans = next((i for i, s in enumerate(r_ss) if s.startswith(("The answer", "It was", "Here's who"))), len(r_ss) - 1)
+        outro = find(cues, "final", "say", lambda c: c["text"].startswith("Check out"))
+        recap = {"t0": rc[0]["start"], "ask_at": rc[0]["start"], "answer_at": r_sp[ans][0], "outro_at": outro["start"],
+                 "question": last["text"], "letter": last.get("letter", ""), "answer": last["answer"], "game": line}
 
     tss, tsp = sentences(tq["text"]), sp[id(tq)]
     tf_i = next(i for i, s in enumerate(tss) if s.startswith("True or false"))
@@ -212,7 +216,7 @@ def plan(run, inp, last, audio=None, sr=None):
     final = {"t0": fq["start"], "ask_at": fsp[ask_i][0], "stat_at": fsp[stat_i][0],
              "names_at": [at_char(fss[name_i], fsp[name_i], x) for x in "ABCD"],
              "clock": [fc["start"], fc["end"]], "ready": fr["start"], "up": fu["start"], "t1": fu["end"],
-             "stats": [{"v": whole(s["v"]), "l": s["l"]} for s in f["stats"]],
+             "recap": recap, "stats": [{"v": whole(s["v"]), "l": s["l"]} for s in f["stats"]],
              "date": f"{day.strftime('%a, %b')} {day.day}", "names": names, "letters": list("ABCD"),
              "hint": ({"t0": hint.get("start", fc["start"] + hint["at"]), "text": hint["text"].replace("Hint: ", "")
                        .rstrip(".")} if hint else None)}
@@ -227,10 +231,11 @@ def screen_text(D):
     """Every string the page can draw, for the tests (bet words, names, numbers)."""
     out = ["2-Minute Drill", "Three questions", "Beat the clock", "Warm-up", "Head to head", "Your call", "Seconds left",
            "True or false", "True", "False", "Whose line is it?", "Last time", "The answer", "Time's up",
-           "Comment A, B, C or D", END_LINE, "@TrendBettorsHQ", "Hint"]
+           "Comment A, B, C or D", END_LINE, "@TrendBettorsHQ", "Hint", TAG]
     o, t, w, f = D["opener"], D["tf"], D["warm"], D["final"]
     out += [c["text"] for c in D["caps"]]
-    out += [o.get("question", ""), o.get("answer", ""), o.get("game", ""), w["prompt"], w["unit"]]
+    r = f.get("recap") or {}
+    out += [r.get("question", ""), r.get("answer", ""), r.get("game", ""), w["prompt"], w["unit"]]
     out += [t["abbr"], t["team"], t["shown"], t["real"], t["where"]]
     out += [x["name"] for x in w["opts"]] + [x["val"] for x in w["opts"]] + [x["team"] for x in w["opts"]]
     out += f["names"] + [s["v"] + " " + s["l"] for s in f["stats"]] + [f["date"]] + ([f["hint"]["text"]] if f["hint"] else [])
@@ -297,22 +302,21 @@ function bar(t, c, top) {
 function header(t) {
   return `<div class='a L hd'><img src='__MARK__'><div class='t'>2-Minute Drill</div></div>`;
 }
-function opener(t) {
-  const o = D.opener; let h = '';
-  if (o.mode === 'first' || t < o.ask_at) {
-    h += `<div class='a L big' style='top:420px;font-size:200px;${pop(t, o.t0, .5)}'>2-Minute<br>Drill</div>`
-       + `<div class='a L' style='top:820px;font-weight:900;font-style:italic;font-size:64px;${pop(t, o.t0 + .4, .5)}'>Three questions.<br><span style='color:__GREEN__'>Beat the clock.</span></div>`;
-    return h;
-  }
-  h += `<div class='a L' style='top:250px'><span class='chip' style='background:__BLUE__;color:__INK__'>Last time</span></div>`
-     + `<div class='a L q' style='top:350px;font-size:66px;${pop(t, o.ask_at)}'>${esc(o.question)}</div>`;
-  if (t >= o.answer_at) {
-    h += `<div class='a L' style='top:760px;display:flex;gap:34px;align-items:center;${pop(t, o.answer_at)}'>`
-       + `<div class='big' style='flex:none;width:230px;height:230px;display:flex;align-items:center;justify-content:center;font-size:210px;background:__GREEN__;color:__DARK__;clip-path:polygon(0 0,100% 0,calc(100% - 22px) 100%,0 100%)'>${esc(o.letter)}</div>`
-       + `<div><div class='mut' style='font-size:34px;letter-spacing:3px;font-weight:900'>THE ANSWER</div><div class='big' style='font-size:104px'>${esc(o.answer)}</div></div></div>`
-       + (o.game ? `<div class='a L mut' style='top:1040px;font-size:44px;${pop(t, o.answer_at + .3)}'>${esc(o.game)}</div>` : '');
+function recapScreen(r, t) {
+  let h = `<div class='a L' style='top:250px'><span class='chip' style='background:__BLUE__;color:__INK__'>Last time</span></div>`
+     + `<div class='a L q' style='top:350px;font-size:66px;${pop(t, r.ask_at)}'>${esc(r.question)}</div>`;
+  if (t >= r.answer_at) {
+    h += `<div class='a L' style='top:760px;display:flex;gap:34px;align-items:center;${pop(t, r.answer_at)}'>`
+       + `<div class='big' style='flex:none;width:230px;height:230px;display:flex;align-items:center;justify-content:center;font-size:210px;background:__GREEN__;color:__DARK__;clip-path:polygon(0 0,100% 0,calc(100% - 22px) 100%,0 100%)'>${esc(r.letter)}</div>`
+       + `<div><div class='mut' style='font-size:34px;letter-spacing:3px;font-weight:900'>THE ANSWER</div><div class='big' style='font-size:104px'>${esc(r.answer)}</div></div></div>`
+       + (r.game ? `<div class='a L mut' style='top:1040px;font-size:44px;${pop(t, r.answer_at + .3)}'>${esc(r.game)}</div>` : '');
   }
   return h;
+}
+function opener(t) {
+  const o = D.opener;
+  return `<div class='a L big' style='top:420px;font-size:200px;${pop(t, o.t0, .3)}'>2-Minute<br>Drill</div>`
+    + (o.mode === 'first' ? `<div class='a L' style='top:820px;font-weight:900;font-style:italic;font-size:64px;${pop(t, o.t0 + .2, .3)}'>Three questions.<br><span style='color:__GREEN__'>Beat the clock.</span></div>` : '');
 }
 function tf(t) {
   const q = D.tf; let h = `<div class='a L' style='top:236px'><span class='chip' style='background:__BLUE__;color:__INK__'>Warm-up</span></div>`;
@@ -358,7 +362,9 @@ function warm(t) {
   return h;
 }
 function fin(t) {
-  const f = D.final; let h = `<div class='a L' style='top:236px'><span class='chip' style='background:__GREEN__;color:__DARK__'>Your call</span></div>`;
+  const f = D.final;
+  if (f.recap && t >= f.recap.t0 && t < f.recap.outro_at) return recapScreen(f.recap, t);
+  let h = `<div class='a L' style='top:236px'><span class='chip' style='background:__GREEN__;color:__DARK__'>Your call</span></div>`;
   if (t >= f.ask_at) h += `<div class='a L big' style='top:322px;font-size:96px;${pop(t, f.ask_at)}'>Whose line is it?</div>`;
   if (t >= f.stat_at) {
     h += `<div class='a L' style='top:436px;display:flex;gap:16px'>`;
@@ -374,9 +380,10 @@ function fin(t) {
     if (t >= f.ready) h += `<div style='${pop(t, f.ready, .3)}'>` + bar(t, f.clock, 1185) + `</div>`;
     if (f.hint && t >= f.hint.t0) h += `<div class='a L' style='top:1080px;display:flex;align-items:baseline;gap:18px;${pop(t, f.hint.t0, .3)}'><span class='mut' style='font-size:34px;letter-spacing:3px;font-weight:900'>HINT</span><span class='big' style='font-size:84px;color:__GREEN__'>${esc(f.hint.text)}</span></div>`;
   } else {
+    const e = f.recap ? f.recap.outro_at - .2 : f.up;  // the closing line shows when it is spoken
     h += `<div class='a L cta' style='top:1060px;${pop(t, f.up, .35)}'>Comment<br><span style='color:__GREEN__'>A, B, C or D</span></div>`
-       + `<div class='a L' style='top:1290px;font-weight:900;font-style:italic;font-size:50px;${pop(t, f.up + .5)}'>__END__</div>`
-       + `<div class='a L mut' style='top:1366px;font-size:36px;${pop(t, f.up + .7)}'>@TrendBettorsHQ</div>`;
+       + `<div class='a L' style='top:1290px;font-weight:900;font-style:italic;font-size:50px;${pop(t, e + .5)}'>__END__</div>`
+       + `<div class='a L mut' style='top:1366px;font-size:36px;${pop(t, e + .7)}'>@TrendBettorsHQ</div>`;
   }
   return h;
 }
@@ -389,6 +396,7 @@ function draw(t) {
   let h = header(t);
   if (t < D.tf.t0) h += opener(t); else if (t < D.warm.t0) h += tf(t); else if (t < D.final.t0) h += warm(t); else h += fin(t);
   // content sits 90 px lower than the Board's grid: TikTok's Following / For You tabs cover the top ~150 px
+  if (D.opener.tag && t < D.tf.t0 + 5) h += `<div class='a L' style='top:1060px;font-weight:900;font-style:italic;font-size:44px;color:__BLUE__;${pop(t, 0.15, .3)}'>${esc(D.opener.tag)} &#9656;</div>`;
   document.body.innerHTML = `<div class='a' style='left:0;right:0;top:90px'>${h}</div>` + caption(t);
 }
 """
