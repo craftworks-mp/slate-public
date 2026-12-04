@@ -2,88 +2,79 @@
  "breakEven": 0.5238,
  "sports": {
   "NBA": {
-   "date": "2026-12-02",
+   "date": "2026-12-03",
    "all": {
-    "w": 24,
-    "l": 33,
+    "w": 8,
+    "l": 5,
     "p": 0,
-    "winPct": 0.4211,
-    "be": 0.5303
+    "winPct": 0.6154,
+    "be": 0.5332
    },
    "markets": [
     {
      "key": "pts",
      "name": "Points",
-     "w": 6,
-     "l": 9,
-     "p": 0,
-     "winPct": 0.4,
-     "be": 0.5253
-    },
-    {
-     "key": "pra",
-     "name": "Pts + Reb + Ast",
-     "w": 5,
-     "l": 7,
-     "p": 0,
-     "winPct": 0.4167,
-     "be": 0.5349
-    },
-    {
-     "key": "pr",
-     "name": "Pts + Reb",
-     "w": 5,
-     "l": 6,
-     "p": 0,
-     "winPct": 0.4545,
-     "be": 0.5303
-    },
-    {
-     "key": "pa",
-     "name": "Pts + Ast",
-     "w": 4,
-     "l": 4,
-     "p": 0,
-     "winPct": 0.5,
-     "be": 0.535
-    },
-    {
-     "key": "reb",
-     "name": "Rebounds",
-     "w": 2,
-     "l": 4,
-     "p": 0,
-     "winPct": 0.3333,
-     "be": 0.515
-    },
-    {
-     "key": "ra",
-     "name": "Reb + Ast",
      "w": 2,
      "l": 1,
      "p": 0,
      "winPct": 0.6667,
-     "be": 0.5363
+     "be": 0.5366
+    },
+    {
+     "key": "pr",
+     "name": "Pts + Reb",
+     "w": 2,
+     "l": 1,
+     "p": 0,
+     "winPct": 0.6667,
+     "be": 0.532
+    },
+    {
+     "key": "pra",
+     "name": "Pts + Reb + Ast",
+     "w": 1,
+     "l": 2,
+     "p": 0,
+     "winPct": 0.3333,
+     "be": 0.5252
+    },
+    {
+     "key": "pa",
+     "name": "Pts + Ast",
+     "w": 1,
+     "l": 1,
+     "p": 0,
+     "winPct": 0.5,
+     "be": 0.5483
     },
     {
      "key": "ast",
      "name": "Assists",
-     "w": 0,
-     "l": 2,
+     "w": 1,
+     "l": 0,
      "p": 0,
-     "winPct": 0.0,
-     "be": 0.5563
+     "winPct": 1.0,
+     "be": 0.5146
+    },
+    {
+     "key": "reb",
+     "name": "Rebounds",
+     "w": 1,
+     "l": 0,
+     "p": 0,
+     "winPct": 1.0,
+     "be": 0.5392
     }
    ]
   },
   "NHL": {
-   "date": "2026-12-02",
+   "date": "2026-12-03",
    "all": {
-    "w": 6,
-    "l": 2,
+    "w": 9,
+    "l": 3,
     "p": 0,
     "winPct": 0.75,
-    "be": 0.6072
+    "be": 0.6392
    },
    "markets": [
     {
@@ -93,7 +84,16 @@
      "l": 2,
      "p": 0,
      "winPct": 0.7143,
-     "be": 0.6146
+     "be": 0.6685
+    },
+    {
+     "key": "pts",
+     "name": "Points",
+     "w": 3,
+     "l": 1,
+     "p": 0,
+     "winPct": 0.75,
+     "be": 0.6166
     },
     {
      "key": "sog",
@@ -102,37 +102,46 @@
      "l": 0,
      "p": 0,
      "winPct": 1.0,
-     "be": 0.5556
+     "be": 0.5238
     }
    ]
   },
   "NFL": {
-   "date": "2026-11-30",
+   "date": "2026-12-03",
    "all": {
-    "w": 8,
-    "l": 5,
+    "w": 11,
+    "l": 7,
     "p": 0,
-    "winPct": 0.6154,
-    "be": 0.5152
+    "winPct": 0.6111,
+    "be": 0.5336
    },
    "markets": [
     {
-     "key": "recy",
-     "name": "Receiving yards",
-     "w": 3,
-     "l": 3,
-     "p": 0,
-     "winPct": 0.5,
-     "be": 0.5311
-    },
-    {
      "key": "rec",
      "name": "Receptions",
-     "w": 2,
-     "l": 1,
+     "w": 5,
+     "l": 2,
+     "p": 0,
+     "winPct": 0.7143,
+     "be": 0.5489
+    },
+    {
+     "key": "recy",
+     "name": "Receiving yards",
+     "w": 4,
+     "l": 2,
      "p": 0,
      "winPct": 0.6667,
-     "be": 0.4703
+     "be": 0.526
+    },
+    {
+     "key": "pyd",
+     "name": "Passing yards",
+     "w": 1,
+     "l": 1,
+     "p": 0,
+     "winPct": 0.5,
+     "be": 0.5272
     },
     {
      "key": "comp",
@@ -141,7 +150,16 @@
      "l": 0,
      "p": 0,
      "winPct": 1.0,
-     "be": 0.5392
+     "be": 0.5455
+    },
+    {
+     "key": "ptd",
+     "name": "Passing TDs",
+     "w": 0,
+     "l": 1,
+     "p": 0,
+     "winPct": 0.0,
+     "be": 0.4808
     },
     {
      "key": "rry",
@@ -150,28 +168,10 @@
      "l": 1,
      "p": 0,
      "winPct": 0.0,
-     "be": 0.5283
-    },
-    {
-     "key": "ratt",
-     "name": "Rush attempts",
-     "w": 1,
-     "l": 0,
-     "p": 0,
-     "winPct": 1.0,
-     "be": 0.5074
-    },
-    {
-     "key": "ryd",
-     "name": "Rushing yards",
-     "w": 1,
-     "l": 0,
-     "p": 0,
-     "winPct": 1.0,
      "be": 0.5261
     }
    ]
   }
  },
- "updated": "2026-12-03T23:40:23-05:00"
+ "updated": "2026-12-04T00:08:18-05:00"
 }
