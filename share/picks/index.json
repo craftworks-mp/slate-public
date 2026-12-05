@@ -1,5 +1,5 @@
 {
- "latest": "2026-12-04",
+ "latest": "2026-12-05",
  "days": {
   "2026-11-18": {
    "file": "2026-11-18-4.jpg",
@@ -98,10 +98,16 @@
    "n": 6
   },
   "2026-12-04": {
-   "file": "2026-12-04.jpg",
-   "alt": "Trend Bettors daily model picks for Fri, Dec 4. Main Event: Jalen Johnson under 7.5 assists (-135); Dog Pound: Cooper Flagg under 6.5 assists (+104); Heat Check: Dominick Barlow under 9.5 points (-112).",
-   "graded": 0,
+   "file": "2026-12-04-3.jpg",
+   "alt": "Trend Bettors daily model picks for Fri, Dec 4. Main Event: Jalen Johnson under 7.5 assists (-135), won; Dog Pound: Cooper Flagg under 6.5 assists (+104), lost; Heat Check: Dominick Barlow under 9.5 points (-112), won.",
+   "graded": 3,
    "n": 3
+  },
+  "2026-12-05": {
+   "file": "2026-12-05.jpg",
+   "alt": "Trend Bettors daily model picks for Sat, Dec 5. Main Event: Kris Murray under 7.5 points (-131); Mismatch: Cedric Coward under 28.5 points + rebounds + assists (-115).",
+   "graded": 0,
+   "n": 2
   }
  },
  "w": 1200,
