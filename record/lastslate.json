@@ -2,116 +2,80 @@
  "breakEven": 0.5238,
  "sports": {
   "NBA": {
-   "date": "2026-12-04",
+   "date": "2026-12-05",
    "all": {
-    "w": 11,
-    "l": 6,
+    "w": 0,
+    "l": 5,
     "p": 0,
-    "winPct": 0.6471,
-    "be": 0.5293
+    "winPct": 0.0,
+    "be": 0.5127
    },
    "markets": [
     {
-     "key": "pr",
-     "name": "Pts + Reb",
-     "w": 3,
-     "l": 1,
-     "p": 0,
-     "winPct": 0.75,
-     "be": 0.5287
-    },
-    {
-     "key": "pra",
-     "name": "Pts + Reb + Ast",
-     "w": 2,
-     "l": 1,
-     "p": 0,
-     "winPct": 0.6667,
-     "be": 0.5287
-    },
-    {
-     "key": "ast",
-     "name": "Assists",
-     "w": 1,
-     "l": 1,
-     "p": 0,
-     "winPct": 0.5,
-     "be": 0.5323
-    },
-    {
      "key": "pts",
      "name": "Points",
-     "w": 2,
-     "l": 0,
+     "w": 0,
+     "l": 3,
      "p": 0,
-     "winPct": 1.0,
-     "be": 0.5272
+     "winPct": 0.0,
+     "be": 0.5138
     },
     {
      "key": "pa",
      "name": "Pts + Ast",
-     "w": 2,
-     "l": 0,
-     "p": 0,
-     "winPct": 1.0,
-     "be": 0.5358
-    },
-    {
-     "key": "ra",
-     "name": "Reb + Ast",
-     "w": 1,
-     "l": 1,
-     "p": 0,
-     "winPct": 0.5,
-     "be": 0.5238
-    },
-    {
-     "key": "tpm",
-     "name": "3-pointers",
      "w": 0,
      "l": 1,
      "p": 0,
      "winPct": 0.0,
-     "be": 0.5536
+     "be": 0.5122
     },
     {
-     "key": "reb",
-     "name": "Rebounds",
+     "key": "pr",
+     "name": "Pts + Reb",
      "w": 0,
      "l": 1,
      "p": 0,
      "winPct": 0.0,
-     "be": 0.505
+     "be": 0.5098
     }
    ]
   },
   "NHL": {
-   "date": "2026-12-04",
+   "date": "2026-12-05",
    "all": {
-    "w": 3,
-    "l": 1,
+    "w": 5,
+    "l": 8,
     "p": 0,
-    "winPct": 0.75,
-    "be": 0.6104
+    "winPct": 0.3846,
+    "be": 0.6352
    },
    "markets": [
     {
-     "key": "pts",
-     "name": "Points",
-     "w": 2,
-     "l": 1,
-     "p": 0,
-     "winPct": 0.6667,
-     "be": 0.5864
-    },
-    {
      "key": "a",
      "name": "Assists",
-     "w": 1,
-     "l": 0,
+     "w": 5,
+     "l": 6,
      "p": 0,
-     "winPct": 1.0,
-     "be": 0.6825
+     "winPct": 0.4545,
+     "be": 0.636
+    },
+    {
+     "key": "pts",
+     "name": "Points",
+     "w": 0,
+     "l": 1,
+     "p": 0,
+     "winPct": 0.0,
+     "be": 0.697
+    },
+    {
+     "key": "sog",
+     "name": "Shots on goal",
+     "w": 0,
+     "l": 1,
+     "p": 0,
+     "winPct": 0.0,
+     "be": 0.5652
     }
    ]
   },
@@ -182,5 +146,5 @@
    ]
   }
  },
- "updated": "2026-12-05T23:38:13-05:00"
+ "updated": "2026-12-06T00:08:04-05:00"
 }
