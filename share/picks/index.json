@@ -1,5 +1,5 @@
 {
- "latest": "2026-12-06",
+ "latest": "2026-12-07",
  "days": {
   "2026-11-18": {
    "file": "2026-11-18-4.jpg",
@@ -110,10 +110,16 @@
    "n": 2
   },
   "2026-12-06": {
-   "file": "2026-12-06.jpg",
-   "alt": "Trend Bettors daily model picks for Sun, Dec 6. Main Event: Terrence Shannon Jr. under 23.5 points + rebounds + assists (-104); Main Event: Quentin Johnston over 1.5 REC (-113); Dog Pound: Rudy Gobert under 9.5 points (+104); Dog Pound: Rome Odunze over 3.5 REC (+109); Heat Check: Brice Sensabaugh under 15.5 points (-101); Heat Check: Brock Purdy under 30.5 PATT (-123); Mismatch: Khaman Maluach under 14.5 points + rebounds (-105).",
-   "graded": 0,
+   "file": "2026-12-06-7.jpg",
+   "alt": "Trend Bettors daily model picks for Sun, Dec 6. Main Event: Terrence Shannon Jr. under 23.5 points + rebounds + assists (-104), lost; Main Event: Quentin Johnston over 1.5 REC (-113), won; Dog Pound: Rudy Gobert under 9.5 points (+104), won; Dog Pound: Rome Odunze over 3.5 REC (+109), won; Heat Check: Brice Sensabaugh under 15.5 points (-101), lost; Heat Check: Brock Purdy under 30.5 PATT (-123), lost; Mismatch: Khaman Maluach under 14.5 points + rebounds (-105), lost.",
+   "graded": 7,
    "n": 7
+  },
+  "2026-12-07": {
+   "file": "2026-12-07.jpg",
+   "alt": "Trend Bettors daily model picks for Mon, Dec 7. Main Event: Moussa Diabate over 8.5 points (+109); Main Event: Jaxon Smith-Njigba under 7.5 REC (+105); Dog Pound: Giannis Antetokounmpo under 5.5 assists (+109); Heat Check: Mikel Brown Jr. under 23.5 points + rebounds + assists (-114); Heat Check: Sam Darnold under 20.5 COMP (-110).",
+   "graded": 0,
+   "n": 5
   }
  },
  "w": 1200,
