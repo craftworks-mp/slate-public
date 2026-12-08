@@ -1,5 +1,5 @@
 {
- "latest": "2026-12-07",
+ "latest": "2026-12-08",
  "days": {
   "2026-11-18": {
    "file": "2026-11-18-4.jpg",
@@ -116,10 +116,16 @@
    "n": 7
   },
   "2026-12-07": {
-   "file": "2026-12-07.jpg",
-   "alt": "Trend Bettors daily model picks for Mon, Dec 7. Main Event: Moussa Diabate over 8.5 points (+109); Main Event: Jaxon Smith-Njigba under 7.5 REC (+105); Dog Pound: Giannis Antetokounmpo under 5.5 assists (+109); Heat Check: Mikel Brown Jr. under 23.5 points + rebounds + assists (-114); Heat Check: Sam Darnold under 20.5 COMP (-110).",
-   "graded": 0,
+   "file": "2026-12-07-4.jpg",
+   "alt": "Trend Bettors daily model picks for Mon, Dec 7. Main Event: Moussa Diabate over 8.5 points (+109), won; Main Event: Jaxon Smith-Njigba under 7.5 REC (+105), won; Dog Pound: Giannis Antetokounmpo under 5.5 assists (+109); Heat Check: Mikel Brown Jr. under 23.5 points + rebounds + assists (-114), won; Heat Check: Sam Darnold under 20.5 COMP (-110), won.",
+   "graded": 4,
    "n": 5
+  },
+  "2026-12-08": {
+   "file": "2026-12-08.jpg",
+   "alt": "Trend Bettors daily model picks for Tue, Dec 8. Main Event: Corey Kispert under 10.5 points + assists (-130); Heat Check: Jayson Tatum under 33.5 points + assists (-108); Mismatch: Aaron Wiggins under 14.5 points (-113).",
+   "graded": 0,
+   "n": 3
   }
  },
  "w": 1200,
