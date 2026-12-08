@@ -2,221 +2,167 @@
  "breakEven": 0.5238,
  "sports": {
   "NBA": {
-   "date": "2026-12-06",
+   "date": "2026-12-07",
    "all": {
-    "w": 11,
-    "l": 19,
+    "w": 15,
+    "l": 1,
     "p": 0,
-    "winPct": 0.3667,
-    "be": 0.5301
+    "winPct": 0.9375,
+    "be": 0.5208
    },
    "markets": [
     {
      "key": "pts",
      "name": "Points",
-     "w": 2,
-     "l": 5,
+     "w": 5,
+     "l": 1,
      "p": 0,
-     "winPct": 0.2857,
-     "be": 0.5239
-    },
-    {
-     "key": "pr",
-     "name": "Pts + Reb",
-     "w": 4,
-     "l": 3,
-     "p": 0,
-     "winPct": 0.5714,
-     "be": 0.5309
+     "winPct": 0.8333,
+     "be": 0.5237
     },
     {
      "key": "pra",
      "name": "Pts + Reb + Ast",
-     "w": 2,
-     "l": 4,
+     "w": 4,
+     "l": 0,
      "p": 0,
-     "winPct": 0.3333,
-     "be": 0.5273
+     "winPct": 1.0,
+     "be": 0.5167
     },
     {
      "key": "pa",
      "name": "Pts + Ast",
-     "w": 1,
-     "l": 3,
-     "p": 0,
-     "winPct": 0.25,
-     "be": 0.5299
-    },
-    {
-     "key": "tpm",
-     "name": "3-pointers",
-     "w": 0,
-     "l": 2,
-     "p": 0,
-     "winPct": 0.0,
-     "be": 0.5073
-    },
-    {
-     "key": "ast",
-     "name": "Assists",
-     "w": 0,
-     "l": 2,
-     "p": 0,
-     "winPct": 0.0,
-     "be": 0.5536
-    },
-    {
-     "key": "ra",
-     "name": "Reb + Ast",
-     "w": 1,
+     "w": 3,
      "l": 0,
      "p": 0,
      "winPct": 1.0,
-     "be": 0.5763
+     "be": 0.5275
     },
     {
-     "key": "reb",
-     "name": "Rebounds",
-     "w": 1,
+     "key": "pr",
+     "name": "Pts + Reb",
+     "w": 3,
      "l": 0,
      "p": 0,
      "winPct": 1.0,
-     "be": 0.5392
+     "be": 0.5137
     }
    ]
   },
   "NHL": {
-   "date": "2026-12-06",
+   "date": "2026-12-07",
    "all": {
-    "w": 7,
-    "l": 7,
+    "w": 2,
+    "l": 2,
     "p": 0,
     "winPct": 0.5,
-    "be": 0.6158
+    "be": 0.6628
    },
    "markets": [
     {
      "key": "a",
      "name": "Assists",
-     "w": 5,
-     "l": 6,
+     "w": 2,
+     "l": 1,
      "p": 0,
-     "winPct": 0.4545,
-     "be": 0.6214
+     "winPct": 0.6667,
+     "be": 0.6837
     },
     {
      "key": "pts",
      "name": "Points",
-     "w": 1,
+     "w": 0,
      "l": 1,
      "p": 0,
-     "winPct": 0.5,
-     "be": 0.5714
-    },
-    {
-     "key": "sog",
-     "name": "Shots on goal",
-     "w": 1,
-     "l": 0,
-     "p": 0,
-     "winPct": 1.0,
-     "be": 0.6429
+     "winPct": 0.0,
+     "be": 0.6
     }
    ]
   },
   "NFL": {
-   "date": "2026-12-06",
+   "date": "2026-12-07",
    "all": {
-    "w": 86,
-    "l": 43,
+    "w": 8,
+    "l": 5,
     "p": 0,
-    "winPct": 0.6667,
-    "be": 0.5286
+    "winPct": 0.6154,
+    "be": 0.5343
    },
    "markets": [
     {
      "key": "recy",
      "name": "Receiving yards",
-     "w": 25,
-     "l": 12,
+     "w": 1,
+     "l": 2,
      "p": 0,
-     "winPct": 0.6757,
-     "be": 0.5291
+     "winPct": 0.3333,
+     "be": 0.5276
     },
     {
      "key": "rec",
      "name": "Receptions",
-     "w": 20,
-     "l": 10,
+     "w": 2,
+     "l": 1,
      "p": 0,
      "winPct": 0.6667,
-     "be": 0.5199
-    },
-    {
-     "key": "ryd",
-     "name": "Rushing yards",
-     "w": 14,
-     "l": 3,
-     "p": 0,
-     "winPct": 0.8235,
-     "be": 0.5293
-    },
-    {
-     "key": "rry",
-     "name": "Rush + rec yards",
-     "w": 10,
-     "l": 6,
-     "p": 0,
-     "winPct": 0.625,
-     "be": 0.5304
-    },
-    {
-     "key": "pyd",
-     "name": "Passing yards",
-     "w": 6,
-     "l": 4,
-     "p": 0,
-     "winPct": 0.6,
-     "be": 0.5272
-    },
-    {
-     "key": "ratt",
-     "name": "Rush attempts",
-     "w": 7,
-     "l": 2,
-     "p": 0,
-     "winPct": 0.7778,
-     "be": 0.5389
+     "be": 0.5402
     },
     {
      "key": "comp",
      "name": "Completions",
      "w": 2,
-     "l": 2,
+     "l": 0,
      "p": 0,
-     "winPct": 0.5,
-     "be": 0.5244
+     "winPct": 1.0,
+     "be": 0.5445
     },
     {
      "key": "patt",
      "name": "Pass attempts",
      "w": 1,
-     "l": 2,
+     "l": 0,
      "p": 0,
-     "winPct": 0.3333,
-     "be": 0.5332
+     "winPct": 1.0,
+     "be": 0.5495
     },
     {
-     "key": "ptd",
-     "name": "Passing TDs",
+     "key": "pyd",
+     "name": "Passing yards",
      "w": 1,
-     "l": 2,
+     "l": 0,
      "p": 0,
-     "winPct": 0.3333,
-     "be": 0.5712
+     "winPct": 1.0,
+     "be": 0.5283
+    },
+    {
+     "key": "rry",
+     "name": "Rush + rec yards",
+     "w": 0,
+     "l": 1,
+     "p": 0,
+     "winPct": 0.0,
+     "be": 0.5283
+    },
+    {
+     "key": "ratt",
+     "name": "Rush attempts",
+     "w": 1,
+     "l": 0,
+     "p": 0,
+     "winPct": 1.0,
+     "be": 0.5146
+    },
+    {
+     "key": "ryd",
+     "name": "Rushing yards",
+     "w": 0,
+     "l": 1,
+     "p": 0,
+     "winPct": 0.0,
+     "be": 0.5327
     }
    ]
   }
  },
- "updated": "2026-12-07T23:38:07-05:00"
+ "updated": "2026-12-08T00:08:19-05:00"
 }
