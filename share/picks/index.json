@@ -1,5 +1,5 @@
 {
- "latest": "2026-12-08",
+ "latest": "2026-12-10",
  "days": {
   "2026-11-18": {
    "file": "2026-11-18-4.jpg",
@@ -126,6 +126,12 @@
    "alt": "Trend Bettors daily model picks for Tue, Dec 8. Main Event: Corey Kispert under 10.5 points + assists (-130), lost; Heat Check: Jayson Tatum under 33.5 points + assists (-108), lost; Mismatch: Aaron Wiggins under 14.5 points (-113), lost.",
    "graded": 3,
    "n": 3
+  },
+  "2026-12-10": {
+   "file": "2026-12-10.jpg",
+   "alt": "Trend Bettors daily model picks for Thu, Dec 10. Main Event: Kenrich Williams under 1.5 assists (-109); Main Event: Jordan Addison under 3.5 REC (-145); Dog Pound: Michael Porter Jr. under 9.5 rebounds + assists (+103); Heat Check: Terrence Shannon Jr. under 23.5 points + rebounds + assists (-108); Heat Check: Kirk Cousins over 20.5 COMP (-133); Mismatch: Cooper Flagg under 25.5 points (-109).",
+   "graded": 0,
+   "n": 6
   }
  },
  "w": 1200,
