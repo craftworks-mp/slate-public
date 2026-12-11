@@ -1,5 +1,5 @@
 {
- "latest": "2026-12-10",
+ "latest": "2026-12-11",
  "days": {
   "2026-11-18": {
    "file": "2026-11-18-4.jpg",
@@ -132,6 +132,12 @@
    "alt": "Trend Bettors daily model picks for Thu, Dec 10. Main Event: Kenrich Williams under 1.5 assists (-109), won; Main Event: Jordan Addison under 3.5 REC (-145), lost; Dog Pound: Michael Porter Jr. under 9.5 rebounds + assists (+103), lost; Heat Check: Terrence Shannon Jr. under 23.5 points + rebounds + assists (-108), won; Heat Check: Kirk Cousins over 20.5 COMP (-133), won; Mismatch: Cooper Flagg under 25.5 points (-109), won.",
    "graded": 6,
    "n": 6
+  },
+  "2026-12-11": {
+   "file": "2026-12-11.jpg",
+   "alt": "Trend Bettors daily model picks for Fri, Dec 11. Main Event: Mitchell Robinson under 5.5 points (-109); Mismatch: Dylan Harper under 18.5 points (-111).",
+   "graded": 0,
+   "n": 2
   }
  },
  "w": 1200,
