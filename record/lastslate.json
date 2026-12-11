@@ -2,110 +2,146 @@
  "breakEven": 0.5238,
  "sports": {
   "NBA": {
-   "date": "2026-12-08",
+   "date": "2026-12-10",
    "all": {
-    "w": 2,
-    "l": 7,
+    "w": 16,
+    "l": 20,
     "p": 0,
-    "winPct": 0.2222,
-    "be": 0.5329
+    "winPct": 0.4444,
+    "be": 0.5246
    },
    "markets": [
     {
-     "key": "pa",
-     "name": "Pts + Ast",
-     "w": 0,
-     "l": 4,
+     "key": "pr",
+     "name": "Pts + Reb",
+     "w": 6,
+     "l": 2,
      "p": 0,
-     "winPct": 0.0,
-     "be": 0.5372
+     "winPct": 0.75,
+     "be": 0.5249
     },
     {
      "key": "pts",
      "name": "Points",
-     "w": 0,
-     "l": 3,
+     "w": 3,
+     "l": 4,
      "p": 0,
-     "winPct": 0.0,
-     "be": 0.5238
-    },
-    {
-     "key": "pr",
-     "name": "Pts + Reb",
-     "w": 1,
-     "l": 0,
-     "p": 0,
-     "winPct": 1.0,
-     "be": 0.5455
+     "winPct": 0.4286,
+     "be": 0.5297
     },
     {
      "key": "pra",
      "name": "Pts + Reb + Ast",
+     "w": 3,
+     "l": 3,
+     "p": 0,
+     "winPct": 0.5,
+     "be": 0.5257
+    },
+    {
+     "key": "pa",
+     "name": "Pts + Ast",
+     "w": 1,
+     "l": 3,
+     "p": 0,
+     "winPct": 0.25,
+     "be": 0.5219
+    },
+    {
+     "key": "ra",
+     "name": "Reb + Ast",
+     "w": 0,
+     "l": 4,
+     "p": 0,
+     "winPct": 0.0,
+     "be": 0.5181
+    },
+    {
+     "key": "reb",
+     "name": "Rebounds",
+     "w": 1,
+     "l": 3,
+     "p": 0,
+     "winPct": 0.25,
+     "be": 0.5425
+    },
+    {
+     "key": "ast",
+     "name": "Assists",
+     "w": 1,
+     "l": 1,
+     "p": 0,
+     "winPct": 0.5,
+     "be": 0.5047
+    },
+    {
+     "key": "tpm",
+     "name": "3-pointers",
      "w": 1,
      "l": 0,
      "p": 0,
      "winPct": 1.0,
-     "be": 0.5305
+     "be": 0.4854
     }
    ]
   },
   "NHL": {
-   "date": "2026-12-09",
+   "date": "2026-12-10",
    "all": {
-    "w": 2,
-    "l": 3,
+    "w": 9,
+    "l": 2,
     "p": 0,
-    "winPct": 0.4,
-    "be": 0.6531
+    "winPct": 0.8182,
+    "be": 0.6489
    },
    "markets": [
     {
      "key": "a",
      "name": "Assists",
-     "w": 2,
-     "l": 2,
+     "w": 6,
+     "l": 0,
      "p": 0,
-     "winPct": 0.5,
-     "be": 0.6542
+     "winPct": 1.0,
+     "be": 0.6741
     },
     {
      "key": "pts",
      "name": "Points",
-     "w": 0,
-     "l": 1,
+     "w": 3,
+     "l": 2,
      "p": 0,
-     "winPct": 0.0,
-     "be": 0.6491
+     "winPct": 0.6,
+     "be": 0.6186
     }
    ]
   },
   "NFL": {
-   "date": "2026-12-07",
+   "date": "2026-12-10",
    "all": {
     "w": 8,
-    "l": 5,
+    "l": 3,
     "p": 0,
-    "winPct": 0.6154,
-    "be": 0.5343
+    "winPct": 0.7273,
+    "be": 0.551
    },
    "markets": [
     {
      "key": "recy",
      "name": "Receiving yards",
-     "w": 1,
-     "l": 2,
+     "w": 3,
+     "l": 1,
      "p": 0,
-     "winPct": 0.3333,
-     "be": 0.5276
+     "winPct": 0.75,
+     "be": 0.5288
     },
     {
      "key": "rec",
      "name": "Receptions",
-     "w": 2,
-     "l": 1,
+     "w": 1,
+     "l": 2,
      "p": 0,
-     "winPct": 0.6667,
-     "be": 0.5402
+     "winPct": 0.3333,
+     "be": 0.5894
     },
     {
      "key": "comp",
@@ -114,7 +150,7 @@
      "l": 0,
      "p": 0,
      "winPct": 1.0,
-     "be": 0.5445
+     "be": 0.5518
     },
     {
      "key": "patt",
@@ -123,46 +159,19 @@
      "l": 0,
      "p": 0,
      "winPct": 1.0,
-     "be": 0.5495
-    },
-    {
-     "key": "pyd",
-     "name": "Passing yards",
-     "w": 1,
-     "l": 0,
-     "p": 0,
-     "winPct": 1.0,
-     "be": 0.5283
-    },
-    {
-     "key": "rry",
-     "name": "Rush + rec yards",
-     "w": 0,
-     "l": 1,
-     "p": 0,
-     "winPct": 0.0,
-     "be": 0.5283
-    },
-    {
-     "key": "ratt",
-     "name": "Rush attempts",
-     "w": 1,
-     "l": 0,
-     "p": 0,
-     "winPct": 1.0,
-     "be": 0.5146
+     "be": 0.5392
     },
     {
      "key": "ryd",
      "name": "Rushing yards",
-     "w": 0,
-     "l": 1,
+     "w": 1,
+     "l": 0,
      "p": 0,
-     "winPct": 0.0,
-     "be": 0.5327
+     "winPct": 1.0,
+     "be": 0.5349
     }
    ]
   }
  },
- "updated": "2026-12-10T23:38:25-05:00"
+ "updated": "2026-12-11T00:08:16-05:00"
 }
