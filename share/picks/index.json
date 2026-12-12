@@ -1,5 +1,5 @@
 {
- "latest": "2026-12-11",
+ "latest": "2026-12-12",
  "days": {
   "2026-11-18": {
    "file": "2026-11-18-4.jpg",
@@ -138,6 +138,12 @@
    "alt": "Trend Bettors daily model picks for Fri, Dec 11. Main Event: Mitchell Robinson under 5.5 points (-109), lost; Mismatch: Dylan Harper under 18.5 points (-111), won.",
    "graded": 2,
    "n": 2
+  },
+  "2026-12-12": {
+   "file": "2026-12-12.jpg",
+   "alt": "Trend Bettors daily model picks for Sat, Dec 12. Main Event: Jalen Johnson under 15.5 rebounds + assists (-105); Dog Pound: Dyson Daniels under 5.5 assists (+105); Heat Check: Anthony Black over 6.5 rebounds + assists (-121); Mismatch: Kingston Flemings under 4.5 assists (-124).",
+   "graded": 0,
+   "n": 4
   }
  },
  "w": 1200,
