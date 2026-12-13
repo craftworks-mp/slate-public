@@ -2,15 +2,108 @@
  "breakEven": 0.5238,
  "sports": {
   "NBA": {
-   "date": "2026-12-11",
+   "date": "2026-12-12",
    "all": {
-    "w": 2,
-    "l": 1,
+    "w": 15,
+    "l": 9,
     "p": 0,
-    "winPct": 0.6667,
-    "be": 0.523
+    "winPct": 0.625,
+    "be": 0.5232
    },
    "markets": [
+    {
+     "key": "pra",
+     "name": "Pts + Reb + Ast",
+     "w": 4,
+     "l": 2,
+     "p": 0,
+     "winPct": 0.6667,
+     "be": 0.5318
+    },
+    {
+     "key": "pts",
+     "name": "Points",
+     "w": 1,
+     "l": 3,
+     "p": 0,
+     "winPct": 0.25,
+     "be": 0.5223
+    },
+    {
+     "key": "pr",
+     "name": "Pts + Reb",
+     "w": 3,
+     "l": 1,
+     "p": 0,
+     "winPct": 0.75,
+     "be": 0.5255
+    },
+    {
+     "key": "ra",
+     "name": "Reb + Ast",
+     "w": 3,
+     "l": 1,
+     "p": 0,
+     "winPct": 0.75,
+     "be": 0.5082
+    },
+    {
+     "key": "pa",
+     "name": "Pts + Ast",
+     "w": 1,
+     "l": 1,
+     "p": 0,
+     "winPct": 0.5,
+     "be": 0.5402
+    },
+    {
+     "key": "reb",
+     "name": "Rebounds",
+     "w": 2,
+     "l": 0,
+     "p": 0,
+     "winPct": 1.0,
+     "be": 0.511
+    },
+    {
+     "key": "tpm",
+     "name": "3-pointers",
+     "w": 1,
+     "l": 0,
+     "p": 0,
+     "winPct": 1.0,
+     "be": 0.5025
+    },
+    {
+     "key": "ast",
+     "name": "Assists",
+     "w": 0,
+     "l": 1,
+     "p": 0,
+     "winPct": 0.0,
+     "be": 0.537
+    }
+   ]
+  },
+  "NHL": {
+   "date": "2026-12-12",
+   "all": {
+    "w": 4,
+    "l": 5,
+    "p": 0,
+    "winPct": 0.4444,
+    "be": 0.6316
+   },
+   "markets": [
+    {
+     "key": "a",
+     "name": "Assists",
+     "w": 2,
+     "l": 4,
+     "p": 0,
+     "winPct": 0.3333,
+     "be": 0.6478
+    },
     {
      "key": "pts",
      "name": "Points",
@@ -18,37 +111,16 @@
      "l": 1,
      "p": 0,
      "winPct": 0.5,
-     "be": 0.5238
+     "be": 0.6551
     },
     {
-     "key": "pr",
-     "name": "Pts + Reb",
+     "key": "sog",
+     "name": "Shots on goal",
      "w": 1,
      "l": 0,
      "p": 0,
      "winPct": 1.0,
-     "be": 0.5215
-    }
-   ]
-  },
-  "NHL": {
-   "date": "2026-12-11",
-   "all": {
-    "w": 1,
-    "l": 0,
-    "p": 0,
-    "winPct": 1.0,
-    "be": 0.6923
-   },
-   "markets": [
-    {
-     "key": "a",
-     "name": "Assists",
-     "w": 1,
-     "l": 0,
-     "p": 0,
-     "winPct": 1.0,
-     "be": 0.6923
+     "be": 0.4878
     }
    ]
   },
@@ -110,5 +182,5 @@
    ]
   }
  },
- "updated": "2026-12-12T23:38:09-05:00"
+ "updated": "2026-12-13T00:08:37-05:00"
 }
