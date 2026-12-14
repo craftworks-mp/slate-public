@@ -1,5 +1,5 @@
 {
- "latest": "2026-12-13",
+ "latest": "2026-12-14",
  "days": {
   "2026-11-18": {
    "file": "2026-11-18-4.jpg",
@@ -146,8 +146,14 @@
    "n": 4
   },
   "2026-12-13": {
-   "file": "2026-12-13.jpg",
-   "alt": "Trend Bettors daily model picks for Sun, Dec 13. Main Event: Buddy Hield under 12.5 points (-120); Main Event: Dawson Knox over 1.5 REC (+119); Dog Pound: Cam Skattebo over 1.5 REC (+112); Heat Check: Zach LaVine over 16.5 points + assists (-111); Heat Check: J.J. McCarthy under 32.5 PATT (-123); Mismatch: Derrick White under 14.5 points (-106).",
+   "file": "2026-12-13-6.jpg",
+   "alt": "Trend Bettors daily model picks for Sun, Dec 13. Main Event: Buddy Hield under 12.5 points (-120), lost; Main Event: Dawson Knox over 1.5 REC (+119), won; Dog Pound: Cam Skattebo over 1.5 REC (+112), lost; Heat Check: Zach LaVine over 16.5 points + assists (-111), won; Heat Check: J.J. McCarthy under 32.5 PATT (-123), won; Mismatch: Derrick White under 14.5 points (-106), lost.",
+   "graded": 6,
+   "n": 6
+  },
+  "2026-12-14": {
+   "file": "2026-12-14.jpg",
+   "alt": "Trend Bettors daily model picks for Mon, Dec 14. Main Event: Josh Hart under 12.5 rebounds + assists (-128); Main Event: Josh Cameron under 37.5 RECY (-111); Dog Pound: Sandro Mamukelashvili under 8.5 points (+101); Dog Pound: Pat Freiermuth over 2.5 REC (+107); Heat Check: Kingston Flemings under 10.5 points (-110); Mismatch: Marcus Smart under 9.5 points (-124).",
    "graded": 0,
    "n": 6
   }
