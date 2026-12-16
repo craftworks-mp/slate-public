@@ -2,116 +2,44 @@
  "breakEven": 0.5238,
  "sports": {
   "NBA": {
-   "date": "2026-12-14",
+   "date": "2026-12-15",
    "all": {
-    "w": 20,
-    "l": 29,
+    "w": 1,
+    "l": 0,
     "p": 0,
-    "winPct": 0.4082,
-    "be": 0.5264
+    "winPct": 1.0,
+    "be": 0.505
    },
    "markets": [
-    {
-     "key": "pts",
-     "name": "Points",
-     "w": 3,
-     "l": 7,
-     "p": 0,
-     "winPct": 0.3,
-     "be": 0.5192
-    },
-    {
-     "key": "pr",
-     "name": "Pts + Reb",
-     "w": 6,
-     "l": 4,
-     "p": 0,
-     "winPct": 0.6,
-     "be": 0.5392
-    },
     {
      "key": "pra",
      "name": "Pts + Reb + Ast",
-     "w": 4,
-     "l": 3,
-     "p": 0,
-     "winPct": 0.5714,
-     "be": 0.525
-    },
-    {
-     "key": "pa",
-     "name": "Pts + Ast",
-     "w": 2,
-     "l": 4,
-     "p": 0,
-     "winPct": 0.3333,
-     "be": 0.5258
-    },
-    {
-     "key": "ra",
-     "name": "Reb + Ast",
-     "w": 0,
-     "l": 5,
-     "p": 0,
-     "winPct": 0.0,
-     "be": 0.5263
-    },
-    {
-     "key": "reb",
-     "name": "Rebounds",
-     "w": 3,
-     "l": 2,
-     "p": 0,
-     "winPct": 0.6,
-     "be": 0.5334
-    },
-    {
-     "key": "ast",
-     "name": "Assists",
-     "w": 2,
-     "l": 2,
-     "p": 0,
-     "winPct": 0.5,
-     "be": 0.5046
-    },
-    {
-     "key": "tpm",
-     "name": "3-pointers",
-     "w": 0,
-     "l": 2,
-     "p": 0,
-     "winPct": 0.0,
-     "be": 0.5309
-    }
-   ]
-  },
-  "NHL": {
-   "date": "2026-12-14",
-   "all": {
-    "w": 2,
-    "l": 1,
-    "p": 0,
-    "winPct": 0.6667,
-    "be": 0.6094
-   },
-   "markets": [
-    {
-     "key": "pts",
-     "name": "Points",
-     "w": 1,
-     "l": 1,
-     "p": 0,
-     "winPct": 0.5,
-     "be": 0.5634
-    },
-    {
-     "key": "a",
-     "name": "Assists",
      "w": 1,
      "l": 0,
      "p": 0,
      "winPct": 1.0,
-     "be": 0.7015
+     "be": 0.505
+    }
+   ]
+  },
+  "NHL": {
+   "date": "2026-12-15",
+   "all": {
+    "w": 2,
+    "l": 2,
+    "p": 0,
+    "winPct": 0.5,
+    "be": 0.6798
+   },
+   "markets": [
+    {
+     "key": "a",
+     "name": "Assists",
+     "w": 2,
+     "l": 2,
+     "p": 0,
+     "winPct": 0.5,
+     "be": 0.6798
     }
    ]
   },
@@ -164,5 +92,5 @@
    ]
   }
  },
- "updated": "2026-12-15T23:38:38-05:00"
+ "updated": "2026-12-16T00:08:17-05:00"
 }
