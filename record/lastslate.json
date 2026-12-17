@@ -2,53 +2,116 @@
  "breakEven": 0.5238,
  "sports": {
   "NBA": {
-   "date": "2026-12-15",
+   "date": "2026-12-16",
    "all": {
-    "w": 2,
-    "l": 0,
+    "w": 35,
+    "l": 18,
     "p": 0,
-    "winPct": 1.0,
-    "be": 0.5109
+    "winPct": 0.6604,
+    "be": 0.5244
    },
    "markets": [
     {
      "key": "pr",
      "name": "Pts + Reb",
-     "w": 1,
-     "l": 0,
+     "w": 9,
+     "l": 3,
      "p": 0,
-     "winPct": 1.0,
-     "be": 0.5169
+     "winPct": 0.75,
+     "be": 0.5306
+    },
+    {
+     "key": "pts",
+     "name": "Points",
+     "w": 5,
+     "l": 5,
+     "p": 0,
+     "winPct": 0.5,
+     "be": 0.5209
+    },
+    {
+     "key": "pa",
+     "name": "Pts + Ast",
+     "w": 5,
+     "l": 5,
+     "p": 0,
+     "winPct": 0.5,
+     "be": 0.5258
     },
     {
      "key": "pra",
      "name": "Pts + Reb + Ast",
+     "w": 7,
+     "l": 2,
+     "p": 0,
+     "winPct": 0.7778,
+     "be": 0.5273
+    },
+    {
+     "key": "reb",
+     "name": "Rebounds",
+     "w": 4,
+     "l": 1,
+     "p": 0,
+     "winPct": 0.8,
+     "be": 0.5296
+    },
+    {
+     "key": "ra",
+     "name": "Reb + Ast",
+     "w": 3,
+     "l": 1,
+     "p": 0,
+     "winPct": 0.75,
+     "be": 0.5074
+    },
+    {
+     "key": "tpm",
+     "name": "3-pointers",
+     "w": 1,
+     "l": 1,
+     "p": 0,
+     "winPct": 0.5,
+     "be": 0.4963
+    },
+    {
+     "key": "ast",
+     "name": "Assists",
      "w": 1,
      "l": 0,
      "p": 0,
      "winPct": 1.0,
-     "be": 0.505
+     "be": 0.5455
     }
    ]
   },
   "NHL": {
-   "date": "2026-12-15",
+   "date": "2026-12-16",
    "all": {
-    "w": 2,
-    "l": 2,
+    "w": 3,
+    "l": 0,
     "p": 0,
-    "winPct": 0.5,
-    "be": 0.6798
+    "winPct": 1.0,
+    "be": 0.6326
    },
    "markets": [
     {
      "key": "a",
      "name": "Assists",
      "w": 2,
-     "l": 2,
+     "l": 0,
      "p": 0,
-     "winPct": 0.5,
-     "be": 0.6798
+     "winPct": 1.0,
+     "be": 0.6761
+    },
+    {
+     "key": "sog",
+     "name": "Shots on goal",
+     "w": 1,
+     "l": 0,
+     "p": 0,
+     "winPct": 1.0,
+     "be": 0.5455
     }
    ]
   },
@@ -101,5 +164,5 @@
    ]
   }
  },
- "updated": "2026-12-16T23:38:25-05:00"
+ "updated": "2026-12-17T00:08:50-05:00"
 }
