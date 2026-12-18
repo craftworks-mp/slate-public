@@ -1,5 +1,5 @@
 {
- "latest": "2026-12-15",
+ "latest": "2026-12-18",
  "days": {
   "2026-11-18": {
    "file": "2026-11-18-4.jpg",
@@ -162,6 +162,12 @@
    "alt": "Trend Bettors daily model picks for Tue, Dec 15. Main Event: Devin Vassell under 19.5 points + rebounds + assists (-102), won; Heat Check: Nikola Jokic under 36.5 points + rebounds (-107), won.",
    "graded": 2,
    "n": 2
+  },
+  "2026-12-18": {
+   "file": "2026-12-18.jpg",
+   "alt": "Trend Bettors daily model picks for Fri, Dec 18. Main Event: Stephen Curry under 4.5 assists (-143); Dog Pound: Keaton Wagler under 2.5 assists (+104); Heat Check: Dejounte Murray under 4.5 assists (-125); Mismatch: Goga Bitadze under 1.5 assists (-127).",
+   "graded": 0,
+   "n": 4
   }
  },
  "w": 1200,
