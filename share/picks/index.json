@@ -1,12 +1,6 @@
 {
  "latest": "2026-12-19",
  "days": {
-  "2026-11-19": {
-   "file": "2026-11-19-3.jpg",
-   "alt": "Trend Bettors daily model picks for Thu, Nov 19. Main Event: Jonathan Kuminga under 13.5 points (-104), lost; Dog Pound: Scoot Henderson under 4.5 rebounds + assists (+109); Heat Check: Toumani Camara under 19.5 points + rebounds + assists (-105), lost; Mismatch: Tyler Herro under 8.5 rebounds + assists (-134), won.",
-   "graded": 3,
-   "n": 4
-  },
   "2026-11-20": {
    "file": "2026-11-20-4.jpg",
    "alt": "Trend Bettors daily model picks for Fri, Nov 20. Main Event: Jakob Poeltl under 10.5 rebounds + assists (+106), lost; Dog Pound: Jamison Battle under 4.5 rebounds + assists (+115), lost; Heat Check: Isaac Okoro under 3.5 rebounds (-146), lost; Mismatch: Fred VanVleet under 2.5 3-pointers (+105), lost.",
@@ -164,9 +158,9 @@
    "n": 4
   },
   "2026-12-19": {
-   "file": "2026-12-19.jpg",
-   "alt": "Trend Bettors daily model picks for Sat, Dec 19. Main Event: Donovan Clingan under 13.5 rebounds + assists (-113); Main Event: Kyle Monangai over 39.5 RYD (-114); Dog Pound: DeVonta Smith under 4.5 REC (+120); Heat Check: Tristan da Silva under 4.5 rebounds (-150); Heat Check: Dalton Kincaid under 43.5 RECY (-114).",
-   "graded": 0,
+   "file": "2026-12-19-5.jpg",
+   "alt": "Trend Bettors daily model picks for Sat, Dec 19. Main Event: Donovan Clingan under 13.5 rebounds + assists (-113), won; Main Event: Kyle Monangai over 39.5 RYD (-114), won; Dog Pound: DeVonta Smith under 4.5 REC (+120), won; Heat Check: Tristan da Silva under 4.5 rebounds (-150), won; Heat Check: Dalton Kincaid under 43.5 RECY (-114), won.",
+   "graded": 5,
    "n": 5
   }
  },
