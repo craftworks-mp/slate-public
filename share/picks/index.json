@@ -1,12 +1,6 @@
 {
- "latest": "2026-12-19",
+ "latest": "2026-12-21",
  "days": {
-  "2026-11-20": {
-   "file": "2026-11-20-4.jpg",
-   "alt": "Trend Bettors daily model picks for Fri, Nov 20. Main Event: Jakob Poeltl under 10.5 rebounds + assists (+106), lost; Dog Pound: Jamison Battle under 4.5 rebounds + assists (+115), lost; Heat Check: Isaac Okoro under 3.5 rebounds (-146), lost; Mismatch: Fred VanVleet under 2.5 3-pointers (+105), lost.",
-   "graded": 4,
-   "n": 4
-  },
   "2026-11-21": {
    "file": "2026-11-21-4.jpg",
    "alt": "Trend Bettors daily model picks for Sat, Nov 21. Main Event: Cedric Coward under 16.5 points (-103), lost; Dog Pound: Darius Garland under 9.5 rebounds + assists (+105), won; Heat Check: Paul George under 33.5 points + rebounds + assists (-109), won; Mismatch: Cooper Flagg under 31.5 points + assists (-110), won.",
@@ -162,6 +156,12 @@
    "alt": "Trend Bettors daily model picks for Sat, Dec 19. Main Event: Donovan Clingan under 13.5 rebounds + assists (-113), won; Main Event: Kyle Monangai over 39.5 RYD (-114), won; Dog Pound: DeVonta Smith under 4.5 REC (+120), won; Heat Check: Tristan da Silva under 4.5 rebounds (-150), won; Heat Check: Dalton Kincaid under 43.5 RECY (-114), won.",
    "graded": 5,
    "n": 5
+  },
+  "2026-12-21": {
+   "file": "2026-12-21.jpg",
+   "alt": "Trend Bettors daily model picks for Mon, Dec 21. Main Event: Dejounte Murray under 8.5 rebounds + assists (-131); Main Event: Tommy DeVito under 29.5 PATT (-111); Dog Pound: Josh Hart under 10.5 points (+102); Dog Pound: Noah Gray over 1.5 REC (+112); Heat Check: Precious Achiuwa under 7.5 rebounds (-134); Heat Check: Travis Kelce over 3.5 REC (-132); Mismatch: Toumani Camara under 4.5 rebounds (+104).",
+   "graded": 0,
+   "n": 7
   }
  },
  "w": 1200,
