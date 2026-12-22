@@ -1,12 +1,6 @@
 {
- "latest": "2026-12-21",
+ "latest": "2026-12-22",
  "days": {
-  "2026-11-21": {
-   "file": "2026-11-21-4.jpg",
-   "alt": "Trend Bettors daily model picks for Sat, Nov 21. Main Event: Cedric Coward under 16.5 points (-103), lost; Dog Pound: Darius Garland under 9.5 rebounds + assists (+105), won; Heat Check: Paul George under 33.5 points + rebounds + assists (-109), won; Mismatch: Cooper Flagg under 31.5 points + assists (-110), won.",
-   "graded": 4,
-   "n": 4
-  },
   "2026-11-22": {
    "file": "2026-11-22-4.jpg",
    "alt": "Trend Bettors daily model picks for Sun, Nov 22. Main Event: Yaxel Lendeborg under 24.5 points + assists (-105), won; Dog Pound: Draymond Green under 10.5 points + assists (+102), lost; Heat Check: Ajay Mitchell under 20.5 points (-107), won; Mismatch: Trae Young under 2.5 rebounds (-107), lost.",
@@ -158,10 +152,16 @@
    "n": 5
   },
   "2026-12-21": {
-   "file": "2026-12-21.jpg",
-   "alt": "Trend Bettors daily model picks for Mon, Dec 21. Main Event: Dejounte Murray under 8.5 rebounds + assists (-131); Main Event: Tommy DeVito under 29.5 PATT (-111); Dog Pound: Josh Hart under 10.5 points (+102); Dog Pound: Noah Gray over 1.5 REC (+112); Heat Check: Precious Achiuwa under 7.5 rebounds (-134); Heat Check: Travis Kelce over 3.5 REC (-132); Mismatch: Toumani Camara under 4.5 rebounds (+104).",
-   "graded": 0,
+   "file": "2026-12-21-7.jpg",
+   "alt": "Trend Bettors daily model picks for Mon, Dec 21. Main Event: Dejounte Murray under 8.5 rebounds + assists (-131), lost; Main Event: Tommy DeVito under 29.5 PATT (-111), lost; Dog Pound: Josh Hart under 10.5 points (+102), won; Dog Pound: Noah Gray over 1.5 REC (+112), won; Heat Check: Precious Achiuwa under 7.5 rebounds (-134), won; Heat Check: Travis Kelce over 3.5 REC (-132), won; Mismatch: Toumani Camara under 4.5 rebounds (+104), lost.",
+   "graded": 7,
    "n": 7
+  },
+  "2026-12-22": {
+   "file": "2026-12-22.jpg",
+   "alt": "Trend Bettors daily model picks for Tue, Dec 22. Main Event: Daniel Gafford under 1.5 assists (-102); Dog Pound: Kenrich Williams under 9.5 points (+101).",
+   "graded": 0,
+   "n": 2
   }
  },
  "w": 1200,
