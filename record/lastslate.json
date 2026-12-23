@@ -5,12 +5,30 @@
    "date": "2026-12-22",
    "all": {
     "w": 2,
-    "l": 3,
+    "l": 7,
     "p": 0,
-    "winPct": 0.4,
-    "be": 0.5139
+    "winPct": 0.2222,
+    "be": 0.5148
    },
    "markets": [
+    {
+     "key": "pts",
+     "name": "Points",
+     "w": 0,
+     "l": 2,
+     "p": 0,
+     "winPct": 0.0,
+     "be": 0.5129
+    },
+    {
+     "key": "pra",
+     "name": "Pts + Reb + Ast",
+     "w": 1,
+     "l": 1,
+     "p": 0,
+     "winPct": 0.5,
+     "be": 0.5327
+    },
     {
      "key": "tpm",
      "name": "3-pointers",
@@ -21,13 +39,22 @@
      "be": 0.495
     },
     {
-     "key": "pts",
-     "name": "Points",
+     "key": "ast",
+     "name": "Assists",
      "w": 0,
      "l": 1,
      "p": 0,
      "winPct": 0.0,
-     "be": 0.4975
+     "be": 0.505
+    },
+    {
+     "key": "pa",
+     "name": "Pts + Ast",
+     "w": 0,
+     "l": 1,
+     "p": 0,
+     "winPct": 0.0,
+     "be": 0.5
     },
     {
      "key": "pr",
@@ -37,15 +64,6 @@
      "p": 0,
      "winPct": 0.0,
      "be": 0.5074
-    },
-    {
-     "key": "pra",
-     "name": "Pts + Reb + Ast",
-     "w": 1,
-     "l": 0,
-     "p": 0,
-     "winPct": 1.0,
-     "be": 0.5349
     },
     {
      "key": "reb",
@@ -173,5 +191,5 @@
    ]
   }
  },
- "updated": "2026-12-23T00:38:28-05:00"
+ "updated": "2026-12-23T01:09:13-05:00"
 }
