@@ -107,68 +107,32 @@
    ]
   },
   "NFL": {
-   "date": "2026-12-21",
+   "date": "2026-12-24",
    "all": {
-    "w": 4,
-    "l": 13,
+    "w": 2,
+    "l": 5,
     "p": 0,
-    "winPct": 0.2353,
-    "be": 0.5141
+    "winPct": 0.2857,
+    "be": 0.5409
    },
    "markets": [
     {
-     "key": "recy",
-     "name": "Receiving yards",
-     "w": 2,
-     "l": 3,
-     "p": 0,
-     "winPct": 0.4,
-     "be": 0.5229
-    },
-    {
      "key": "rec",
      "name": "Receptions",
-     "w": 2,
+     "w": 1,
      "l": 2,
+     "p": 0,
+     "winPct": 0.3333,
+     "be": 0.5455
+    },
+    {
+     "key": "recy",
+     "name": "Receiving yards",
+     "w": 1,
+     "l": 1,
      "p": 0,
      "winPct": 0.5,
-     "be": 0.4831
-    },
-    {
-     "key": "patt",
-     "name": "Pass attempts",
-     "w": 0,
-     "l": 2,
-     "p": 0,
-     "winPct": 0.0,
-     "be": 0.5143
-    },
-    {
-     "key": "rry",
-     "name": "Rush + rec yards",
-     "w": 0,
-     "l": 2,
-     "p": 0,
-     "winPct": 0.0,
-     "be": 0.5294
-    },
-    {
-     "key": "comp",
-     "name": "Completions",
-     "w": 0,
-     "l": 1,
-     "p": 0,
-     "winPct": 0.0,
-     "be": 0.5215
-    },
-    {
-     "key": "pyd",
-     "name": "Passing yards",
-     "w": 0,
-     "l": 1,
-     "p": 0,
-     "winPct": 0.0,
-     "be": 0.5283
+     "be": 0.5315
     },
     {
      "key": "ratt",
@@ -177,7 +141,7 @@
      "l": 1,
      "p": 0,
      "winPct": 0.0,
-     "be": 0.5305
+     "be": 0.5633
     },
     {
      "key": "ryd",
@@ -186,10 +150,10 @@
      "l": 1,
      "p": 0,
      "winPct": 0.0,
-     "be": 0.5261
+     "be": 0.5238
     }
    ]
   }
  },
- "updated": "2026-12-24T23:39:39-05:00"
+ "updated": "2026-12-25T00:08:26-05:00"
 }
