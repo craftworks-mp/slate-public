@@ -1,12 +1,6 @@
 {
  "latest": "2026-12-24",
  "days": {
-  "2026-11-24": {
-   "file": "2026-11-24-2.jpg",
-   "alt": "Trend Bettors daily model picks for Tue, Nov 24. Main Event: Cooper Flagg under 6.5 rebounds (-108), won; Heat Check: Daniel Gafford under 16.5 points + rebounds (-109), lost.",
-   "graded": 2,
-   "n": 2
-  },
   "2026-11-25": {
    "file": "2026-11-25-4.jpg",
    "alt": "Trend Bettors daily model picks for Wed, Nov 25. Main Event: Mikel Brown Jr. under 23.5 points + rebounds + assists (-107), won; Dog Pound: Danny Wolf under 1.5 3-pointers (+109), won; Heat Check: Kenrich Williams under 5.5 rebounds (-136), won; Mismatch: Cedric Coward under 20.5 points + assists (-107), won.",
@@ -158,9 +152,9 @@
    "n": 4
   },
   "2026-12-24": {
-   "file": "2026-12-24.jpg",
-   "alt": "Trend Bettors daily model picks for Thu, Dec 24. Main Event: Eli Stowers over 1.5 REC (+103).",
-   "graded": 0,
+   "file": "2026-12-24-1.jpg",
+   "alt": "Trend Bettors daily model picks for Thu, Dec 24. Main Event: Eli Stowers over 1.5 REC (+103), lost.",
+   "graded": 1,
    "n": 1
   }
  },
