@@ -1,12 +1,6 @@
 {
- "latest": "2026-12-24",
+ "latest": "2026-12-26",
  "days": {
-  "2026-11-25": {
-   "file": "2026-11-25-4.jpg",
-   "alt": "Trend Bettors daily model picks for Wed, Nov 25. Main Event: Mikel Brown Jr. under 23.5 points + rebounds + assists (-107), won; Dog Pound: Danny Wolf under 1.5 3-pointers (+109), won; Heat Check: Kenrich Williams under 5.5 rebounds (-136), won; Mismatch: Cedric Coward under 20.5 points + assists (-107), won.",
-   "graded": 4,
-   "n": 4
-  },
   "2026-11-26": {
    "file": "2026-11-26-3.jpg",
    "alt": "Trend Bettors daily model picks for Thu, Nov 26. Main Event: Jahmyr Gibbs under 38.5 RECY (-113), lost; Dog Pound: Rome Odunze over 3.5 REC (+112), won; Heat Check: Caleb Williams under 22.5 RYD (-115), won.",
@@ -156,6 +150,12 @@
    "alt": "Trend Bettors daily model picks for Thu, Dec 24. Main Event: Eli Stowers over 1.5 REC (+103), lost.",
    "graded": 1,
    "n": 1
+  },
+  "2026-12-26": {
+   "file": "2026-12-26.jpg",
+   "alt": "Trend Bettors daily model picks for Sat, Dec 26. Main Event: Cedric Coward under 19.5 points (-114); Dog Pound: Egor Demin over 10.5 points (+102); Heat Check: Ryan Kalkbrenner under 16.5 points + rebounds (-123); Mismatch: Cooper Flagg under 38.5 points + assists (-111).",
+   "graded": 0,
+   "n": 4
   }
  },
  "w": 1200,
