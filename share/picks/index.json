@@ -1,12 +1,6 @@
 {
- "latest": "2026-12-26",
+ "latest": "2026-12-27",
  "days": {
-  "2026-11-26": {
-   "file": "2026-11-26-3.jpg",
-   "alt": "Trend Bettors daily model picks for Thu, Nov 26. Main Event: Jahmyr Gibbs under 38.5 RECY (-113), lost; Dog Pound: Rome Odunze over 3.5 REC (+112), won; Heat Check: Caleb Williams under 22.5 RYD (-115), won.",
-   "graded": 3,
-   "n": 3
-  },
   "2026-11-27": {
    "file": "2026-11-27-7.jpg",
    "alt": "Trend Bettors daily model picks for Fri, Nov 27. Main Event: Kris Murray under 11.5 points + rebounds + assists (-109), lost; Main Event: Jaylen Warren under 14.5 RATT (-115), lost; Dog Pound: Mikel Brown Jr. under 6.5 rebounds + assists (+109), won; Dog Pound: Pat Freiermuth over 2.5 REC (+110), lost; Heat Check: Allen Graves under 10.5 points (-123), won; Heat Check: Jaylen Waddle under 43.5 RECY (-112), lost; Mismatch: Kingston Flemings under 11.5 points + rebounds (-106), won.",
@@ -152,8 +146,14 @@
    "n": 1
   },
   "2026-12-26": {
-   "file": "2026-12-26.jpg",
-   "alt": "Trend Bettors daily model picks for Sat, Dec 26. Main Event: Cedric Coward under 19.5 points (-114); Dog Pound: Egor Demin over 10.5 points (+102); Heat Check: Ryan Kalkbrenner under 16.5 points + rebounds (-123); Mismatch: Cooper Flagg under 38.5 points + assists (-111).",
+   "file": "2026-12-26-4.jpg",
+   "alt": "Trend Bettors daily model picks for Sat, Dec 26. Main Event: Cedric Coward under 19.5 points (-114), won; Dog Pound: Egor Demin over 10.5 points (+102), lost; Heat Check: Ryan Kalkbrenner under 16.5 points + rebounds (-123), won; Mismatch: Cooper Flagg under 38.5 points + assists (-111), lost.",
+   "graded": 4,
+   "n": 4
+  },
+  "2026-12-27": {
+   "file": "2026-12-27.jpg",
+   "alt": "Trend Bettors daily model picks for Sun, Dec 27. Main Event: Nikola Topic under 10.5 points (-107); Dog Pound: Alex Sarr under 6.5 rebounds (+108); Heat Check: Bennett Stirtz under 6.5 rebounds + assists (-135); Mismatch: Kenrich Williams under 5.5 rebounds (-117).",
    "graded": 0,
    "n": 4
   }
