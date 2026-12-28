@@ -1,12 +1,6 @@
 {
- "latest": "2026-12-27",
+ "latest": "2026-12-28",
  "days": {
-  "2026-11-27": {
-   "file": "2026-11-27-7.jpg",
-   "alt": "Trend Bettors daily model picks for Fri, Nov 27. Main Event: Kris Murray under 11.5 points + rebounds + assists (-109), lost; Main Event: Jaylen Warren under 14.5 RATT (-115), lost; Dog Pound: Mikel Brown Jr. under 6.5 rebounds + assists (+109), won; Dog Pound: Pat Freiermuth over 2.5 REC (+110), lost; Heat Check: Allen Graves under 10.5 points (-123), won; Heat Check: Jaylen Waddle under 43.5 RECY (-112), lost; Mismatch: Kingston Flemings under 11.5 points + rebounds (-106), won.",
-   "graded": 7,
-   "n": 7
-  },
   "2026-11-28": {
    "file": "2026-11-28-4.jpg",
    "alt": "Trend Bettors daily model picks for Sat, Nov 28. Main Event: Jabari Walker under 15.5 points + rebounds (-102), won; Dog Pound: Tyrese Maxey under 6.5 assists (+103), lost; Heat Check: Trae Young under 2.5 rebounds (-103), lost; Mismatch: Kentavious Caldwell-Pope under 11.5 points + rebounds (-127), lost.",
@@ -152,10 +146,16 @@
    "n": 4
   },
   "2026-12-27": {
-   "file": "2026-12-27.jpg",
-   "alt": "Trend Bettors daily model picks for Sun, Dec 27. Main Event: Nikola Topic under 10.5 points (-107); Dog Pound: Alex Sarr under 6.5 rebounds (+108); Heat Check: Bennett Stirtz under 6.5 rebounds + assists (-135); Mismatch: Kenrich Williams under 5.5 rebounds (-117).",
-   "graded": 0,
+   "file": "2026-12-27-3.jpg",
+   "alt": "Trend Bettors daily model picks for Sun, Dec 27. Main Event: Nikola Topic under 10.5 points (-107), lost; Dog Pound: Alex Sarr under 6.5 rebounds (+108), won; Heat Check: Bennett Stirtz under 6.5 rebounds + assists (-135); Mismatch: Kenrich Williams under 5.5 rebounds (-117), won.",
+   "graded": 3,
    "n": 4
+  },
+  "2026-12-28": {
+   "file": "2026-12-28.jpg",
+   "alt": "Trend Bettors daily model picks for Mon, Dec 28. Main Event: Charles Bassey under 9.5 rebounds (-138); Heat Check: Brandon Williams under 5.5 rebounds + assists (-130); Mismatch: Nikola Jokic under 24.5 points (-108).",
+   "graded": 0,
+   "n": 3
   }
  },
  "w": 1200,
