@@ -1,12 +1,6 @@
 {
  "latest": "2026-12-28",
  "days": {
-  "2026-11-28": {
-   "file": "2026-11-28-4.jpg",
-   "alt": "Trend Bettors daily model picks for Sat, Nov 28. Main Event: Jabari Walker under 15.5 points + rebounds (-102), won; Dog Pound: Tyrese Maxey under 6.5 assists (+103), lost; Heat Check: Trae Young under 2.5 rebounds (-103), lost; Mismatch: Kentavious Caldwell-Pope under 11.5 points + rebounds (-127), lost.",
-   "graded": 4,
-   "n": 4
-  },
   "2026-11-29": {
    "file": "2026-11-29-7.jpg",
    "alt": "Trend Bettors daily model picks for Sun, Nov 29. Main Event: Bones Hyland under 21.5 points + rebounds + assists (-118), lost; Main Event: Drake London under 5.5 REC (-117), lost; Dog Pound: Herbert Jones under 7.5 points (+102), won; Dog Pound: Mason Taylor over 2.5 REC (+121), won; Heat Check: Terrence Shannon Jr. under 23.5 points + rebounds + assists (-106), won; Heat Check: Quinshon Judkins under 60.5 RYD (-111), won; Mismatch: Kris Murray under 12.5 points + rebounds + assists (-123), lost.",
@@ -152,9 +146,9 @@
    "n": 4
   },
   "2026-12-28": {
-   "file": "2026-12-28.jpg",
-   "alt": "Trend Bettors daily model picks for Mon, Dec 28. Main Event: Charles Bassey under 9.5 rebounds (-138); Heat Check: Brandon Williams under 5.5 rebounds + assists (-130); Mismatch: Nikola Jokic under 24.5 points (-108).",
-   "graded": 0,
+   "file": "2026-12-28-3.jpg",
+   "alt": "Trend Bettors daily model picks for Mon, Dec 28. Main Event: Charles Bassey under 9.5 rebounds (-138), lost; Heat Check: Brandon Williams under 5.5 rebounds + assists (-130), lost; Mismatch: Nikola Jokic under 24.5 points (-108), lost.",
+   "graded": 3,
    "n": 3
   }
  },
