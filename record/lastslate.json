@@ -2,77 +2,68 @@
  "breakEven": 0.5238,
  "sports": {
   "NBA": {
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "all": {
-    "w": 12,
-    "l": 16,
+    "w": 4,
+    "l": 9,
     "p": 0,
-    "winPct": 0.4286,
-    "be": 0.5231
+    "winPct": 0.3077,
+    "be": 0.5211
    },
    "markets": [
     {
      "key": "pts",
      "name": "Points",
-     "w": 4,
-     "l": 6,
-     "p": 0,
-     "winPct": 0.4,
-     "be": 0.5256
-    },
-    {
-     "key": "pra",
-     "name": "Pts + Reb + Ast",
      "w": 2,
      "l": 4,
      "p": 0,
      "winPct": 0.3333,
-     "be": 0.5221
+     "be": 0.5109
     },
     {
      "key": "pr",
      "name": "Pts + Reb",
-     "w": 2,
+     "w": 0,
      "l": 2,
      "p": 0,
+     "winPct": 0.0,
+     "be": 0.5307
+    },
+    {
+     "key": "pra",
+     "name": "Pts + Reb + Ast",
+     "w": 1,
+     "l": 1,
+     "p": 0,
      "winPct": 0.5,
-     "be": 0.5358
+     "be": 0.542
     },
     {
      "key": "pa",
      "name": "Pts + Ast",
-     "w": 1,
-     "l": 2,
+     "w": 0,
+     "l": 1,
      "p": 0,
-     "winPct": 0.3333,
-     "be": 0.5213
+     "winPct": 0.0,
+     "be": 0.5283
     },
     {
      "key": "ra",
      "name": "Reb + Ast",
      "w": 1,
-     "l": 1,
+     "l": 0,
      "p": 0,
-     "winPct": 0.5,
-     "be": 0.5098
+     "winPct": 1.0,
+     "be": 0.5349
     },
     {
      "key": "reb",
      "name": "Rebounds",
-     "w": 2,
-     "l": 0,
-     "p": 0,
-     "winPct": 1.0,
-     "be": 0.5024
-    },
-    {
-     "key": "ast",
-     "name": "Assists",
      "w": 0,
      "l": 1,
      "p": 0,
      "winPct": 0.0,
-     "be": 0.5261
+     "be": 0.5
     }
    ]
   },
@@ -173,5 +164,5 @@
    ]
   }
  },
- "updated": "2026-12-30T23:39:15-05:00"
+ "updated": "2026-12-31T00:11:40-05:00"
 }
