@@ -1,12 +1,6 @@
 {
- "latest": "2026-12-31",
+ "latest": "2027-01-01",
  "days": {
-  "2026-12-01": {
-   "file": "2026-12-01-3.jpg",
-   "alt": "Trend Bettors daily model picks for Tue, Dec 1. Main Event: Rudy Gobert under 9.5 points (-106), lost; Heat Check: Terrence Shannon Jr. under 7.5 rebounds + assists (-115), won; Mismatch: Jaden McDaniels under 27.5 points + rebounds + assists (-111), won.",
-   "graded": 3,
-   "n": 3
-  },
   "2026-12-02": {
    "file": "2026-12-02-4.jpg",
    "alt": "Trend Bettors daily model picks for Wed, Dec 2. Main Event: Terrence Shannon Jr. under 23.5 points + rebounds + assists (-113), lost; Dog Pound: Goga Bitadze under 6.5 rebounds (+103), won; Heat Check: Allen Graves under 1.5 assists (-120), lost; Mismatch: Luka Doncic under 6.5 rebounds (+100), lost.",
@@ -146,10 +140,16 @@
    "n": 3
   },
   "2026-12-31": {
-   "file": "2026-12-31.jpg",
-   "alt": "Trend Bettors daily model picks for Thu, Dec 31. Main Event: Baba Miller under 12.5 points + assists (-108); Dog Pound: Nikola Vucevic under 8.5 points (+102); Heat Check: Brayden Burries under 4.5 assists (-149).",
-   "graded": 0,
+   "file": "2026-12-31-2.jpg",
+   "alt": "Trend Bettors daily model picks for Thu, Dec 31. Main Event: Baba Miller under 12.5 points + assists (-108); Dog Pound: Nikola Vucevic under 8.5 points (+102), lost; Heat Check: Brayden Burries under 4.5 assists (-149), lost.",
+   "graded": 2,
    "n": 3
+  },
+  "2027-01-01": {
+   "file": "2027-01-01.jpg",
+   "alt": "Trend Bettors daily model picks for Fri, Jan 1. Main Event: Bub Carrington under 6.5 points (-119); Dog Pound: Lauri Markkanen under 6.5 rebounds (+102); Heat Check: Santi Aldama under 21.5 points + rebounds (-106); Mismatch: Josh Okogie under 12.5 points + rebounds + assists (-125).",
+   "graded": 0,
+   "n": 4
   }
  },
  "w": 1200,
