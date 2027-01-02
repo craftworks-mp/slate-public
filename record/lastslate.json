@@ -2,77 +2,86 @@
  "breakEven": 0.5238,
  "sports": {
   "NBA": {
-   "date": "2026-12-31",
+   "date": "2027-01-01",
    "all": {
-    "w": 29,
-    "l": 22,
+    "w": 22,
+    "l": 36,
     "p": 0,
-    "winPct": 0.5686,
-    "be": 0.5259
+    "winPct": 0.3793,
+    "be": 0.5314
    },
    "markets": [
     {
      "key": "pts",
      "name": "Points",
-     "w": 6,
-     "l": 6,
+     "w": 3,
+     "l": 9,
      "p": 0,
-     "winPct": 0.5,
-     "be": 0.5231
+     "winPct": 0.25,
+     "be": 0.5279
     },
     {
      "key": "pr",
      "name": "Pts + Reb",
-     "w": 9,
-     "l": 2,
-     "p": 0,
-     "winPct": 0.8182,
-     "be": 0.526
-    },
-    {
-     "key": "pa",
-     "name": "Pts + Ast",
      "w": 4,
-     "l": 4,
+     "l": 8,
      "p": 0,
-     "winPct": 0.5,
-     "be": 0.5205
+     "winPct": 0.3333,
+     "be": 0.5303
     },
     {
      "key": "pra",
      "name": "Pts + Reb + Ast",
      "w": 4,
-     "l": 4,
+     "l": 8,
+     "p": 0,
+     "winPct": 0.3333,
+     "be": 0.5305
+    },
+    {
+     "key": "pa",
+     "name": "Pts + Ast",
+     "w": 2,
+     "l": 6,
+     "p": 0,
+     "winPct": 0.25,
+     "be": 0.5257
+    },
+    {
+     "key": "reb",
+     "name": "Rebounds",
+     "w": 4,
+     "l": 1,
+     "p": 0,
+     "winPct": 0.8,
+     "be": 0.5446
+    },
+    {
+     "key": "ast",
+     "name": "Assists",
+     "w": 2,
+     "l": 2,
      "p": 0,
      "winPct": 0.5,
-     "be": 0.5345
+     "be": 0.5432
     },
     {
      "key": "ra",
      "name": "Reb + Ast",
      "w": 2,
-     "l": 3,
-     "p": 0,
-     "winPct": 0.4,
-     "be": 0.5205
-    },
-    {
-     "key": "reb",
-     "name": "Rebounds",
-     "w": 3,
      "l": 2,
      "p": 0,
-     "winPct": 0.6,
-     "be": 0.5165
+     "winPct": 0.5,
+     "be": 0.5283
     },
     {
-     "key": "ast",
-     "name": "Assists",
+     "key": "tpm",
+     "name": "3-pointers",
      "w": 1,
-     "l": 1,
+     "l": 0,
      "p": 0,
-     "winPct": 0.5,
-     "be": 0.5666
+     "winPct": 1.0,
+     "be": 0.5434
     }
    ]
   },
@@ -182,5 +191,5 @@
    ]
   }
  },
- "updated": "2027-01-01T23:38:51-05:00"
+ "updated": "2027-01-02T00:10:03-05:00"
 }
