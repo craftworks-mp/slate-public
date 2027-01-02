@@ -1,12 +1,6 @@
 {
- "latest": "2027-01-01",
+ "latest": "2027-01-02",
  "days": {
-  "2026-12-02": {
-   "file": "2026-12-02-4.jpg",
-   "alt": "Trend Bettors daily model picks for Wed, Dec 2. Main Event: Terrence Shannon Jr. under 23.5 points + rebounds + assists (-113), lost; Dog Pound: Goga Bitadze under 6.5 rebounds (+103), won; Heat Check: Allen Graves under 1.5 assists (-120), lost; Mismatch: Luka Doncic under 6.5 rebounds (+100), lost.",
-   "graded": 4,
-   "n": 4
-  },
   "2026-12-03": {
    "file": "2026-12-03-6.jpg",
    "alt": "Trend Bettors daily model picks for Thu, Dec 3. Main Event: Ryan Conwell under 2.5 rebounds (-117), won; Main Event: Patrick Mahomes over 21.5 COMP (-120), won; Dog Pound: Rashee Rice over 4.5 REC (+119), lost; Heat Check: Giannis Antetokounmpo under 5.5 assists (-106), won; Heat Check: Tutu Atwell over 8.5 RECY (-109), won; Mismatch: Jusuf Nurkic under 15.5 points + assists (-105), won.",
@@ -146,10 +140,16 @@
    "n": 3
   },
   "2027-01-01": {
-   "file": "2027-01-01.jpg",
-   "alt": "Trend Bettors daily model picks for Fri, Jan 1. Main Event: Bub Carrington under 6.5 points (-119); Dog Pound: Lauri Markkanen under 6.5 rebounds (+102); Heat Check: Santi Aldama under 21.5 points + rebounds (-106); Mismatch: Josh Okogie under 12.5 points + rebounds + assists (-125).",
-   "graded": 0,
+   "file": "2027-01-01-4.jpg",
+   "alt": "Trend Bettors daily model picks for Fri, Jan 1. Main Event: Bub Carrington under 6.5 points (-119), lost; Dog Pound: Lauri Markkanen under 6.5 rebounds (+102), won; Heat Check: Santi Aldama under 21.5 points + rebounds (-106), lost; Mismatch: Josh Okogie under 12.5 points + rebounds + assists (-125), lost.",
+   "graded": 4,
    "n": 4
+  },
+  "2027-01-02": {
+   "file": "2027-01-02.jpg",
+   "alt": "Trend Bettors daily model picks for Sat, Jan 2. Main Event: Khaman Maluach under 7.5 points (+109); Heat Check: Lauri Markkanen under 6.5 rebounds (-128); Mismatch: Luguentz Dort under 3.5 rebounds (-107).",
+   "graded": 0,
+   "n": 3
   }
  },
  "w": 1200,
